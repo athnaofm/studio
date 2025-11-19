@@ -27,7 +27,7 @@ const FirstSignsOfAutismContent = () => (
           <p>
             Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
           </p>
-          <p className="font-bold text-neutral-800 text-xl text-center !my-6">
+          <p className="font-bold text-xl text-center !my-6">
             You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
           </p>
           <p>
