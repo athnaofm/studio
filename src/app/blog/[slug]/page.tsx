@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -290,7 +290,7 @@ const FirstSignsOfAutismContent = () => (
             </div>
           </div>
 
-          <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
+          <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0_0,0.08)]">
             <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><CalendarDays className="w-5 h-5 text-primary"/>Establish Gentle Routines</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p>Predictable schedules make transitions easier.</p>
@@ -344,6 +344,134 @@ const FirstSignsOfAutismContent = () => (
   </>
 );
 
+const AutismInTeenageYearsContent = () => (
+  <div className="max-w-[760px] mx-auto space-y-6">
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><Eye className="w-5 h-5 text-primary"/>Why the Teenage Years Matter</h3>
+      <p className="text-foreground/90 text-[17px] leading-relaxed">
+        Adolescence brings rapid physical, emotional, and social changes. For autistic teens, these transitions can feel intense and overwhelming, but they are also full of potential for growth and self-discovery. Understanding their experiences through a neurodiversity lens helps families support teens in building confidence, resilience, and self-advocacy.
+      </p>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Tip: Focus on strengths and individuality, not only challenges. Every teen has their own pace and style of development.
+      </div>
+    </div>
+    
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><School className="w-5 h-5 text-primary"/>Navigating the High School Environment</h3>
+      <p className="text-foreground/90 text-[17px] leading-relaxed mb-4">
+        High school brings increased academic, social, and organizational demands. Targeted supports and accommodations are key for success.
+      </p>
+      <h4 className="font-bold text-foreground/90 mb-2">Executive Function Support:</h4>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li><strong>Externalize Time:</strong> Use visual timers, written schedules, and daily checklists. Consider color-coded systems for classes or tasks.</li>
+        <li><strong>Break Down Tasks:</strong> Divide large projects into manageable steps (e.g., “Find 3 sources,” “Create an outline”).</li>
+        <li><strong>Designated Launch Pad:</strong> Set a consistent spot for backpack, keys, and important papers.</li>
+      </ul>
+      <h4 className="font-bold text-foreground/90 mt-4 mb-2">IEP / 504 Advocacy:</h4>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li>Ensure accommodations reflect adolescent needs, not just childhood.</li>
+        <li><strong>Examples:</strong> extended test time, alternative test locations, laptop use, or a “Pass to Go” card for sensory breaks.</li>
+        <li>Request weekly check-ins with teachers or counselors to manage homework and stress proactively.</li>
+      </ul>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Suggestion: Small organizational strategies reduce stress and increase independence.
+      </div>
+    </div>
+
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><MessageCircle className="w-5 h-5 text-primary"/>Communication & Social Interaction</h3>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed mb-4">
+        <li>Difficulty interpreting sarcasm or subtle social cues.</li>
+        <li>Preference for structured or online communication.</li>
+        <li>Social anxiety may increase in group settings.</li>
+      </ul>
+      <h4 className="font-bold text-foreground/90 mb-2">Support Strategies:</h4>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li>Teach social rules explicitly (e.g., texting vs. emailing).</li>
+        <li>Model intention vs. impact: role-play social scenarios.</li>
+        <li>Use social stories to explain expected behavior.</li>
+        <li>Encourage alternate communication methods: PECS, visual aids, or apps.</li>
+      </ul>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Tip: Celebrate effort in communication, not perfection.
+      </div>
+    </div>
+    
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><BrainCircuit className="w-5 h-5 text-primary"/>Emotional Regulation & Mental Health</h3>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed mb-4">
+        <li>Sensory overload may intensify, especially in noisy or unpredictable settings.</li>
+        <li>Mood fluctuations, strong reactions, and potential burnout.</li>
+      </ul>
+      <h4 className="font-bold text-foreground/90 mb-2">Support Strategies:</h4>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li><strong>Sensory Decompression Routines:</strong> Quiet time, headphones, or special interests after school.</li>
+        <li><strong>Safe Spaces:</strong> Quiet corners with controllable light, weighted blankets, or fidgets.</li>
+        <li><strong>Coping Mechanisms:</strong> Build a “Green Zone” list — calming activities like deep pressure, books, or exercise.</li>
+        <li><strong>Recognize Burnout:</strong> Look out for fatigue, regression, isolation, or loss of interests.</li>
+      </ul>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Tip: Emotional awareness and proactive support are essential for resilience.
+      </div>
+    </div>
+    
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><ClipboardCheck className="w-5 h-5 text-primary"/>Home Environment & Demand Management</h3>
+      <p className="text-foreground/90 text-[17px] leading-relaxed mb-4">
+        Autistic teens may resist tasks, viewing them as overwhelming demands.
+      </p>
+      <h4 className="font-bold text-foreground/90 mb-2">Strategies to Manage This:</h4>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li>Offer choice: “Do you want to do the dishes or walk the dog first?”</li>
+        <li>Use indirect language: “The dishwasher is empty,” instead of ordering.</li>
+        <li>Link chores to special interests for motivation.</li>
+      </ul>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Note: Connection and understanding matter more than compliance.
+      </div>
+    </div>
+    
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><Smile className="w-5 h-5 text-primary"/>Identity, Self-Esteem & Special Interests</h3>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed mb-4">
+        <li>Masking to “fit in” can be exhausting and harm self-esteem.</li>
+        <li>Friendships may be few but deeply meaningful.</li>
+        <li>Special interests can become strengths and sources of identity.</li>
+      </ul>
+      <h4 className="font-bold text-foreground/90 mb-2">Support Strategies:</h4>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li>Normalize stimming as a self-regulation tool.</li>
+        <li>Encourage self-advocacy and exploration of interests.</li>
+        <li>Reinforce personal boundaries and choices.</li>
+      </ul>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Tip: Focus on authenticity, not conformity.
+      </div>
+    </div>
+    
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><HeartHandshake className="w-5 h-5 text-primary"/>How Families Can Support Their Teen</h3>
+      <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed">
+        <li>Validate feelings without judgment.</li>
+        <li>Maintain predictable routines at home.</li>
+        <li>Encourage special interests as sources of strength.</li>
+        <li>Collaborate with school (IEP/ISP) to support academic and social needs.</li>
+        <li>Offer breaks or sensory safe spaces when needed.</li>
+      </ul>
+      <div className="mt-4 bg-warm-tip p-3 rounded-lg text-sm italic">
+        Tip: Listening first is often the most powerful support.
+      </div>
+    </div>
+    
+    <div className="bg-warm-cream p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><Leaf className="w-5 h-5 text-primary"/>Closing Encouragement</h3>
+      <p className="text-foreground/90 text-[17px] leading-relaxed italic">
+        “Supporting your autistic teen is a daily act of love and understanding. Every moment spent listening, validating, and guiding helps them feel seen, valued, and empowered to thrive in their own unique way.”
+      </p>
+    </div>
+  </div>
+);
+
 
 const blogPosts = [
   {
@@ -356,11 +484,11 @@ const blogPosts = [
   },
   {
     slug: 'autism-in-teenage-years',
-    title: 'Autism in Teenage Years',
-    subtitle: 'Navigating the changes of adolescence.',
+    title: 'The Parent’s Guide to Autism in the Teenage Years',
+    subtitle: 'Understanding Adolescence Through a Neurodiversity Lens',
     preview: 'Understanding communication, emotional changes, and school transitions during adolescence.',
     imageId: 'guide-autism-teen',
-    content: <p>Full content for "Autism in Teenage Years" will go here. This page is a placeholder.</p>
+    content: <AutismInTeenageYearsContent />
   },
   {
     slug: 'newcomer-navigate-services',
