@@ -8,21 +8,21 @@
     },
     {
       "id": "testimonial-avatar-1",
-      "description": "Avatar for first testimonial",
-      "imageUrl": "https://images.unsplash.com/photo-1554727242-741c14fa561c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2MzQxNTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person smiling"
+      "description": "Avatar for first testimonial, a happy family",
+      "imageUrl": "https://images.unsplash.com/photo-1555990264-d4c5d8a87588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGZhbWlseXxlbnwwfHx8fDE3NjM4NDkxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy family"
     },
     {
       "id": "testimonial-avatar-2",
-      "description": "Avatar for second testimonial",
-      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM0NzE1OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "description": "Avatar for second testimonial, a mother and child",
+      "imageUrl": "https://images.unsplash.com/photo-1484980972926-ed5d9534c447?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3RoZXIlMjBjaGlsZHxlbnwwfHx8fDE3NjM4NDkyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mother child"
     },
     {
       "id": "testimonial-avatar-3",
-      "description": "Avatar for third testimonial",
-      "imageUrl": "https://images.unsplash.com/photo-1645389418270-efd08ab7a050?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwaGFwcHl8ZW58MHx8fHwxNzYzNDgxNjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person happy"
+      "description": "Avatar for third testimonial, a family portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1541518765-635560237583?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYW1pbHklMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM4NDkzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family portrait"
     }
   ]
 }
