@@ -283,11 +283,11 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-[#F7F0DD] border-l-4 border-primary p-5 rounded-lg mb-12 shadow-sm flex items-start gap-4">
-            <AlertTriangle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
+          <div className="bg-[#F7F0DD] border-l-4 border-primary p-4 rounded-lg mb-8 shadow-sm flex items-start gap-4">
+            <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
             <div>
-              <h3 className="font-bold text-lg text-accent">Disclaimer</h3>
-              <p className="text-foreground/80">
+              <h3 className="font-bold text-base text-accent">Disclaimer</h3>
+              <p className="text-foreground/80 text-sm">
                 This content is for informational purposes only and does not replace professional, medical, or legal advice.
               </p>
             </div>
