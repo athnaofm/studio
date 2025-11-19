@@ -39,11 +39,11 @@ export default function Home() {
       <AboutSection />
       <GuidesSection />
       <ServicesSection />
-      <TestimonialsSection />
       <EventsSection />
-      <SponsorsSection />
+      <TestimonialsSection />
       <FaqSection items={faqItems} />
       <ContactSection />
+      <SponsorsSection />
     </>
   );
 }
