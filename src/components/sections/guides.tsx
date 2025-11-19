@@ -123,7 +123,7 @@ export function GuidesSection() {
         </div>
         <div className="mt-12 text-center">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-            <Link href="/#guides">
+            <Link href="/blog">
               {t.viewAllBlogs} <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </Button>

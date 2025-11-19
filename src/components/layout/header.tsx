@@ -46,7 +46,7 @@ export function Header() {
 
   const navLinks = [
     { href: '/#home', label: t.home },
-    { href: '/#guides', label: t.blog },
+    { href: '/blog', label: t.blog },
     { href: '/#about', label: t.about },
     { href: '/#services', label: t.services },
     { href: '/#events', label: t.events },
