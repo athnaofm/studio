@@ -27,11 +27,9 @@ const FirstSignsOfAutismContent = () => (
           <p>
             Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
           </p>
-          <div className="bg-[#FFF8EC] rounded-lg p-3 my-2 !mt-6">
-            <p className="font-semibold text-accent text-xl text-center">
-              You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
-            </p>
-          </div>
+          <p className="font-bold text-accent text-xl text-center !my-6">
+            You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
+          </p>
           <p>
             This article is here to help you recognize early signs and understand your next steps — gently, without fear, and with the support of a community that gets it.
           </p>
