@@ -165,7 +165,7 @@ const FirstSignsOfAutismContent = () => (
       <div className="space-y-5 md:space-y-6">
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
           <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><Lightbulb className="w-5 h-5 text-primary"/>Signs to Pay Attention To</h3>
-          <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
+          <div className="space-y-3 text-foreground/90 leading-tight text-[17px]">
             <p><strong>Difficulty with communication:</strong> limited eye contact, delayed speech, minimal response to their name, or repeating words unusually.</p>
             <p><strong>Social differences:</strong> preferring to play alone, not pointing to show interest, or limited facial expressions.</p>
             <p><strong>Behavior or sensory patterns:</strong> lining up toys, strong focus on spinning wheels, repetitive movements (stimming), or distress with changes in routine.</p>
@@ -178,7 +178,7 @@ const FirstSignsOfAutismContent = () => (
 
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
           <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><UserCheck className="w-5 h-5 text-primary"/>Professionals You Can Talk To</h3>
-          <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
+          <div className="space-y-3 text-foreground/90 leading-tight text-[17px]">
             <p><strong>Family doctor or pediatrician:</strong> first step for questions, concerns, and referrals.</p>
             <p><strong>Speech-language pathologist:</strong> for communication challenges or delayed speech.</p>
             <p><strong>Child psychologist or behavioral specialist:</strong> guidance on social, emotional, or behavioral support.</p>
@@ -191,7 +191,7 @@ const FirstSignsOfAutismContent = () => (
         
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
           <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><PiggyBank className="w-5 h-5 text-primary"/>Support & Funding in Alberta</h3>
-          <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
+          <div className="space-y-3 text-foreground/90 leading-tight text-[17px]">
             <p><strong>FSCD (Family Support for Children with Disabilities):</strong> provides funding and resources for developmental support.</p>
             <p><strong>PUF (Program Unit Funding) for preschoolers:</strong> additional support in school settings.</p>
             <p><strong>Early Intervention programs:</strong> help children develop skills in communication, socialization, and daily routines.</p>
@@ -204,7 +204,7 @@ const FirstSignsOfAutismContent = () => (
 
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
           <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><FolderKanban className="w-5 h-5 text-primary"/>Practical Steps for Parents</h3>
-          <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
+          <div className="space-y-3 text-foreground/90 leading-tight text-[17px]">
             <p><strong>Document observations:</strong> keep notes, photos, or videos of behaviors to share with professionals.</p>
             <p><strong>Ask questions early:</strong> don’t wait for a “full checklist” of symptoms before seeking advice.</p>
             <p><strong>Follow up consistently:</strong> monitor progress and maintain communication with specialists.</p>
@@ -217,7 +217,7 @@ const FirstSignsOfAutismContent = () => (
 
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
           <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><HandHeart className="w-5 h-5 text-primary"/>Emotional Support for Families</h3>
-          <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
+          <div className="space-y-3 text-foreground/90 leading-tight text-[17px]">
             <p><strong>Connect with other parents</strong> or support groups to share experiences and gain guidance.</p>
             <p><strong>Practice self-care:</strong> supporting your child can be stressful, so taking care of yourself is vital.</p>
             <p><strong>Celebrate your child’s strengths:</strong> every child has unique abilities and talents worth acknowledging.</p>
@@ -228,7 +228,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
       </div>
       <div className="mt-8 text-center">
-        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
+        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-[hsl(var(--primary-foreground))] font-bold text-lg">
           <Link href="/#contact" className="no-underline">HISEN can guide you through all of these.</Link>
         </Button>
       </div>
