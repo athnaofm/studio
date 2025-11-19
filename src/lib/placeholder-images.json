@@ -8,21 +8,21 @@
     },
     {
       "id": "testimonial-avatar-1",
-      "description": "Avatar for first testimonial, a happy family",
-      "imageUrl": "https://images.unsplash.com/photo-1555990264-d4c5d8a87588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGZhbWlseXxlbnwwfHx8fDE3NjM4NDkxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "happy family"
+      "description": "Avatar for first testimonial, a happy person",
+      "imageUrl": "https://images.unsplash.com/photo-1525186402429-b4ff38bedec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3NjMzOTg0MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy person"
     },
     {
       "id": "testimonial-avatar-2",
-      "description": "Avatar for second testimonial, a mother and child",
-      "imageUrl": "https://images.unsplash.com/photo-1484980972926-ed5d9534c447?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3RoZXIlMjBjaGlsZHxlbnwwfHx8fDE3NjM4NDkyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mother child"
+      "description": "Avatar for second testimonial, a smiling woman",
+      "imageUrl": "https://images.unsplash.com/photo-1612994451093-c6791c8989cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYzNDcwODE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling woman"
     },
     {
       "id": "testimonial-avatar-3",
-      "description": "Avatar for third testimonial, a family portrait",
-      "imageUrl": "https://images.unsplash.com/photo-1541518765-635560237583?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYW1pbHklMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM4NDkzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "family portrait"
+      "description": "Avatar for third testimonial, a grateful man",
+      "imageUrl": "https://images.unsplash.com/photo-1509460181860-1f17dd8cb0b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmF0ZWZ1bCUyMG1hbnxlbnwwfHx8fDE3NjM1MTY1ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grateful man"
     }
   ]
 }
