@@ -18,15 +18,15 @@ export function Footer() {
           {/* Left Column: Logo and Socials */}
           <div className="md:col-span-1 flex flex-col items-start gap-6">
             <Link href="#home">
-              <Image src="https://i.ibb.co/6JHRqJCX/hisenlogo.png" alt="HISEN Logo" width={150} height={40} className="object-contain" />
+              <Image src="https://i.ibb.co/6JHRqJC/hisenlogo.png" alt="HISEN Logo" width={150} height={40} className="object-contain" />
             </Link>
             <p className="text-sm text-foreground/80 max-w-xs">
               Building Bridges of Inclusion and Hope for Hispanic families in Alberta.
             </p>
             <div className="flex gap-4">
-              <Link href="#" aria-label="Twitter"><Twitter className="h-5 w-5 hover:text-primary transition-colors" /></Link>
-              <Link href="#" aria-label="Facebook"><Facebook className="h-5 w-5 hover:text-primary transition-colors" /></Link>
-              <Link href="#" aria-label="Instagram"><Instagram className="h-5 w-5 hover:text-primary transition-colors" /></Link>
+              <div aria-label="Twitter"><Twitter className="h-5 w-5" /></div>
+              <div aria-label="Facebook"><Facebook className="h-5 w-5" /></div>
+              <div aria-label="Instagram"><Instagram className="h-5 w-5" /></div>
             </div>
           </div>
           
