@@ -15,11 +15,8 @@ const FirstSignsOfAutismContent = () => (
     <div className="bg-yellow-100/60 border-l-4 border-yellow-400 p-6 rounded-lg mb-8 shadow-sm">
       <h3 className="font-headline text-xl font-bold text-yellow-800 mb-2">💛 A Message to Parents</h3>
       <p className="mb-4">
-        If you’re reading this article, you might be wondering whether your child is developing differently — and that alone tells us something important:
+        If you’re reading this article, you might be wondering whether your child is developing differently — and that alone tells us something important: You’re paying attention. You’re trying to understand. You care deeply.
       </p>
-      <ul className="space-y-2 text-foreground/90 list-none pl-0">
-        <li>👉 You’re paying attention. You’re trying to understand. You care deeply.</li>
-      </ul>
       <p className="mt-4">
         Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
       </p>
