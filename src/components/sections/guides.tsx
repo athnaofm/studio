@@ -67,7 +67,7 @@ export function GuidesSection() {
                 </CardHeader>
                 <CardContent className="flex flex-col flex-grow">
                   <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
-                  <Button asChild variant="link" className="p-0 mt-4 text-accent justify-start">
+                  <Button asChild className="mt-4 bg-accent hover:bg-accent/90 text-accent-foreground w-full sm:w-auto">
                     <Link href={`/blog/${guide.slug}`}>
                       Read More <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
