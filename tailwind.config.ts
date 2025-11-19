@@ -36,6 +36,7 @@ export default {
       fontFamily: {
         body: ['PT Sans', 'sans-serif'],
         headline: ['Space Grotesk', 'sans-serif'],
+        handwriting: ['Caveat', 'cursive'],
         code: ['monospace'],
       },
       colors: {
@@ -89,6 +90,9 @@ export default {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
+        'soft-red': 'hsl(var(--soft-red))',
+        'notebook-bg': 'hsl(var(--notebook-bg))',
+        'notebook-lines': 'hsl(var(--notebook-lines))',
       },
       borderRadius: {
         lg: 'var(--radius)',

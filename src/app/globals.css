@@ -37,6 +37,9 @@
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+    --soft-red: 0 62% 69%;
+    --notebook-bg: 53 100% 97%;
+    --notebook-lines: 0 0% 86%;
   }
   .dark {
     --background: 240 10% 3.9%;
@@ -71,6 +74,9 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+    --soft-red: 0 62% 69%;
+    --notebook-bg: 53 100% 97%;
+    --notebook-lines: 0 0% 14.9%;
   }
 }
 

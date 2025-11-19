@@ -9,26 +9,33 @@ import { Button } from '@/components/ui/button';
 
 const FirstSignsOfAutismContent = () => (
   <>
-    <div className="bg-[#FAFBF9] border-l-[6px] border-primary p-7 md:p-8 rounded-2xl mb-12 shadow-[0_6px_18px_rgba(0,0,0,0.05)]">
-      <h3 className="font-headline text-2xl font-bold text-accent mb-4 flex items-center gap-3">
-        <Heart className="w-6 h-6 text-primary" />
-        A Message to Parents
-      </h3>
-      <div className="space-y-5 text-foreground/90 text-lg leading-relaxed">
-        <p>
-          If you’re reading this article, you might be wondering whether your child is developing differently—and that alone tells us something important: <span className="font-semibold text-accent">you’re paying attention, you’re trying to understand, and you care deeply.</span>
-        </p>
-        <p>
-          Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
-        </p>
-        <div className="bg-[#FFF8EC] rounded-lg p-4 my-2">
-           <p className="font-semibold text-accent text-xl text-center">
-            You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
+    <div className="relative bg-notebook-bg max-w-[720px] mx-auto rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.06)] mb-12 overflow-hidden">
+      <div className="absolute left-6 top-0 bottom-0 w-px bg-soft-red"></div>
+      <div
+        className="absolute inset-0 bg-repeat-y bg-[length:100%_28px] opacity-60"
+        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 27px, #E0DCDC 27px)' }}
+      ></div>
+      <div className="relative p-7 md:p-8">
+        <h3 className="font-handwriting text-2xl font-bold text-accent mb-4 flex items-center gap-3">
+          <Heart className="w-6 h-6 text-primary" />
+          A Message to Parents
+        </h3>
+        <div className="space-y-5 text-foreground/90 text-lg leading-relaxed font-handwriting text-[21px]">
+          <p>
+            If you’re reading this article, you might be wondering whether your child is developing differently—and that alone tells us something important: you’re paying attention, you’re trying to understand, and you care deeply.
+          </p>
+          <p>
+            Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
+          </p>
+          <div className="bg-[#FFF8EC] rounded-lg p-3 my-2 !mt-6">
+            <p className="font-semibold text-accent text-xl text-center">
+              You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
+            </p>
+          </div>
+          <p>
+            This article is here to help you recognize early signs and understand your next steps — gently, without fear, and with the support of a community that gets it.
           </p>
         </div>
-        <p>
-          This article is here to help you recognize early signs and understand your next steps — gently, without fear, and with the support of a community that gets it.
-        </p>
       </div>
     </div>
     
