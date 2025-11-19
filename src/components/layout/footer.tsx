@@ -17,7 +17,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex flex-col items-start">
              <Link href="#home" className="flex items-center gap-2 mb-4">
-                <Image src="/logo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
+                <Image src="https://i.ibb.co/wmJgK0q/HISEN.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
              </Link>
              <div className="flex gap-4 mt-6">
                 <Link href="#" aria-label="Twitter"><Twitter className="h-6 w-6 hover:text-primary transition-colors" /></Link>
