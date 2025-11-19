@@ -229,7 +229,7 @@ const FirstSignsOfAutismContent = () => (
       </div>
       <div className="mt-8 text-center">
         <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold text-lg">
-          <Link href="/#contact">HISEN can guide you through all of these.</Link>
+          <Link href="/#contact" className="no-underline">HISEN can guide you through all of these.</Link>
         </Button>
       </div>
     </div>
