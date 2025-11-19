@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X, HandHeart } from 'lucide-react';
+import Image from 'next/image';
+import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
@@ -35,10 +36,7 @@ export function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="#home" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-          <HandHeart className="h-8 w-8 text-primary" />
-          <span className="font-headline text-2xl font-bold text-accent">
-            HISEN
-          </span>
+          <Image src="/logo.png" alt="HISEN Logo" width={140} height={40} className="object-contain" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">

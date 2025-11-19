@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { HandHeart, Mail, Twitter, Facebook, Instagram } from 'lucide-react';
+import Image from 'next/image';
+import { Mail, Twitter, Facebook, Instagram } from 'lucide-react';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -16,12 +17,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex flex-col items-start">
              <Link href="#home" className="flex items-center gap-2 mb-4">
-                <HandHeart className="h-8 w-8 text-primary" />
-                <span className="font-headline text-2xl font-bold text-white">
-                  HISEN
-                </span>
+                <Image src="/logo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
              </Link>
-             <p className="text-sm text-gray-300">Building Bridges of Inclusion and Hope</p>
              <div className="flex gap-4 mt-6">
                 <Link href="#" aria-label="Twitter"><Twitter className="h-6 w-6 hover:text-primary transition-colors" /></Link>
                 <Link href="#" aria-label="Facebook"><Facebook className="h-6 w-6 hover:text-primary transition-colors" /></Link>
