@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '#home', label: 'Home' },
@@ -36,8 +37,8 @@ export function Header() {
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <Link href="#home" className="flex items-center gap-2 text-2xl font-bold font-headline text-foreground" onClick={() => setIsOpen(false)}>
-          HISEN
+        <Link href="#home" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
+          <Image src="https://i.ibb.co/1G1SFQtr/9a5045d9-2bf3-48cd-8a1c-ef1be3dd0d59.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">
