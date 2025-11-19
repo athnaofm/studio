@@ -13,7 +13,7 @@ export function Footer() {
 
   return (
     <footer id="contact" className="bg-accent text-accent-foreground">
-      <div className="container mx-auto px-4 py-12 md:px-6">
+      <div className="container mx-auto px-4 py-8 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
              <Link href="#home" className="flex justify-center md:justify-start mb-4">
@@ -48,7 +48,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-gray-600 pt-6 text-center text-sm text-gray-400">
+        <div className="mt-8 border-t border-gray-600 pt-6 text-center text-sm text-gray-400">
           <p>&copy; {currentYear} HISEN – Hispanic Inclusion & Support Network Society. All rights reserved.</p>
         </div>
       </div>
