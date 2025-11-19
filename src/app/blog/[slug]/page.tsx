@@ -9,8 +9,7 @@ import { Button } from '@/components/ui/button';
 
 const FirstSignsOfAutismContent = () => (
   <>
-    <div className="relative bg-notebook-bg max-w-[720px] mx-auto rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.06)] mb-12 overflow-hidden">
-      <div className="absolute left-6 top-0 bottom-0 w-px bg-soft-red"></div>
+    <div className="relative bg-warm-cream max-w-[720px] mx-auto rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.06)] mb-12 overflow-hidden">
       <div
         className="absolute inset-0 bg-repeat-y bg-[length:100%_28px] opacity-60"
         style={{ backgroundImage: 'linear-gradient(to bottom, transparent 27px, hsl(var(--notebook-lines)) 27px)' }}
