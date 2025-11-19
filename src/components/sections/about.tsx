@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Users, Globe, Award, Eye, Building, TrendingUp } from 'lucide-react';
+import { Users, Globe, Award, Eye, Building, TrendingUp, Target, Binoculars } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 const values: { name: string; icon: LucideIcon }[] = [
@@ -22,22 +22,28 @@ export function AboutSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 items-start">
-          <Card className="shadow-lg">
+        <div className="grid md:grid-cols-2 gap-8 items-stretch">
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-primary/5">
+            <div className="flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-4">
+              <Target className="w-10 h-10 text-primary" />
+            </div>
             <CardHeader>
               <CardTitle className="font-headline text-2xl text-primary">Our Mission</CardTitle>
             </CardHeader>
-            <CardContent>
+            <CardContent className="flex-grow">
               <p className="text-foreground/90">
                 We accompany and strengthen Hispanic families in Alberta by providing guidance and equitable access to health, education, child development, neurodiversity, and community resource services.
               </p>
             </CardContent>
           </Card>
-          <Card className="shadow-lg">
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-primary/5">
+             <div className="flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-4">
+              <Binoculars className="w-10 h-10 text-primary" />
+            </div>
             <CardHeader>
               <CardTitle className="font-headline text-2xl text-primary">Our Vision</CardTitle>
             </CardHeader>
-            <CardContent>
+            <CardContent className="flex-grow">
               <p className="text-foreground/90">
                 A community where all Hispanic families can access the supports necessary for their well-being, inclusion, and full development without barriers.
               </p>
