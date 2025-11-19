@@ -75,7 +75,7 @@ const FirstSignsOfAutismContent = () => (
       
       <div className="space-y-10">
         <div>
-          <h3 className="font-headline text-2xl font-semibold mb-4">Communication Differences</h3>
+          <h3 className="font-headline text-2xl font-semibold mb-4 flex items-center gap-3">Communication Differences</h3>
           <ul className="space-y-5">
             <li className="flex items-start gap-4">
               <CheckCircle className="w-6 h-6 text-accent mt-1 flex-shrink-0" />
@@ -97,7 +97,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
         
         <div>
-          <h3 className="font-headline text-2xl font-semibold mb-4">Social Interaction Differences</h3>
+          <h3 className="font-headline text-2xl font-semibold mb-4 flex items-center gap-3">Social Interaction Differences</h3>
            <ul className="space-y-5">
              <li className="flex items-start gap-4">
                 <CheckCircle className="w-6 h-6 text-accent mt-1 flex-shrink-0" />
@@ -119,7 +119,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
 
         <div>
-          <h3 className="font-headline text-2xl font-semibold mb-4">Behavior & Play Patterns</h3>
+          <h3 className="font-headline text-2xl font-semibold mb-4 flex items-center gap-3">Behavior & Play Patterns</h3>
            <ul className="space-y-5">
              <li className="flex items-start gap-4">
                 <CheckCircle className="w-6 h-6 text-accent mt-1 flex-shrink-0" />
@@ -156,26 +156,36 @@ const FirstSignsOfAutismContent = () => (
         <p className="mt-6 font-semibold text-accent text-lg">None of these make your child “wrong.” They make your child different — and deeply worth understanding.</p>
     </div>
 
-    <div className="mb-12">
-      <h2 className="font-headline text-3xl font-bold mb-4 text-accent">🩺 When Should Parents Seek Support?</h2>
-      <p className="mb-4 text-lg">You don’t need a list of symptoms to ask questions. You only need:</p>
-      <ul className="space-y-3 list-none p-6 bg-secondary rounded-lg my-6 text-xl">
-        <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">Concern</span></li>
-        <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">Curiosity</span></li>
-        <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">The feeling that something is different</span></li>
-      </ul>
-      <p className="mt-8 mb-3 font-semibold text-lg">Professionals you can talk to:</p>
-      <ul className="list-disc pl-5 space-y-2 text-lg">
-        <li>Your family doctor or a pediatrician</li>
-        <li>A speech-language pathologist or child psychologist</li>
-        <li>Public health nurses or Autism assessment centers</li>
-      </ul>
-      <p className="mt-6 mb-3 font-semibold text-lg">In Alberta, families can access:</p>
-      <ul className="list-disc pl-5 space-y-2 text-lg">
-        <li>FSCD (Family Support for Children with Disabilities) funding</li>
-        <li>PUF (Program Unit Funding) for preschoolers</li>
-        <li>Early Intervention programs & School IEP/ISP supports</li>
-      </ul>
+    <div className="mb-12 bg-secondary rounded-xl shadow-lg p-8 md:p-10">
+      <h2 className="font-headline text-2xl md:text-3xl font-bold mb-4 text-accent">🩺 When Should Parents Seek Support?</h2>
+      <p className="mb-6 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
+      
+      <div className="bg-[#FFF8EC] p-6 rounded-lg my-6">
+          <ul className="space-y-4 text-xl">
+            <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">Concern</span></li>
+            <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">Curiosity</span></li>
+            <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">The feeling that something is different</span></li>
+          </ul>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-8 mt-8">
+        <div>
+          <h3 className="mt-4 mb-3 font-headline text-xl font-bold text-accent">Professionals you can talk to:</h3>
+          <ul className="list-disc pl-5 space-y-2 text-lg">
+            <li>Your family doctor or a pediatrician</li>
+            <li>A speech-language pathologist or child psychologist</li>
+            <li>Public health nurses or Autism assessment centers</li>
+          </ul>
+        </div>
+        <div>
+          <h3 className="mt-4 mb-3 font-headline text-xl font-bold text-accent">In Alberta, families can access:</h3>
+          <ul className="list-disc pl-5 space-y-2 text-lg">
+            <li>FSCD (Family Support for Children with Disabilities) funding</li>
+            <li>PUF (Program Unit Funding) for preschoolers</li>
+            <li>Early Intervention programs & School IEP/ISP supports</li>
+          </ul>
+        </div>
+      </div>
        <p className="mt-8 font-bold text-primary text-xl text-center">HISEN can guide you through all of these.</p>
     </div>
 
