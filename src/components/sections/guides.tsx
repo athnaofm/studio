@@ -117,7 +117,11 @@ const GuideCard = ({ guide }: { guide: { title: string; preview: string; slug: s
   );
 };
 
-export function GuidesSection() {
+interface GuidesSectionProps {
+  showViewAllButton?: boolean;
+}
+
+export function GuidesSection({ showViewAllButton = true }: GuidesSectionProps) {
   const { language } = useLanguage();
   const t = content[language];
 
@@ -161,13 +165,15 @@ export function GuidesSection() {
           </TabsContent>
         </Tabs>
 
-        <div className="mt-12 text-center">
-          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-            <Link href="/blog">
-              {t.viewAllBlogs} <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-          </Button>
-        </div>
+        {showViewAllButton && (
+          <div className="mt-12 text-center">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+              <Link href="/blog">
+                {t.viewAllBlogs} <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </div>
+        )}
       </div>
     </section>
   );
