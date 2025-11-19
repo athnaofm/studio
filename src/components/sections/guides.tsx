@@ -12,12 +12,12 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 const content = {
   en: {
     viewAllBlogs: 'View All Blogs',
-    newcomerTab: 'Guides for Newcomers',
-    neurodiverseTab: 'Neurodiverse Families',
-    newcomerTitle: 'Guides for Newcomers',
+    newcomerTab: 'Guides for Immigration',
+    neurodiverseTab: 'Guides for Autism',
+    newcomerTitle: 'Guides for Immigration',
     newcomerSubtitle: 'Practical, supportive articles for families settling in Canada and navigating the education system.',
     newcomerTagline: 'Newcomer Support',
-    neurodiverseTitle: 'Guides for Neurodiverse Families',
+    neurodiverseTitle: 'Guides for Autism',
     neurodiverseSubtitle: 'Practical, supportive articles for families navigating autism and education.',
     neurodiverseTagline: 'Autism • Parenting Tools',
     newcomerGuides: [
@@ -51,12 +51,12 @@ const content = {
   },
   es: {
     viewAllBlogs: 'Ver Todos los Blogs',
-    newcomerTab: 'Guías para Recién Llegados',
-    neurodiverseTab: 'Familias Neurodiversas',
-    newcomerTitle: 'Guías para Recién Llegados',
+    newcomerTab: 'Guías de Inmigración',
+    neurodiverseTab: 'Guías de Autismo',
+    newcomerTitle: 'Guías de Inmigración',
     newcomerSubtitle: 'Artículos prácticos y de apoyo para familias que se establecen en Canadá y navegan el sistema educativo.',
     newcomerTagline: 'Apoyo para Recién Llegados',
-    neurodiverseTitle: 'Guías para Familias Neurodiversas',
+    neurodiverseTitle: 'Guías de Autismo',
     neurodiverseSubtitle: 'Artículos prácticos y de apoyo para familias que navegan el autismo y la educación.',
     neurodiverseTagline: 'Autismo • Herramientas para Padres',
     newcomerGuides: [
