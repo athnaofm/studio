@@ -5,6 +5,7 @@ import { TestimonialsSection } from '@/components/sections/testimonials';
 import { FaqSection } from '@/components/sections/faq';
 import { ContactSection } from '@/components/sections/contact';
 import { EventsSection } from '@/components/sections/events';
+import { GuidesSection } from '@/components/sections/guides';
 
 const faqItems = [
   {
@@ -34,6 +35,7 @@ export default function Home() {
     <>
       <HeroSection />
       <AboutSection />
+      <GuidesSection />
       <ServicesSection />
       <TestimonialsSection />
       <EventsSection />

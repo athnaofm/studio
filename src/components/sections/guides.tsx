@@ -1,0 +1,83 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { ArrowRight } from 'lucide-react';
+
+const guides = [
+  {
+    title: 'First Signs of Autism',
+    preview: 'Early developmental clues parents can look for and when to seek assessment.',
+    slug: 'first-signs-of-autism',
+    imageId: 'guide-autism-signs'
+  },
+  {
+    title: 'Autism in Teenage Years',
+    preview: 'Understanding communication, emotional changes, and school transitions during adolescence.',
+    slug: 'autism-in-teenage-years',
+    imageId: 'guide-autism-teen'
+  },
+  {
+    title: 'Newly Arrived in Canada: How to Navigate Services',
+    preview: 'Step-by-step support for accessing health, education, and community services as a newcomer family.',
+    slug: 'newcomer-navigate-services',
+    imageId: 'guide-newcomer'
+  },
+  {
+    title: 'How to Advocate for Your Child in School',
+    preview: 'Learn how to communicate with teachers, request supports, and understand your child’s rights.',
+    slug: 'advocate-for-your-child',
+    imageId: 'guide-advocacy'
+  }
+];
+
+export function GuidesSection() {
+  const imagePlaceholders = PlaceHolderImages;
+
+  return (
+    <section id="guides" className="py-16 md:py-24 bg-secondary">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Guides for Newcomers & Neurodiverse Families</h2>
+          <p className="mt-4 text-lg text-primary font-semibold">Autism • Newcomer Support • Parenting Tools</p>
+          <p className="mt-2 max-w-3xl mx-auto text-foreground/80">
+            Provide practical, supportive articles for families navigating autism, education, and settling in Canada.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {guides.map((guide) => {
+            const image = imagePlaceholders.find((p) => p.id === guide.imageId);
+            return (
+              <Card key={guide.slug} className="overflow-hidden bg-white shadow-[0_8px_30px_rgb(31,61,43,0.15)] hover:shadow-[0_8px_30px_rgb(31,61,43,0.2)] transition-shadow duration-300 flex flex-col">
+                {image && (
+                  <div className="relative h-48 w-full">
+                    <Image
+                      src={image.imageUrl}
+                      alt={guide.title}
+                      fill
+                      className="object-cover"
+                      data-ai-hint={image.imageHint}
+                    />
+                  </div>
+                )}
+                <CardHeader>
+                  <CardTitle className="font-headline text-xl h-14">{guide.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="flex flex-col flex-grow">
+                  <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
+                  <Button asChild variant="link" className="p-0 mt-4 text-primary justify-start">
+                    <Link href={`/blog/${guide.slug}`}>
+                      Read More <ArrowRight className="ml-2 h-4 w-4" />
+                    </Link>
+                  </Button>
+                </CardContent>
+              </Card>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -41,6 +41,30 @@
       "description": "An engaging speaker giving a talk on mental health and well-being.",
       "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b3Jrc2hvcHxlbnwwfHx8fDE3NjM2MzI0ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "workshop speaker"
+    },
+    {
+      "id": "guide-autism-signs",
+      "description": "A toddler playing with colorful blocks in a soft, gentle setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1594834734347-a472fa4a88c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0b2RkbGVyJTIwYmxvY2tzfGVufDB8fHx8MTc2NDc2MDIzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "toddler blocks"
+    },
+    {
+      "id": "guide-autism-teen",
+      "description": "A thoughtful teenager in a school hallway, representing adolescence.",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWVuJTIwc2Nob29sfGVufDB8fHx8MTc2NDc2MDM0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teen school"
+    },
+    {
+      "id": "guide-newcomer",
+      "description": "A family with luggage arriving, looking towards a hopeful future in a new place.",
+      "imageUrl": "https://images.unsplash.com/photo-1567629910809-5d35505b8a36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXdjb21lciUyMGZhbWlseXxlbnwwfHx8fDE3NjQ3NjAzNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "newcomer family"
+    },
+    {
+      "id": "guide-advocacy",
+      "description": "A parent and teacher in a positive meeting, discussing a child's education.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496542289-db8163868d4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJlbnQlMjB0ZWFjaGVyJTIwbWVldGluZ3xlbnwwfHx8fDE3NjQ3NjAzOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parent teacher"
     }
   ]
 }
