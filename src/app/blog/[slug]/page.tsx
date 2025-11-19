@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, Quote } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -13,9 +13,9 @@ const FirstSignsOfAutismContent = () => (
       <h3 className="font-headline text-2xl font-bold text-accent mb-4 flex items-center gap-2">
         <Heart className="w-6 h-6 text-primary" /> A Message to Parents
       </h3>
-      <div className="space-y-5 text-foreground/90 text-lg">
+      <div className="space-y-6 text-foreground/90 text-lg leading-relaxed">
         <p>
-          If you’re reading this article, you might be wondering whether your child is developing differently — and that alone tells us something important: <span className="font-semibold">You’re paying attention. You’re trying to understand. You care deeply.</span>
+          If you’re reading this article, you might be wondering whether your child is developing differently—and that alone tells us something important: <span className="font-semibold text-accent">you’re paying attention, you’re trying to understand, and you care deeply.</span>
         </p>
         <p>
           Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
@@ -28,20 +28,38 @@ const FirstSignsOfAutismContent = () => (
         </p>
       </div>
     </div>
-
-    <div className="mb-12">
-      <h2 className="font-headline text-3xl font-bold mb-4 text-accent">🌱 What Is Autism? (Explained Simply)</h2>
-      <p className="mb-4 text-lg">
-        Autism Spectrum Disorder (ASD) is a developmental difference that affects how a child interacts, communicates, and processes the world around them. It’s not an illness. It’s not anyone’s fault. It’s simply a different way of experiencing life.
-      </p>
-      <ul className="space-y-2 list-disc pl-5 text-lg marker:text-primary">
-        <li>Many autistic children show signs between 12–36 months, though some signs can appear earlier or later.</li>
-        <li>The spectrum is wide — no two autistic children are the same.</li>
-      </ul>
-      <p className="mt-4 text-lg">
-        Early understanding helps families access support, therapy, and tools that can make daily life easier and help your child thrive.
-      </p>
+    
+    <div className="bg-white rounded-xl shadow-lg mb-12 p-8 md:p-10 border-t-4 border-primary">
+        <div className="text-center mb-8">
+            <h2 className="font-headline text-3xl font-bold text-accent mb-2 flex items-center justify-center gap-3">
+              <BookOpen className="w-7 h-7 text-primary" />
+              What Is Autism? (Explained Simply)
+            </h2>
+            <p className="text-lg text-foreground/80">A simple, compassionate explanation for families beginning this journey.</p>
+        </div>
+        <div className="space-y-6 text-lg leading-relaxed text-foreground/90">
+            <p>
+                Autism Spectrum Disorder (ASD) is a developmental difference that affects how a child interacts, communicates, and processes the world around them. It’s not an illness. It’s not anyone’s fault. It’s simply a different way of experiencing life.
+            </p>
+            <div className="bg-[#F5F8F6] border-l-4 border-accent p-5 rounded-lg my-4">
+                <p className="font-semibold text-accent italic">The spectrum is wide — no two autistic children are the same.</p>
+            </div>
+            <ul className="space-y-4 pl-2">
+                <li className="flex items-start gap-3">
+                    <CheckCircle className="w-5 h-5 text-accent mt-1.5 flex-shrink-0" />
+                    <span>Many autistic children show signs between 12–36 months, though some signs can appear earlier or later.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                    <CheckCircle className="w-5 h-5 text-accent mt-1.5 flex-shrink-0" />
+                    <span>Early understanding helps families access support, therapy, and tools that can make daily life easier and help your child thrive.</span>
+                </li>
+            </ul>
+        </div>
+        <div className="bg-[#FFF8EC] rounded-lg p-5 mt-8 text-center text-sm text-foreground/80">
+            <p>Every child grows at their own pace. If you're wondering whether something feels different, you're not alone — many parents have asked the same questions.</p>
+        </div>
     </div>
+
 
     <div className="mb-12">
       <h2 className="font-headline text-3xl font-bold mb-6 text-accent">🔎 Common Early Signs (12–36 Months)</h2>
@@ -236,7 +254,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   }
 
   return (
-    <article className="bg-white">
+    <article className="bg-background">
       {image && (
         <header className="relative h-[60vh] min-h-[400px] w-full flex items-center justify-center text-center text-white">
           <Image
@@ -256,7 +274,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       )}
 
       <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-4xl mx-auto">
           <div className="bg-[#F7F0DD] border-l-4 border-primary p-5 rounded-lg mb-12 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
             <div>
