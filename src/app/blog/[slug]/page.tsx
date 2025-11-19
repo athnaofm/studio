@@ -70,8 +70,8 @@ const FirstSignsOfAutismContent = () => (
 
 
     <div className="mb-12">
-      <h2 className="font-headline text-3xl font-bold mb-4 text-accent text-center">Common Early Signs (12–36 Months)</h2>
-      <p className="mb-8 italic text-lg text-center">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
+      <h2 className="font-headline text-3xl font-bold mb-2 text-accent text-center">Common Early Signs (12–36 Months)</h2>
+      <p className="mb-8 italic text-lg text-center text-foreground/80">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
       
       <div className="space-y-10">
         <div>
@@ -157,14 +157,14 @@ const FirstSignsOfAutismContent = () => (
     </div>
 
     <div className="mb-12 bg-secondary rounded-xl shadow-lg p-8 md:p-10">
-      <h2 className="font-headline text-2xl md:text-3xl font-bold mb-4 text-accent">🩺 When Should Parents Seek Support?</h2>
+      <h2 className="font-headline text-2xl md:text-3xl font-bold mb-4 text-accent">When Should Parents Seek Support?</h2>
       <p className="mb-6 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
       
-      <div className="bg-[#FFF8EC] p-6 rounded-lg my-6">
+      <div className="my-6">
           <ul className="space-y-4 text-xl">
-            <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">Concern</span></li>
-            <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">Curiosity</span></li>
-            <li className="font-semibold flex items-center gap-3">👉 <span className="font-bold">The feeling that something is different</span></li>
+            <li className="font-semibold flex items-center gap-3"><span className="font-bold">Concern</span></li>
+            <li className="font-semibold flex items-center gap-3"><span className="font-bold">Curiosity</span></li>
+            <li className="font-semibold flex items-center gap-3"><span className="font-bold">The feeling that something is different</span></li>
           </ul>
       </div>
 
@@ -293,7 +293,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-[#F7F0DD] border-l-4 border-primary p-4 rounded-lg mb-8 shadow-sm flex items-start gap-4">
+          <div className="bg-[#F7F0DD] border-l-4 border-primary p-2 rounded-lg mb-8 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
             <div>
               <h3 className="font-bold text-base text-accent">Disclaimer</h3>
