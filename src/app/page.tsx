@@ -3,6 +3,7 @@ import { AboutSection } from '@/components/sections/about';
 import { ServicesSection } from '@/components/sections/services';
 import { TestimonialsSection } from '@/components/sections/testimonials';
 import { FaqSection } from '@/components/sections/faq';
+import { ContactSection } from '@/components/sections/contact';
 
 const faqItems = [
   {
@@ -23,7 +24,7 @@ const faqItems = [
   {
     question: 'How can I get involved or support HISEN?',
     answer:
-      'You can get involved by volunteering, donating, or partnering with us. Please contact us through the information in the footer to learn more about how you can contribute.',
+      'You can get involved by volunteering, donating, or partnering with us. Please use the contact form or email addresses in the footer to learn more about how you can contribute.',
   },
 ];
 
@@ -34,6 +35,7 @@ export default function Home() {
       <AboutSection />
       <ServicesSection />
       <TestimonialsSection />
+      <ContactSection />
       <FaqSection items={faqItems} />
     </>
   );

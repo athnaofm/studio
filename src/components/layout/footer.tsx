@@ -12,9 +12,9 @@ export function Footer() {
   ];
 
   return (
-    <footer id="contact" className="bg-accent text-accent-foreground">
-      <div className="container mx-auto px-4 py-12 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <footer id="footer" className="bg-accent text-accent-foreground py-8">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
           <div className="flex flex-col gap-6 items-start">
             <Link href="#home">
               <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
@@ -29,12 +29,9 @@ export function Footer() {
             </div>
           </div>
           
-          <div className="md:col-span-2">
-            <h3 className="font-headline text-xl font-bold mb-4 text-white">Contact Us</h3>
-            <p className="mb-6 text-sm text-gray-300">
-              For any inquiries, please reach out to the appropriate department. We are here to help.
-            </p>
-            <div className="grid grid-cols-2 gap-x-8 gap-y-6">
+          <div>
+            <h3 className="font-headline text-xl font-bold mb-4 text-white">Our Emails</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
               {contactEmails.map((contact) => (
                 <a key={contact.address} href={`mailto:${contact.address}`} className="flex items-start gap-3 group">
                   <Mail className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
