@@ -157,36 +157,34 @@ const FirstSignsOfAutismContent = () => (
     </div>
 
     <div className="mb-12 bg-secondary rounded-xl shadow-lg p-8 md:p-10">
-      <h2 className="font-headline text-2xl md:text-3xl font-bold mb-4 text-accent">When Should Parents Seek Support?</h2>
-      <p className="mb-6 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
+      <h2 className="font-headline text-2xl md:text-3xl font-bold mb-2 text-accent">When Should Parents Seek Support?</h2>
+      <p className="mb-4 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
       
-      <div className="my-6">
-          <ul className="space-y-4 text-xl">
-            <li className="font-semibold flex items-center gap-3"><span className="font-bold">Concern</span></li>
-            <li className="font-semibold flex items-center gap-3"><span className="font-bold">Curiosity</span></li>
-            <li className="font-semibold flex items-center gap-3"><span className="font-bold">The feeling that something is different</span></li>
-          </ul>
-      </div>
+      <ul className="list-disc list-inside mb-6 space-y-1">
+        <li>Concern</li>
+        <li>Curiosity</li>
+        <li>The feeling that something is different</li>
+      </ul>
 
-      <div className="grid md:grid-cols-2 gap-8 mt-8">
+      <div className="grid md:grid-cols-2 gap-x-8 gap-y-4 mt-6">
         <div>
-          <h3 className="mt-4 mb-3 font-headline text-xl font-bold text-accent">Professionals you can talk to:</h3>
-          <ul className="list-disc pl-5 space-y-2 text-lg">
+          <h3 className="font-headline text-xl font-bold text-accent mb-2">Professionals you can talk to:</h3>
+          <ul className="list-disc pl-5 space-y-1 text-lg">
             <li>Your family doctor or a pediatrician</li>
             <li>A speech-language pathologist or child psychologist</li>
             <li>Public health nurses or Autism assessment centers</li>
           </ul>
         </div>
         <div>
-          <h3 className="mt-4 mb-3 font-headline text-xl font-bold text-accent">In Alberta, families can access:</h3>
-          <ul className="list-disc pl-5 space-y-2 text-lg">
+          <h3 className="font-headline text-xl font-bold text-accent mb-2">In Alberta, families can access:</h3>
+          <ul className="list-disc pl-5 space-y-1 text-lg">
             <li>FSCD (Family Support for Children with Disabilities) funding</li>
             <li>PUF (Program Unit Funding) for preschoolers</li>
             <li>Early Intervention programs & School IEP/ISP supports</li>
           </ul>
         </div>
       </div>
-       <p className="mt-8 font-bold text-primary text-xl text-center">HISEN can guide you through all of these.</p>
+       <p className="mt-6 font-bold text-primary text-lg text-center">HISEN can guide you through all of these.</p>
     </div>
 
     <div className="my-16">
@@ -293,7 +291,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-[#F7F0DD] border-l-4 border-primary p-2 rounded-lg mb-8 shadow-sm flex items-start gap-4">
+          <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg mb-6 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
             <div>
               <h3 className="font-bold text-base text-accent">Disclaimer</h3>
