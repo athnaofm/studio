@@ -11,7 +11,7 @@ const content = {
     sponsors: [
       {
         name: 'Multicultural Health Brokers',
-        logoUrl: 'https://i.ibb.co/ZRSp61Q/555-1-1.png',
+        logoUrl: 'https://i.ibb.co/ZRSp61Q3/555-1-1.png',
         description: 'Supporting newcomer family health and settlement services.',
       },
       {
@@ -32,7 +32,7 @@ const content = {
     sponsors: [
       {
         name: 'Multicultural Health Brokers',
-        logoUrl: 'https://i.ibb.co/ZRSp61Q/555-1-1.png',
+        logoUrl: 'https://i.ibb.co/ZRSp61Q3/555-1-1.png',
         description: 'Apoyando la salud de las familias recién llegadas y los servicios de asentamiento.',
       },
       {
