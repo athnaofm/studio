@@ -96,6 +96,7 @@ export default {
         'warm-off-white': 'hsl(var(--warm-off-white))',
         'warm-cream': 'hsl(var(--warm-cream))',
         'warm-tip': 'hsl(var(--warm-tip))',
+        'neutral-800': '#262626',
       },
       borderRadius: {
         lg: 'var(--radius)',
