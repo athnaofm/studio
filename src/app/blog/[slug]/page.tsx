@@ -160,10 +160,10 @@ const FirstSignsOfAutismContent = () => (
       <h2 className="font-headline text-2xl md:text-3xl font-bold mb-2 text-accent">When Should Parents Seek Support?</h2>
       <p className="mb-4 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
       
-      <ul className="list-disc list-inside mb-6 space-y-1">
-        <li>Concern</li>
-        <li>Curiosity</li>
-        <li>The feeling that something is different</li>
+      <ul className="list-disc list-inside mb-6 space-y-0">
+        <li className="font-bold">Concern</li>
+        <li className="font-bold">Curiosity</li>
+        <li className="font-bold">The feeling that something is different</li>
       </ul>
 
       <div className="grid md:grid-cols-2 gap-x-8 gap-y-4 mt-6">
