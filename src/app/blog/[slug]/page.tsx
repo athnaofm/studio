@@ -160,7 +160,7 @@ const FirstSignsOfAutismContent = () => (
       <h2 className="font-headline text-2xl md:text-3xl font-bold mb-2 text-accent">When Should Parents Seek Support?</h2>
       <p className="mb-4 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
       
-      <ul className="list-disc list-inside mb-6 space-y-1">
+      <ul className="list-disc list-inside mb-6 space-y-1 leading-tight">
         <li className="font-bold">Concern</li>
         <li className="font-bold">Curiosity</li>
         <li className="font-bold">The feeling that something is different</li>
@@ -291,7 +291,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg my-6 shadow-sm flex items-start gap-4">
+          <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg my-4 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
             <div>
               <h3 className="font-bold text-base text-accent">Disclaimer</h3>
