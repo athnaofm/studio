@@ -14,6 +14,7 @@ const content = {
     sectionSubtitle: 'Provide practical, supportive articles for families navigating autism, education, and settling in Canada.',
     tagline: 'Autism • Newcomer Support • Parenting Tools',
     readMore: 'Read More',
+    viewAllGuides: 'View All Guides',
     guides: [
       {
         title: 'First Signs of Autism',
@@ -46,6 +47,7 @@ const content = {
     sectionSubtitle: 'Ofrecemos artículos prácticos y de apoyo para familias que navegan el autismo, la educación y el establecimiento en Canadá.',
     tagline: 'Autismo • Apoyo a Recién Llegados • Herramientas para Padres',
     readMore: 'Leer Más',
+    viewAllGuides: 'Ver Todas las Guías',
     guides: [
       {
         title: 'Primeros Signos de Autismo',
@@ -95,32 +97,36 @@ export function GuidesSection() {
           {t.guides.map((guide) => {
             const image = imagePlaceholders.find((p) => p.id === guide.imageId);
             return (
-              <Card key={guide.slug} className="overflow-hidden bg-background shadow-[0_8px_30px_rgb(0,0,0,0.15)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.2)] transition-shadow duration-300 flex flex-col">
-                {image && (
-                  <div className="relative h-48 w-full">
-                    <Image
-                      src={image.imageUrl}
-                      alt={guide.title}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={image.imageHint}
-                    />
-                  </div>
-                )}
-                <CardHeader>
-                  <CardTitle className="font-headline text-xl h-14 text-foreground">{guide.title}</CardTitle>
-                </CardHeader>
-                <CardContent className="flex flex-col flex-grow">
-                  <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
-                  <Button asChild className="mt-4 bg-primary hover:bg-primary/90 text-primary-foreground w-full sm:w-auto">
-                    <Link href={`/blog/${guide.slug}`}>
-                      {t.readMore} <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
-                </CardContent>
-              </Card>
+              <Link key={guide.slug} href={`/blog/${guide.slug}`} className="group block">
+                <Card className="overflow-hidden bg-background shadow-[0_8px_30px_rgb(0,0,0,0.15)] group-hover:shadow-[0_8px_30px_rgb(0,0,0,0.2)] transition-shadow duration-300 flex flex-col h-full">
+                  {image && (
+                    <div className="relative h-48 w-full">
+                      <Image
+                        src={image.imageUrl}
+                        alt={guide.title}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={image.imageHint}
+                      />
+                    </div>
+                  )}
+                  <CardHeader>
+                    <CardTitle className="font-headline text-xl h-14 text-foreground">{guide.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="flex flex-col flex-grow">
+                    <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
+                  </CardContent>
+                </Card>
+              </Link>
             );
           })}
+        </div>
+        <div className="mt-12 text-center">
+          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+            <Link href="/#guides">
+              {t.viewAllGuides} <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
         </div>
       </div>
     </section>
