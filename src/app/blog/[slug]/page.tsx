@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -472,6 +472,193 @@ const AutismInTeenageYearsContent = () => (
   </div>
 );
 
+const NewlyArrivedInCanadaContent = () => (
+  <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+    <div className="bg-secondary p-8 md:p-9 rounded-2xl shadow-lg">
+      <p className="mb-6">
+        Arriving in a new country is exciting—but it can also feel overwhelming, especially when navigating new systems in a different language while advocating for your child’s developmental, emotional, or educational needs.
+      </p>
+      <p>
+        This guide was created to help HISEN families understand the essential supports available in Canada and Alberta, and how to access them with confidence.
+      </p>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Stethoscope className="w-5 h-5 text-primary"/>1. Health Services</h3>
+      <p className="mb-4">
+        Understanding the Canadian health system is the most important first step—especially if your child needs developmental, psychological, or autism-related supports.
+      </p>
+      <h4 className="font-bold text-foreground mb-2">Register for Your Provincial Health Card (AHCIP)</h4>
+      <p className="mb-4">You need this card to access:</p>
+      <ul className="space-y-2 list-disc pl-5 mb-4">
+        <li>doctors</li>
+        <li>pediatricians</li>
+        <li>specialists</li>
+        <li>developmental clinics</li>
+        <li>emergency care</li>
+        <li>autism assessment services</li>
+      </ul>
+      <p className="mb-4 font-semibold">Apply as soon as possible after arriving.</p>
+      
+      <h4 className="font-bold text-foreground mt-6 mb-2">Accessing Medical Care</h4>
+      <p className="mb-4">If you don’t have a family doctor yet:</p>
+      <ul className="space-y-2 list-disc pl-5 mb-4">
+        <li>Visit a walk-in clinic</li>
+        <li>Call Health Link 811 (language interpretation available)</li>
+        <li>Ask clinics if they accept new patients</li>
+      </ul>
+
+      <h4 className="font-bold text-foreground mt-6 mb-2">Pediatric & Developmental Assessments</h4>
+      <p className="mb-4">Most specialists require a referral. You can request:</p>
+      <ul className="space-y-2 list-disc pl-5 mb-4">
+        <li>Pediatricians (for ages 0–18)</li>
+        <li>Child/Adolescent Psychiatrists</li>
+        <li>Speech-Language Pathologists</li>
+        <li>Occupational Therapists</li>
+        <li>Developmental Pediatricians</li>
+        <li>Autism assessment teams</li>
+      </ul>
+      
+      <div className="bg-muted border-l-4 border-primary p-4 rounded-lg mt-6">
+        <h5 className="font-bold text-primary mb-2">For Developmental Concerns (Autism, ADHD, etc.) — HISEN Actionable Guidance</h5>
+        <ul className="space-y-3 text-foreground/90 text-base">
+          <li className="flex items-start gap-3">
+            <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
+            <div><strong>Ask clearly for referrals.</strong><br/>Example: “I am concerned about autism/ADHD/learning differences. I need a referral for a Pediatrician or developmental specialist.”</div>
+          </li>
+          <li className="flex items-start gap-3">
+            <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
+            <div><strong>Bring documentation from your home country.</strong><br/>Even if it’s not in English, translated reports help speed up assessments.</div>
+          </li>
+          <li className="flex items-start gap-3">
+            <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
+            <div><strong>Explore Alberta Health Services (AHS) Programs.</strong><br/>These include developmental clinics, autism evaluations, and therapy supports.</div>
+          </li>
+           <li className="flex items-start gap-3">
+            <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
+            <div><strong>Be persistent.</strong><br/>If wait times are long, ask the clinic to add your child to the cancellation list or notify you of earlier openings.</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><School className="w-5 h-5 text-primary"/>2. Education System (The Teenage Years)</h3>
+        <p className="mb-4">In Alberta, schools must support each student according to their learning, cultural, and developmental needs.</p>
+        <h4 className="font-bold text-foreground mb-2">Your Child Has the Right To:</h4>
+        <ul className="space-y-2 list-disc pl-5 mb-4">
+            <li>Free public schooling until age 20 (or 21 in some cases)</li>
+            <li>English Language Learning (ELL) supports</li>
+            <li>Special education services</li>
+            <li>Accommodations for disabilities, learning differences, or developmental challenges</li>
+        </ul>
+        <h4 className="font-bold text-foreground mt-6 mb-2">Supports Schools Can Provide:</h4>
+        <ul className="space-y-2 list-disc pl-5 mb-4">
+            <li>IEPs/ISPs (Individualized Education Plans / Supports)</li>
+            <li>Modified or adapted assignments</li>
+            <li>Extended time and quiet testing spaces</li>
+            <li>Assistive technology (laptops, software, communication supports)</li>
+            <li>Breaks for emotional or sensory regulation</li>
+            <li>Culturally appropriate support</li>
+        </ul>
+        <h4 className="font-bold text-foreground mt-6 mb-2">For Teens with Autism, the school should address:</h4>
+        <ul className="space-y-2 list-disc pl-5 mb-4">
+            <li>Executive functioning (organization, planning, completing tasks)</li>
+            <li>Social-emotional regulation</li>
+            <li>Anxiety triggers (crowded hallways, noise, transitions)</li>
+            <li>Sensory needs (quiet spaces, flexible seating, headphones)</li>
+        </ul>
+        <div className="bg-muted p-4 rounded-lg mt-6 text-base italic">
+          <h5 className="font-bold text-primary mb-2 not-italic">HISEN Recommendations</h5>
+          <ul className="space-y-2 list-disc pl-5">
+              <li>Request a “Go-To Adult”: A teacher or EA your teen can check in with daily.</li>
+              <li>Ask for interpretation for all formal meetings. Schools must provide it when needed.</li>
+              <li>Attend all IEP meetings. Your voice matters in deciding your child’s goals and supports.</li>
+          </ul>
+        </div>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><HeartHandshake className="w-5 h-5 text-primary"/>3. Child & Family Development Supports</h3>
+        <p className="mb-4">These supports exist outside of school and are crucial for families raising children with developmental differences.</p>
+        <h4 className="font-bold text-foreground mb-2">Key Programs in Alberta:</h4>
+        <h5 className="font-semibold text-foreground/90 mt-4 mb-2">FSCD (Family Support for Children with Disabilities)</h5>
+        <p className="mb-4">Most important program for families with autistic or developmentally delayed children. It can fund:</p>
+        <ul className="space-y-2 list-disc pl-5 mb-4">
+            <li>respite care</li>
+            <li>behavioral/therapy supports</li>
+            <li>specialized services</li>
+            <li>parent coaching</li>
+            <li>some private assessments</li>
+        </ul>
+        <h5 className="font-semibold text-foreground/90 mt-4 mb-2">PUF (Program Unit Funding)</h5>
+        <p className="mb-4">For ages 2.5–6 (not applicable for teens, but useful for younger siblings).</p>
+        <h5 className="font-semibold text-foreground/90 mt-4 mb-2">Family Resource Networks (FRNs)</h5>
+        <p className="mb-4">Offer culturally informed programs, parent workshops, home visits, and referrals. Many have Spanish-speaking staff.</p>
+        <h5 className="font-semibold text-foreground/90 mt-4 mb-2">Autism Evaluations</h5>
+        <p>Can be accessed through AHS or private clinics (FSCD may cover a portion if needed).</p>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Globe className="w-5 h-5 text-primary"/>4. Community Settlement Supports</h3>
+        <p className="mb-4">Newcomers do not need to navigate Canada alone. Many organizations help with settlement, culture, and connection.</p>
+        <h4 className="font-bold text-foreground mb-2">Helpful Organizations in Alberta:</h4>
+        <ul className="space-y-3 list-disc pl-5 mb-4">
+            <li><strong>Multicultural Health Brokers (MCHB):</strong> Support families through health, culture, and system navigation.</li>
+            <li><strong>Settlement Agencies:</strong> Help with housing, jobs, ESL classes, government forms, and sometimes FSCD applications.</li>
+            <li><strong>Parent Support Groups:</strong> Connect with families who share similar journeys.</li>
+            <li><strong>Community Resource Centers:</strong> Provide programs, early learning activities, and family events.</li>
+        </ul>
+        <div className="bg-muted p-4 rounded-lg mt-6 text-base italic">
+          <h5 className="font-bold text-primary mb-2 not-italic">Why Community Support Matters</h5>
+          <p>These organizations help families:</p>
+          <ul className="space-y-2 list-disc pl-5 mt-2">
+            <li>reduce isolation</li>
+            <li>understand Canadian systems</li>
+            <li>access culturally safe supports</li>
+            <li>build confidence</li>
+          </ul>
+        </div>
+    </div>
+    
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><ClipboardCheck className="w-5 h-5 text-primary"/>5. Tips for New Families</h3>
+      <ul className="space-y-4">
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Stay Organized</h4>
+          <p>Keep school reports, medical documents, and ID in one folder. Save digital copies. Note dates of referrals and meetings.</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Use Interpretation</h4>
+          <p>You have the right to understand everything related to your child. Ask for interpretation at hospitals, schools, government agencies, and therapy centers.</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Prepare for Appointments</h4>
+          <p>Write questions beforehand. Bring reports or examples of concerns. Request written summaries.</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Advocate Calmly but Clearly</h4>
+          <p>You are your child’s voice. Persistence—not aggression—is the most effective strategy in Canada.</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Explore Your Community</h4>
+          <p>Local centers often offer free playgroups, youth activities, newcomer workshops, and mental health support.</p>
+        </li>
+      </ul>
+    </div>
+    
+    <div className="bg-accent/50 border-t-4 border-primary p-8 rounded-lg mt-12 text-center shadow-xl">
+        <h3 className="font-headline text-2xl font-bold text-foreground mb-4">Final Reminder</h3>
+        <p className="mb-4">
+          Canada has many supports for families—especially those navigating autism, trauma, developmental needs, and school transitions. You do not need to figure everything out alone.
+        </p>
+        <p className="font-semibold text-primary text-lg">
+          HISEN is here to guide you step by step with culturally respectful, Spanish-language, immigrant-centered support. We walk with you, advocate with you, and help your family build a strong foundation in Alberta.
+        </p>
+    </div>
+  </div>
+);
+
 
 const blogPosts = [
   {
@@ -493,10 +680,10 @@ const blogPosts = [
   {
     slug: 'newcomer-navigate-services',
     title: 'Newly Arrived in Canada: How to Navigate Services',
-    subtitle: 'A guide for newcomer families.',
+    subtitle: 'A Guide for Immigrant Families (With a Focus on Autism & Child Development)',
     preview: 'Step-by-step support for accessing health, education, and community services as a newcomer family.',
     imageId: 'guide-newcomer',
-    content: <p>Full content for "Newly Arrived in Canada" will go here. This page is a placeholder.</p>
+    content: <NewlyArrivedInCanadaContent />
   },
   {
     slug: 'advocate-for-your-child',
