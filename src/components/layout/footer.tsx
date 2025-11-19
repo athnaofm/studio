@@ -12,12 +12,13 @@ export function Footer() {
   ];
 
   return (
-    <footer id="footer" className="bg-accent text-accent-foreground py-8">
+    <footer id="footer" className="bg-accent text-accent-foreground py-12 md:py-16">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
-          <div className="flex flex-col gap-6 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+          {/* Left Column: Logo and Socials */}
+          <div className="md:col-span-1 flex flex-col items-start gap-6">
             <Link href="#home">
-              <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
+              <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={200} height={56} className="object-contain" />
             </Link>
             <p className="text-sm text-gray-300 max-w-xs">
               Building Bridges of Inclusion and Hope for Hispanic families in Alberta.
@@ -29,8 +30,10 @@ export function Footer() {
             </div>
           </div>
           
-          <div>
-            <h3 className="font-headline text-xl font-bold mb-4 text-white">Our Emails</h3>
+          {/* Right Column: Contact Info */}
+          <div className="md:col-span-2">
+            <h3 className="font-headline text-xl font-bold mb-2 text-white">Contact Us</h3>
+            <p className="text-gray-300 mb-6">For any inquiries, please reach out to the appropriate department. We are here to help.</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
               {contactEmails.map((contact) => (
                 <a key={contact.address} href={`mailto:${contact.address}`} className="flex items-start gap-3 group">
