@@ -47,11 +47,11 @@ export function ServicesSection() {
             align: 'start',
             loop: true,
           }}
-          className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto"
+          className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto px-4 sm:px-0"
         >
-          <CarouselContent>
+          <CarouselContent className="-ml-4">
             {services.map((service, index) => (
-              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+              <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
                  <div className="p-1 h-full">
                     <Card className="text-center flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 h-full">
                         <div className="mb-4 text-primary">
@@ -68,8 +68,8 @@ export function ServicesSection() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="left-[-50px] hidden sm:flex" />
-          <CarouselNext className="right-[-50px] hidden sm:flex" />
+          <CarouselPrevious className="left-[-12px] hidden sm:flex" />
+          <CarouselNext className="right-[-12px] hidden sm:flex" />
         </Carousel>
       </div>
     </section>
