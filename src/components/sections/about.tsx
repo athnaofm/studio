@@ -32,7 +32,7 @@ export function AboutSection() {
             </CardHeader>
             <CardContent className="flex-grow">
               <p className="text-foreground/90">
-                We accompany and strengthen Hispanic families in Alberta by providing guidance and equitable access to health, education, child development, neurodiversity, and community resource services.
+                We accompany and strengthen Hispanic families in Alberta by providing guidance, culturally respectful support, and equitable access to health, education, child development, neurodiversity, and community resource services. We strive to empower families to navigate complex systems with confidence, advocate effectively for their children, and access the programs and supports that best meet their needs. Through personalized assistance, education, and community connection, we help families feel seen, understood, and capable of building strong foundations for their future.
               </p>
             </CardContent>
           </Card>
@@ -45,7 +45,7 @@ export function AboutSection() {
             </CardHeader>
             <CardContent className="flex-grow">
               <p className="text-foreground/90">
-                A community where all Hispanic families can access the supports necessary for their well-being, inclusion, and full development without barriers.
+                A community where all Hispanic families in Alberta can access the services and resources they need for their well-being, inclusion, and full development without barriers. We envision a society where language, culture, or immigration status does not prevent families from thriving. By fostering collaboration, advocacy, and understanding between families, schools, healthcare providers, and community organizations, we aim to create an environment where every family feels empowered, supported, and able to realize their potential.
               </p>
             </CardContent>
           </Card>
