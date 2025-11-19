@@ -1,3 +1,4 @@
+
 import { HeroSection } from '@/components/sections/hero';
 import { AboutSection } from '@/components/sections/about';
 import { ServicesSection } from '@/components/sections/services';
@@ -40,9 +41,9 @@ export default function Home() {
       <ServicesSection />
       <TestimonialsSection />
       <EventsSection />
-      <ContactSection />
       <SponsorsSection />
       <FaqSection items={faqItems} />
+      <ContactSection />
     </>
   );
 }
