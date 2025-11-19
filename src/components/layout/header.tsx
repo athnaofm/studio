@@ -12,6 +12,7 @@ import { useLanguage } from '@/context/language-context';
 const navContent = {
   en: {
     home: 'Home',
+    blog: 'Blog',
     about: 'About Us',
     services: 'Services',
     testimonials: 'Testimonials',
@@ -24,6 +25,7 @@ const navContent = {
   },
   es: {
     home: 'Inicio',
+    blog: 'Blog',
     about: 'Nosotros',
     services: 'Servicios',
     testimonials: 'Testimonios',
@@ -44,6 +46,7 @@ export function Header() {
 
   const navLinks = [
     { href: '/#home', label: t.home },
+    { href: '/#guides', label: t.blog },
     { href: '/#about', label: t.about },
     { href: '/#services', label: t.services },
     { href: '/#events', label: t.events },
