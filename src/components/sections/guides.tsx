@@ -125,9 +125,9 @@ export function GuidesSection() {
     <section id="guides" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <Tabs defaultValue="newcomer" className="w-full">
-          <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-8">
-            <TabsTrigger value="newcomer">{t.newcomerTab}</TabsTrigger>
-            <TabsTrigger value="neurodiverse">{t.neurodiverseTab}</TabsTrigger>
+          <TabsList className="grid w-full max-w-lg mx-auto grid-cols-2 mb-12 h-auto p-2">
+            <TabsTrigger value="newcomer" className="py-2.5 text-base">{t.newcomerTab}</TabsTrigger>
+            <TabsTrigger value="neurodiverse" className="py-2.5 text-base">{t.neurodiverseTab}</TabsTrigger>
           </TabsList>
           
           <TabsContent value="newcomer">
