@@ -18,7 +18,7 @@ export function Footer() {
           {/* Left Column: Logo and Socials */}
           <div className="md:col-span-1 flex flex-col items-start gap-6">
             <Link href="#home">
-              <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={200} height={56} className="object-contain filter invert" />
+              <Image src="https://i.ibb.co/3sCDBWc/HISEN-logo-primary.png" alt="HISEN Logo" width={200} height={56} className="object-contain" />
             </Link>
             <p className="text-sm text-foreground/80 max-w-xs">
               Building Bridges of Inclusion and Hope for Hispanic families in Alberta.
