@@ -549,7 +549,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             </div>
           </div>
           
-          <div className="prose prose-lg max-w-none mx-auto leading-relaxed text-lg">
+          <div className="prose prose-lg max-w-none mx-auto leading-relaxed text-lg not-prose">
             {post.content}
           </div>
 
