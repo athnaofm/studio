@@ -38,7 +38,7 @@ export function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="#home" className="flex items-center gap-2" onClick={() => setIsOpen(false)}>
-          <Image src="https://i.ibb.co/6JHRqJCX/hisenlogo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
+          <Image src="https://i.ibb.co/trZZx2Z/hisenlogoo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-6">
