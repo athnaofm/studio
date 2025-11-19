@@ -1,5 +1,8 @@
+'use client';
+
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { LifeBuoy, BrainCircuit, School, HeartPulse, Users } from 'lucide-react';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 const services = [
   {
@@ -39,21 +42,35 @@ export function ServicesSection() {
             We offer a range of culturally-sensitive services to empower Hispanic families.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
-          {services.map((service, index) => (
-            <Card key={index} className="text-center flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-              <div className="mb-4 text-primary">
-                <service.icon className="w-12 h-12" />
-              </div>
-              <CardHeader className="p-0 mb-2">
-                <CardTitle className="font-headline text-xl">{service.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="p-0">
-                <p className="text-foreground/80 text-sm">{service.description}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
+        <Carousel
+          opts={{
+            align: 'start',
+            loop: true,
+          }}
+          className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto"
+        >
+          <CarouselContent>
+            {services.map((service, index) => (
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                 <div className="p-1 h-full">
+                    <Card className="text-center flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 h-full">
+                        <div className="mb-4 text-primary">
+                            <service.icon className="w-12 h-12" />
+                        </div>
+                        <CardHeader className="p-0 mb-2">
+                            <CardTitle className="font-headline text-xl">{service.title}</CardTitle>
+                        </CardHeader>
+                        <CardContent className="p-0">
+                            <p className="text-foreground/80 text-sm">{service.description}</p>
+                        </CardContent>
+                    </Card>
+                 </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="left-[-50px] hidden sm:flex" />
+          <CarouselNext className="right-[-50px] hidden sm:flex" />
+        </Carousel>
       </div>
     </section>
   );
