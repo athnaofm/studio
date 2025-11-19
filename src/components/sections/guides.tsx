@@ -46,7 +46,27 @@ const content = {
         preview: 'Understanding communication, emotional changes, and school transitions during adolescence.',
         slug: 'autism-in-teenage-years',
         imageId: 'guide-autism-teen'
-      }
+      },
+    ],
+    extraNeurodiverseGuides: [
+      {
+        title: 'Guide to Early Signs of Autism',
+        preview: 'Recognize developmental differences early to access support, resources, and tailored care for your child.',
+        slug: 'guide-early-signs-autism',
+        imageId: 'guide-early-signs'
+      },
+      {
+        title: 'Sample Letters for Schools and Doctors',
+        preview: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
+        slug: 'sample-letters',
+        imageId: 'guide-sample-letters'
+      },
+      {
+        title: 'Waitlist Information and Appointment Preparation',
+        preview: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
+        slug: 'waitlist-preparation',
+        imageId: 'guide-waitlist-prep'
+      },
     ]
   },
   es: {
@@ -86,6 +106,26 @@ const content = {
         slug: 'autism-in-teenage-years',
         imageId: 'guide-autism-teen'
       },
+    ],
+    extraNeurodiverseGuides: [
+      {
+        title: 'Guía de los Primeros Signos de Autismo',
+        preview: 'Reconozca las diferencias de desarrollo temprano para acceder a apoyo, recursos y atención personalizada para su hijo.',
+        slug: 'guide-early-signs-autism',
+        imageId: 'guide-early-signs'
+      },
+      {
+        title: 'Cartas de Muestra para Escuelas y Médicos',
+        preview: 'Plantillas y ejemplos para comunicar eficazmente las necesidades de su hijo a maestros, administradores y proveedores de atención médica.',
+        slug: 'sample-letters',
+        imageId: 'guide-sample-letters'
+      },
+      {
+        title: 'Información sobre Listas de Espera y Preparación de Citas',
+        preview: 'Consejos prácticos para gestionar listas de espera, organizar citas y maximizar el acceso de su hijo a evaluaciones y apoyo oportunos.',
+        slug: 'waitlist-preparation',
+        imageId: 'guide-waitlist-prep'
+      },
     ]
   }
 };
@@ -119,11 +159,13 @@ const GuideCard = ({ guide }: { guide: { title: string; preview: string; slug: s
 
 interface GuidesSectionProps {
   showViewAllButton?: boolean;
+  showAllGuides?: boolean;
 }
 
-export function GuidesSection({ showViewAllButton = true }: GuidesSectionProps) {
+export function GuidesSection({ showViewAllButton = true, showAllGuides = false }: GuidesSectionProps) {
   const { language } = useLanguage();
   const t = content[language];
+  const neurodiverseGuides = showAllGuides ? [...t.neurodiverseGuides, ...t.extraNeurodiverseGuides] : t.neurodiverseGuides;
 
   return (
     <section id="guides" className="py-16 md:py-24 bg-secondary">
@@ -158,7 +200,7 @@ export function GuidesSection({ showViewAllButton = true }: GuidesSectionProps) 
                 </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              {t.neurodiverseGuides.map((guide) => (
+              {neurodiverseGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
             </div>

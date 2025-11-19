@@ -65,6 +65,24 @@
       "description": "A parent and teacher in a positive meeting, discussing a child's education.",
       "imageUrl": "https://i.pinimg.com/736x/76/72/08/7672084bb9e5a5336b500a62c7c97bc9.jpg",
       "imageHint": "parent teacher"
+    },
+    {
+      "id": "guide-early-signs",
+      "description": "A child's hand reaching for a parent's hand.",
+      "imageUrl": "https://images.unsplash.com/photo-1666888735957-f85479e76e11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlsZCUyMGhhbmR8ZW58MHx8fHwxNzYzNTg0NzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child hand"
+    },
+    {
+      "id": "guide-sample-letters",
+      "description": "A fountain pen writing a letter on textured paper.",
+      "imageUrl": "https://images.unsplash.com/photo-1634562876572-5abe57afcceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3cml0aW5nJTIwbGV0dGVyfGVufDB8fHx8MTc2MzQ2NDk3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "writing letter"
+    },
+    {
+      "id": "guide-waitlist-prep",
+      "description": "A calendar with appointments and notes.",
+      "imageUrl": "https://images.unsplash.com/photo-1633526543814-9718c8922b7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYWxlbmRhciUyMGFwcG9pbnRtZW50fGVufDB8fHx8MTc2MzQ4NjYyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calendar appointment"
     }
   ]
 }

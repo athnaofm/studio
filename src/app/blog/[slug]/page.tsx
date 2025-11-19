@@ -770,6 +770,16 @@ const AdvocateForYourChildContent = () => (
   </div>
 );
 
+const PlaceholderContent = ({ title }: { title: string }) => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+      <div className="bg-secondary p-8 rounded-2xl shadow-lg">
+        <h3 className="font-headline text-2xl font-bold text-primary mb-4">{title}</h3>
+        <p>
+          Content for this guide is coming soon. Please check back later.
+        </p>
+      </div>
+    </div>
+  );
 
 const blogPosts = [
   {
@@ -803,6 +813,30 @@ const blogPosts = [
     preview: 'Learn how to communicate with teachers, request supports, and understand your child’s rights.',
     imageId: 'guide-advocacy',
     content: <AdvocateForYourChildContent />
+  },
+  {
+    slug: 'guide-early-signs-autism',
+    title: 'Guide to Early Signs of Autism',
+    subtitle: 'Recognize developmental differences early to access support, resources, and tailored care for your child.',
+    preview: 'Recognize developmental differences early to access support, resources, and tailored care for your child.',
+    imageId: 'guide-early-signs',
+    content: <PlaceholderContent title="Guide to Early Signs of Autism" />
+  },
+  {
+    slug: 'sample-letters',
+    title: 'Sample Letters for Schools and Doctors',
+    subtitle: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
+    preview: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
+    imageId: 'guide-sample-letters',
+    content: <PlaceholderContent title="Sample Letters for Schools and Doctors" />
+  },
+  {
+    slug: 'waitlist-preparation',
+    title: 'Waitlist Information and Appointment Preparation',
+    subtitle: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
+    preview: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
+    imageId: 'guide-waitlist-prep',
+    content: <PlaceholderContent title="Waitlist Information and Appointment Preparation" />
   }
 ];
 
@@ -860,7 +894,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           </div>
 
           <div className="text-center mt-16">
-            <Link href="/#guides" className="text-primary hover:underline text-lg">
+            <Link href="/blog" className="text-primary hover:underline text-lg">
               &larr; Back to All Guides
             </Link>
           </div>
