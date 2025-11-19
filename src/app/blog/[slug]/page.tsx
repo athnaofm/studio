@@ -16,8 +16,8 @@ const FirstSignsOfAutismContent = () => (
       ></div>
       
       <div className="relative p-7 md:p-8 pl-10">
-        <div className="space-y-5 text-neutral-800 text-lg leading-relaxed font-handwriting text-[21px]">
-           <h3 className="font-handwriting text-2xl font-bold mb-4 flex items-center gap-3 text-neutral-800">
+        <div className="space-y-5 text-lg leading-relaxed font-handwriting text-[21px] text-primary-foreground">
+           <h3 className="font-handwriting text-2xl font-bold mb-4 flex items-center gap-3 text-primary-foreground">
              <Heart className="w-6 h-6 text-primary" />
              A Message to Parents
            </h3>
