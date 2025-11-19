@@ -34,7 +34,7 @@ export function Footer() {
             <p className="mb-6 text-sm text-gray-300 text-center md:text-left">
               For any inquiries, please reach out to the appropriate department. We are here to help.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+            <div className="grid grid-cols-2 gap-x-8 gap-y-6">
               {contactEmails.map((contact) => (
                 <a key={contact.address} href={`mailto:${contact.address}`} className="flex items-center gap-3 group">
                   <Mail className="h-5 w-5 text-primary flex-shrink-0" />
