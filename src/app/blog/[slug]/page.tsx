@@ -228,9 +228,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
       </div>
       <div className="mt-8 text-center">
-        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-[hsl(var(--primary-foreground))] font-bold text-lg">
-          <Link href="/#contact" className="no-underline">HISEN can guide you through all of these.</Link>
-        </Button>
+        <p className="text-foreground/90 font-bold text-lg">HISEN can guide you through all of these.</p>
       </div>
     </div>
 
