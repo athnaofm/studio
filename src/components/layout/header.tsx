@@ -91,19 +91,16 @@ export function Header() {
           ))}
             <div className='flex items-center gap-2'>
                 <p className="text-sm font-medium text-foreground hover:text-primary transition-colors">
-                  <Link href="#faq">{t.faq}</Link>
+                  <Link href="/#faq">{t.faq}</Link>
                 </p>
                 <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary" onClick={handleLanguageToggle}>
                   <Globe className="mr-2 h-4 w-4" />
                   {t.language}
                 </Button>
+                <p className="text-sm font-medium text-foreground hover:text-primary transition-colors">
+                  <Link href="/sponsors">{t.sponsors}</Link>
+                </p>
             </div>
-            <Link
-              href='/sponsors'
-              className="text-sm font-medium text-foreground hover:text-primary transition-colors"
-            >
-              {t.sponsors}
-            </Link>
         </nav>
 
         <div className="flex items-center gap-4">
