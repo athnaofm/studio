@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
@@ -15,6 +15,7 @@ const navLinks = [
   { href: '#events', label: 'Events' },
   { href: '#contact', label: 'Contact' },
   { href: '#faq', label: 'FAQ' },
+  { href: '#sponsors', label: 'Sponsors' },
 ];
 
 export function Header() {
@@ -41,7 +42,7 @@ export function Header() {
           <Image src="https://i.ibb.co/trZZx2Z/hisenlogoo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
         </Link>
 
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden md:flex items-center gap-4">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -51,6 +52,10 @@ export function Header() {
               {link.label}
             </Link>
           ))}
+          <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary">
+            <Globe className="mr-2 h-4 w-4" />
+            Español
+          </Button>
         </nav>
 
         <div className="flex items-center gap-4">
@@ -82,6 +87,10 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
+             <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary" onClick={() => setIsOpen(false)}>
+                <Globe className="mr-2 h-4 w-4" />
+                Español
+            </Button>
             <Button asChild className="mt-4 bg-primary hover:bg-primary/90 text-primary-foreground" onClick={() => setIsOpen(false)}>
               <Link href="#contact">Get Involved</Link>
             </Button>
