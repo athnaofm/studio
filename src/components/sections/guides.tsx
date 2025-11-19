@@ -14,7 +14,7 @@ const content = {
     sectionSubtitle: 'Provide practical, supportive articles for families navigating autism, education, and settling in Canada.',
     tagline: 'Autism • Newcomer Support • Parenting Tools',
     readMore: 'Read More',
-    viewAllGuides: 'View All Guides',
+    viewAllBlogs: 'View All Blogs',
     guides: [
       {
         title: 'First Signs of Autism',
@@ -47,7 +47,7 @@ const content = {
     sectionSubtitle: 'Ofrecemos artículos prácticos y de apoyo para familias que navegan el autismo, la educación y el establecimiento en Canadá.',
     tagline: 'Autismo • Apoyo a Recién Llegados • Herramientas para Padres',
     readMore: 'Leer Más',
-    viewAllGuides: 'Ver Todas las Guías',
+    viewAllBlogs: 'Ver Todos los Blogs',
     guides: [
       {
         title: 'Primeros Signos de Autismo',
@@ -124,7 +124,7 @@ export function GuidesSection() {
         <div className="mt-12 text-center">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
             <Link href="/#guides">
-              {t.viewAllGuides} <ArrowRight className="ml-2 h-4 w-4" />
+              {t.viewAllBlogs} <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </Button>
         </div>
