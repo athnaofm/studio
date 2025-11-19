@@ -10,15 +10,17 @@ import { Button } from '@/components/ui/button';
 const FirstSignsOfAutismContent = () => (
   <>
     <div className="bg-[#F7F0DD] border-l-4 border-primary p-6 rounded-lg mb-12 shadow-sm">
-      <h3 className="font-headline text-2xl font-bold text-accent mb-3 flex items-center gap-2"><Heart className="w-6 h-6 text-primary"/> A Message to Parents</h3>
-      <div className="space-y-4 text-foreground/90">
+      <h3 className="font-headline text-2xl font-bold text-accent mb-4 flex items-center gap-2">
+        <Heart className="w-6 h-6 text-primary" /> A Message to Parents
+      </h3>
+      <div className="space-y-5 text-foreground/90 text-lg">
         <p>
-          If you’re reading this article, you might be wondering whether your child is developing differently — and that alone tells us something important: You’re paying attention. You’re trying to understand. You care deeply.
+          If you’re reading this article, you might be wondering whether your child is developing differently — and that alone tells us something important: <span className="font-semibold">You’re paying attention. You’re trying to understand. You care deeply.</span>
         </p>
         <p>
           Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
         </p>
-        <p className="font-semibold text-accent">
+        <p className="font-semibold text-accent text-xl">
           You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
         </p>
         <p>
