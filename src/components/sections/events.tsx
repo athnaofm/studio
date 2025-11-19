@@ -3,7 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { Carousel, CarouselContent, CarouselItem, CarouselApi } from '@/components/ui/carousel';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from '@/components/ui/carousel';
 import { Calendar, Clock } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -65,7 +65,7 @@ export function EventsSection() {
             align: 'start',
             loop: true,
           }}
-          className="w-full max-w-sm md:max-w-2xl lg:max-w-6xl mx-auto"
+          className="w-full max-w-sm md:max-w-2xl lg:max-w-5xl xl:max-w-6xl mx-auto"
         >
           <CarouselContent className="-ml-4">
             {events.map((event) => {
@@ -108,6 +108,8 @@ export function EventsSection() {
               );
             })}
           </CarouselContent>
+          <CarouselPrevious className="hidden md:flex" />
+          <CarouselNext className="hidden md:flex" />
         </Carousel>
         <div className="flex justify-center gap-2 mt-8">
           {events.map((_, index) => (

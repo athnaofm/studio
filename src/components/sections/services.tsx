@@ -2,7 +2,7 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { LifeBuoy, BrainCircuit, School, HeartPulse, Users } from 'lucide-react';
-import { Carousel, CarouselContent, CarouselItem, CarouselApi } from '@/components/ui/carousel';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from '@/components/ui/carousel';
 import React from 'react';
 
 const services = [
@@ -64,7 +64,7 @@ export function ServicesSection() {
             align: 'start',
             loop: true,
           }}
-          className="w-full max-w-sm md:max-w-2xl lg:max-w-4xl mx-auto px-4 sm:px-0"
+          className="w-full max-w-sm md:max-w-2xl lg:max-w-5xl xl:max-w-6xl mx-auto"
         >
           <CarouselContent className="-ml-4">
             {services.map((service, index) => (
@@ -85,8 +85,10 @@ export function ServicesSection() {
               </CarouselItem>
             ))}
           </CarouselContent>
+          <CarouselPrevious className="hidden md:flex" />
+          <CarouselNext className="hidden md:flex" />
         </Carousel>
-        <div className="flex justify-center gap-2 mt-4">
+        <div className="flex justify-center gap-2 mt-8">
           {services.map((_, index) => (
             <button
               key={index}

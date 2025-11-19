@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
-import { Carousel, CarouselContent, CarouselItem, CarouselApi } from '@/components/ui/carousel';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from '@/components/ui/carousel';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Star } from 'lucide-react';
 import React from 'react';
@@ -60,13 +60,13 @@ export function TestimonialsSection() {
             align: 'start',
             loop: true,
           }}
-          className="w-full max-w-4xl mx-auto"
+          className="w-full max-w-xl md:max-w-4xl mx-auto"
         >
           <CarouselContent>
             {testimonials.map((testimonial) => {
               const avatar = imagePlaceholders.find(p => p.id === testimonial.avatarId);
               return (
-                <CarouselItem key={testimonial.id}>
+                <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/1">
                   <div className="p-1">
                     <Card className="overflow-hidden shadow-lg">
                       <CardContent className="flex flex-col items-center justify-center p-8 text-center">
@@ -92,8 +92,10 @@ export function TestimonialsSection() {
               );
             })}
           </CarouselContent>
+          <CarouselPrevious className="hidden md:flex" />
+          <CarouselNext className="hidden md:flex" />
         </Carousel>
-        <div className="flex justify-center gap-2 mt-4">
+        <div className="flex justify-center gap-2 mt-8">
           {testimonials.map((_, index) => (
             <button
               key={index}
