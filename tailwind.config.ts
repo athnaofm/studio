@@ -93,6 +93,9 @@ export default {
         'soft-red': 'hsl(var(--soft-red))',
         'notebook-bg': 'hsl(var(--notebook-bg))',
         'notebook-lines': 'hsl(var(--notebook-lines))',
+        'warm-off-white': '#FFFDF7',
+        'warm-cream': '#FFF8EC',
+        'warm-tip': '#FFF3D9',
       },
       borderRadius: {
         lg: 'var(--radius)',
