@@ -8,7 +8,6 @@ import { FaqSection } from '@/components/sections/faq';
 import { ContactSection } from '@/components/sections/contact';
 import { EventsSection } from '@/components/sections/events';
 import { GuidesSection } from '@/components/sections/guides';
-import { SponsorsSection } from '@/components/sections/sponsors';
 import { useLanguage } from '@/context/language-context';
 
 const faqContent = {
@@ -72,7 +71,6 @@ export default function Home() {
       <TestimonialsSection />
       <FaqSection items={faqItems} />
       <ContactSection />
-      <SponsorsSection />
     </>
   );
 }
