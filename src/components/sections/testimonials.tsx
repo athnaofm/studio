@@ -2,9 +2,10 @@
 
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import { Carousel, CarouselContent, CarouselItem, CarouselApi } from '@/components/ui/carousel';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Star } from 'lucide-react';
+import React from 'react';
 
 const testimonials = [
   {
@@ -29,6 +30,20 @@ const testimonials = [
 
 export function TestimonialsSection() {
   const imagePlaceholders = PlaceHolderImages;
+  const [api, setApi] = React.useState<CarouselApi>()
+  const [current, setCurrent] = React.useState(0)
+ 
+  React.useEffect(() => {
+    if (!api) {
+      return
+    }
+ 
+    setCurrent(api.selectedScrollSnap())
+ 
+    api.on("select", () => {
+      setCurrent(api.selectedScrollSnap())
+    })
+  }, [api])
 
   return (
     <section id="testimonials" className="py-16 md:py-24 bg-white">
@@ -40,6 +55,7 @@ export function TestimonialsSection() {
           </p>
         </div>
         <Carousel
+          setApi={setApi}
           opts={{
             align: 'start',
             loop: true,
@@ -76,9 +92,19 @@ export function TestimonialsSection() {
               );
             })}
           </CarouselContent>
-          <CarouselPrevious className="left-[-50px] hidden sm:flex" />
-          <CarouselNext className="right-[-50px] hidden sm:flex" />
         </Carousel>
+        <div className="flex justify-center gap-2 mt-4">
+          {testimonials.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => api?.scrollTo(index)}
+              className={`h-2 w-2 rounded-full transition-colors ${
+                current === index ? 'bg-primary' : 'bg-primary/30'
+              }`}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

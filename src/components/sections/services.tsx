@@ -2,7 +2,8 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { LifeBuoy, BrainCircuit, School, HeartPulse, Users } from 'lucide-react';
-import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import { Carousel, CarouselContent, CarouselItem, CarouselApi } from '@/components/ui/carousel';
+import React from 'react';
 
 const services = [
   {
@@ -33,6 +34,21 @@ const services = [
 ];
 
 export function ServicesSection() {
+  const [api, setApi] = React.useState<CarouselApi>()
+  const [current, setCurrent] = React.useState(0)
+ 
+  React.useEffect(() => {
+    if (!api) {
+      return
+    }
+ 
+    setCurrent(api.selectedScrollSnap())
+ 
+    api.on("select", () => {
+      setCurrent(api.selectedScrollSnap())
+    })
+  }, [api])
+
   return (
     <section id="services" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
@@ -43,6 +59,7 @@ export function ServicesSection() {
           </p>
         </div>
         <Carousel
+          setApi={setApi}
           opts={{
             align: 'start',
             loop: true,
@@ -68,9 +85,19 @@ export function ServicesSection() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="left-[-12px] hidden sm:flex" />
-          <CarouselNext className="right-[-12px] hidden sm:flex" />
         </Carousel>
+        <div className="flex justify-center gap-2 mt-4">
+          {services.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => api?.scrollTo(index)}
+              className={`h-2 w-2 rounded-full transition-colors ${
+                current === index ? 'bg-primary' : 'bg-primary/30'
+              }`}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

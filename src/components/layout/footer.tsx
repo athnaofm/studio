@@ -14,7 +14,7 @@ export function Footer() {
   return (
     <footer id="contact" className="bg-accent text-accent-foreground">
       <div className="container mx-auto px-4 py-12 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
              <Link href="#home" className="flex justify-center md:justify-start mb-4">
                 <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={180} height={50} className="object-contain" />
@@ -29,7 +29,7 @@ export function Footer() {
              </div>
           </div>
           
-          <div className="lg:col-span-2">
+          <div className="md:col-span-2">
             <h3 className="font-headline text-xl font-bold mb-4 text-white text-center md:text-left">Contact Us</h3>
             <p className="mb-6 text-sm text-gray-300 text-center md:text-left">
               For any inquiries, please reach out to the appropriate department. We are here to help.
