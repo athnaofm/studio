@@ -40,9 +40,9 @@
     --soft-red: 0 62% 69%;
     --notebook-bg: 151 31% 12%;
     --notebook-lines: 151 31% 25%;
-    --warm-off-white: 151 31% 10%;
-    --warm-cream: 151 31% 12%;
-    --warm-tip: 151 31% 15%;
+    --warm-off-white: 151 31% 12%;
+    --warm-cream: 151 31% 15%;
+    --warm-tip: 151 31% 20%;
   }
   .dark {
     --background: 151 31% 10%;
@@ -80,9 +80,9 @@
     --soft-red: 0 62% 69%;
     --notebook-bg: 151 31% 12%;
     --notebook-lines: 151 31% 25%;
-    --warm-off-white: 151 31% 10%;
-    --warm-cream: 151 31% 12%;
-    --warm-tip: 151 31% 15%;
+    --warm-off-white: 151 31% 12%;
+    --warm-cream: 151 31% 15%;
+    --warm-tip: 151 31% 20%;
   }
 }
 
