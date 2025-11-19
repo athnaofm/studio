@@ -70,7 +70,7 @@ const FirstSignsOfAutismContent = () => (
 
 
     <div className="mb-12">
-      <h2 className="font-headline text-3xl font-bold mb-6 text-accent">Common Early Signs (12–36 Months)</h2>
+      <h2 className="font-headline text-3xl font-bold mb-6 text-accent text-center">Common Early Signs (12–36 Months)</h2>
       <p className="mb-8 italic text-lg text-center">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
       
       <div className="space-y-10">
