@@ -1,0 +1,60 @@
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { LifeBuoy, BrainCircuit, School, HeartPulse, Users } from 'lucide-react';
+
+const services = [
+  {
+    icon: LifeBuoy,
+    title: 'Support Line & Family Support',
+    description: 'Resource navigation, social programs, appointments, and general assistance.',
+  },
+  {
+    icon: BrainCircuit,
+    title: 'Neurodiversity & Child Development',
+    description: 'Support for Autism, delays, FSCD/PUF, school meetings, and IEP/ISP.',
+  },
+  {
+    icon: School,
+    title: 'Education & School Support',
+    description: 'Communication with schools, cultural adaptation, and family participation.',
+  },
+  {
+    icon: HeartPulse,
+    title: 'Family Health & Well-being',
+    description: 'Mental health resources, support groups, and referrals.',
+  },
+  {
+    icon: Users,
+    title: 'Community Integration',
+    description: 'Support for newcomers, external referrals, and network-building.',
+  },
+];
+
+export function ServicesSection() {
+  return (
+    <section id="services" className="py-16 md:py-24 bg-secondary">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Programs & Services</h2>
+          <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+            We offer a range of culturally-sensitive services to empower Hispanic families.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+          {services.map((service, index) => (
+            <Card key={index} className="text-center flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+              <div className="mb-4 text-primary">
+                <service.icon className="w-12 h-12" />
+              </div>
+              <CardHeader className="p-0 mb-2">
+                <CardTitle className="font-headline text-xl">{service.title}</CardTitle>
+              </CardHeader>
+              <CardContent className="p-0">
+                <p className="text-foreground/80 text-sm">{service.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

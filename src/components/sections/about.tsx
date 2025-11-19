@@ -1,0 +1,56 @@
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { CheckCircle } from 'lucide-react';
+
+const values = ['Inclusion', 'Cultural Respect', 'Dignity', 'Transparency', 'Community', 'Empowerment'];
+
+export function AboutSection() {
+  return (
+    <section id="about" className="py-16 md:py-24 bg-white">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">About HISEN</h2>
+          <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+            We are a nonprofit organization dedicated to supporting Hispanic families in Alberta.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-8 items-start">
+          <Card className="shadow-lg">
+            <CardHeader>
+              <CardTitle className="font-headline text-2xl text-primary">Our Mission</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-foreground/90">
+                We accompany and strengthen Hispanic families in Alberta by providing guidance and equitable access to health, education, child development, neurodiversity, and community resource services.
+              </p>
+            </CardContent>
+          </Card>
+          <Card className="shadow-lg">
+            <CardHeader>
+              <CardTitle className="font-headline text-2xl text-primary">Our Vision</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-foreground/90">
+                A community where all Hispanic families can access the supports necessary for their well-being, inclusion, and full development without barriers.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+
+        <div className="mt-16">
+          <h3 className="font-headline text-2xl md:text-3xl font-bold text-center text-accent mb-8">Our Values</h3>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
+            {values.map((value) => (
+              <div key={value} className="flex flex-col items-center">
+                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-3">
+                    <CheckCircle className="w-8 h-8 text-primary" />
+                </div>
+                <span className="font-semibold text-foreground">{value}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
