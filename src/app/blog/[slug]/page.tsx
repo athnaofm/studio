@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -659,6 +659,117 @@ const NewlyArrivedInCanadaContent = () => (
   </div>
 );
 
+const AdvocateForYourChildContent = () => (
+  <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+    <div className="bg-secondary p-8 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-2xl font-bold text-primary mb-4">Why Advocacy Matters</h3>
+      <p>
+        Parents know their child best. In Canadian schools, collaboration between families and teachers is essential for student success. For newcomer families, advocacy means ensuring your child's needs—both for learning and for cultural integration—are recognized and supported.
+      </p>
+      <p className="mt-4 font-semibold text-primary italic">Your voice is the most important tool your child has!</p>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Lightbulb className="w-5 h-5 text-primary"/>Start With the Right Mindset</h3>
+      <p className="mb-4">When you are new to the system, it is easy to feel intimidated. Remember, you are your child's expert.</p>
+      <ul className="space-y-4">
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Approach conversations as teamwork:</h4>
+          <p>Schools are focused on finding solutions. View teachers and administrators as partners in your child’s success, not obstacles.</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Be respectful but assertive:</h4>
+          <p>It's okay to ask tough questions gently. Use phrases that start with “I am concerned about…” or “What specific support can the school provide for…”</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground mb-1">Bring concrete examples of what your child struggles with:</h4>
+          <ul className="list-disc pl-5 mt-2 space-y-1 text-foreground/80">
+            <li>“When there is a sudden change in routine, my child has a meltdown.”</li>
+            <li>“My child cannot complete assignments that require long-term planning (executive function).”</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><BookCopy className="w-5 h-5 text-primary"/>Key School Supports You Can Request in Alberta</h3>
+      <p className="mb-4">The following supports are standard in the Alberta education system. Know these terms:</p>
+      <ul className="space-y-4">
+        <li>
+          <h4 className="font-bold text-foreground">English Language Learning (ELL) support:</h4>
+          <p className="text-foreground/80">Runs concurrently with special education support.</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground">Assessments:</h4>
+          <p className="text-foreground/80">Schools can conduct educational assessments for learning difficulties (usually free).</p>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground">IEP/ISP (Individualized Education Plan / Support Plan):</h4>
+          <p className="text-foreground/80">Legally outlines goals, accommodations, and strategies.</p>
+          <div className="mt-2 bg-muted p-3 rounded-lg text-sm italic">
+            <strong>Focus for Teens with Autism:</strong> Include Executive Function (organization, time management) and Sensory/Emotional Regulation (quiet space, fidgets).
+          </div>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground">Accommodations for sensory needs:</h4>
+           <ul className="list-disc pl-5 mt-2 space-y-1 text-foreground/80">
+            <li>Preferential seating away from doors/windows</li>
+            <li>Noise-canceling headphones during busy class times</li>
+            <li>Scheduled sensory breaks (supervised)</li>
+          </ul>
+        </li>
+        <li>
+          <h4 className="font-bold text-foreground">Communication strategies between home and school:</h4>
+          <p className="text-foreground/80">Request weekly logs or emails from a key teacher/mentor regarding homework, mood, deadlines.</p>
+        </li>
+      </ul>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><MessageCircleQuestion className="w-5 h-5 text-primary"/>Helpful Phrases for Meetings (Use a Translator!)</h3>
+      <p className="mb-4">When using a professional interpreter, these phrases guide practical outcomes:</p>
+      <ul className="space-y-3 text-base list-disc pl-5">
+        <li>“Can you help me understand my child’s IEP goals for mathematics this term?” <em className="text-foreground/70">(Focus on specifics)</em></li>
+        <li>“What strategies are working in the classroom that I can reinforce at home?” <em className="text-foreground/70">(Focus on teamwork)</em></li>
+        <li>“How can we collaborate to ensure my child is using their sensory break accommodation when needed?” <em className="text-foreground/70">(Focus on implementation)</em></li>
+        <li>“What are the next steps we can take together, and who is responsible for scheduling the follow-up meeting?” <em className="text-foreground/70">(Focus on accountability)</em></li>
+        <li>“I require the school to provide a professional interpreter for our next formal meeting.” <em className="text-foreground/70">(Your right as a newcomer)</em></li>
+      </ul>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><FolderLock className="w-5 h-5 text-primary"/>Document Everything (Mantenga Registros)</h3>
+      <p className="mb-4">Documentation serves as evidence and memory:</p>
+      <ul className="space-y-2 list-disc pl-5">
+        <li><strong>Keep all emails:</strong> Create a dedicated folder; emails are official documentation.</li>
+        <li><strong>Take detailed notes during meetings:</strong> Include date, attendees, and agreements (e.g., “Ms. Smith agreed to check his planner daily”).</li>
+        <li><strong>Request written copies of plans or changes:</strong> Always ask for signed copies of IEPs and formal letters.</li>
+      </ul>
+    </div>
+
+    <div className="bg-accent p-6 rounded-2xl shadow-lg">
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Scale className="w-5 h-5 text-primary"/>Know Your Rights (Derechos en el Sistema)</h3>
+      <p className="mb-4">In Alberta, all children are protected under law. Parents have the right to be involved.</p>
+      <h4 className="font-bold text-foreground mb-2">Children have the right to:</h4>
+      <ul className="space-y-2 list-disc pl-5">
+        <li><strong>A safe and inclusive environment:</strong> Protection from bullying and discrimination.</li>
+        <li><strong>Learning accommodations:</strong> Needs addressed through an IEP or equivalent plan.</li>
+        <li><strong>Cultural and language supports:</strong> Cultural identity respected; access to ELL and interpretation services.</li>
+      </ul>
+    </div>
+    
+    <div className="bg-accent/50 border-t-4 border-primary p-8 rounded-lg mt-12 text-center shadow-xl">
+        <h3 className="font-headline text-2xl font-bold text-foreground mb-4">Final Message</h3>
+        <p className="mb-4">
+          Advocacy is not confrontation—it’s partnership. It is confident, clear communication of your child’s needs. HISEN is here to ensure you have the tools and confidence to navigate the system effectively.
+        </p>
+        <p className="font-semibold text-primary text-lg">
+          When families and schools work together, children thrive.
+        </p>
+    </div>
+  </div>
+);
+
 
 const blogPosts = [
   {
@@ -688,10 +799,10 @@ const blogPosts = [
   {
     slug: 'advocate-for-your-child',
     title: 'How to Advocate for Your Child in School',
-    subtitle: 'Empowering parents in the education system.',
+    subtitle: 'Learn How to Communicate with Teachers, Request Supports, and Understand Your Child’s Rights',
     preview: 'Learn how to communicate with teachers, request supports, and understand your child’s rights.',
     imageId: 'guide-advocacy',
-    content: <p>Full content for "How to Advocate for Your Child in School" will go here. This page is a placeholder.</p>
+    content: <AdvocateForYourChildContent />
   }
 ];
 
