@@ -91,16 +91,16 @@ export function EventsSection() {
                       <CardContent className="flex flex-col flex-grow p-6 pt-0">
                         <div className="flex-grow">
                           <div className="flex items-center gap-2 text-sm text-foreground/80 mb-2">
-                            <Calendar className="h-4 w-4" />
+                            <Calendar className="h-4 w-4 text-accent" />
                             <span>{event.date}</span>
                           </div>
                           <div className="flex items-center gap-2 text-sm text-foreground/80 mb-4">
-                            <Clock className="h-4 w-4" />
+                            <Clock className="h-4 w-4 text-accent" />
                             <span>{event.time}</span>
                           </div>
                           <CardDescription>{event.description}</CardDescription>
                         </div>
-                        <Button className="mt-6 w-full bg-primary hover:bg-primary/90">Register Now</Button>
+                        <Button className="mt-6 w-full bg-accent hover:bg-accent/90">Register Now</Button>
                       </CardContent>
                     </Card>
                   </div>
@@ -117,7 +117,7 @@ export function EventsSection() {
               key={index}
               onClick={() => api?.scrollTo(index)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                current === index ? 'bg-primary' : 'bg-primary/30'
+                current === index ? 'bg-accent' : 'bg-accent/30'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

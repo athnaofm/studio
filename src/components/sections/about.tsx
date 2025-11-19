@@ -23,12 +23,12 @@ export function AboutSection() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 items-stretch">
-          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-primary/5">
-            <div className="flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-4">
-              <Target className="w-10 h-10 text-primary" />
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-accent/5">
+            <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent/10 mb-4">
+              <Target className="w-10 h-10 text-accent" />
             </div>
             <CardHeader>
-              <CardTitle className="font-headline text-2xl text-primary">Our Mission</CardTitle>
+              <CardTitle className="font-headline text-2xl text-accent">Our Mission</CardTitle>
             </CardHeader>
             <CardContent className="flex-grow">
               <p className="text-foreground/90">
@@ -36,12 +36,12 @@ export function AboutSection() {
               </p>
             </CardContent>
           </Card>
-          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-primary/5">
-             <div className="flex items-center justify-center w-20 h-20 rounded-full bg-primary/10 mb-4">
-              <Binoculars className="w-10 h-10 text-primary" />
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-accent/5">
+             <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent/10 mb-4">
+              <Binoculars className="w-10 h-10 text-accent" />
             </div>
             <CardHeader>
-              <CardTitle className="font-headline text-2xl text-primary">Our Vision</CardTitle>
+              <CardTitle className="font-headline text-2xl text-accent">Our Vision</CardTitle>
             </CardHeader>
             <CardContent className="flex-grow">
               <p className="text-foreground/90">
@@ -56,8 +56,8 @@ export function AboutSection() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
             {values.map((value) => (
               <div key={value.name} className="flex flex-col items-center">
-                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-3">
-                    <value.icon className="w-8 h-8 text-primary" />
+                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-accent/10 mb-3">
+                    <value.icon className="w-8 h-8 text-accent" />
                 </div>
                 <span className="font-semibold text-foreground">{value.name}</span>
               </div>

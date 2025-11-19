@@ -34,7 +34,7 @@ export function HeroSection() {
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
             <Link href="#services">Our Services</Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="bg-transparent border-primary text-primary-foreground hover:bg-primary">
+          <Button asChild size="lg" variant="outline" className="bg-accent border-primary text-primary-foreground hover:bg-accent/90">
             <Link href="#contact">Get Involved</Link>
           </Button>
         </div>

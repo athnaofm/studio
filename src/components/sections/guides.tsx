@@ -40,7 +40,7 @@ export function GuidesSection() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Guides for Newcomers & Neurodiverse Families</h2>
-          <p className="mt-4 text-lg text-primary font-semibold">Autism • Newcomer Support • Parenting Tools</p>
+          <p className="mt-4 text-lg text-accent font-semibold">Autism • Newcomer Support • Parenting Tools</p>
           <p className="mt-2 max-w-3xl mx-auto text-foreground/80">
             Provide practical, supportive articles for families navigating autism, education, and settling in Canada.
           </p>
@@ -67,7 +67,7 @@ export function GuidesSection() {
                 </CardHeader>
                 <CardContent className="flex flex-col flex-grow">
                   <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
-                  <Button asChild variant="link" className="p-0 mt-4 text-primary justify-start">
+                  <Button asChild variant="link" className="p-0 mt-4 text-accent justify-start">
                     <Link href={`/blog/${guide.slug}`}>
                       Read More <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>

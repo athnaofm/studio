@@ -71,7 +71,7 @@ export function ServicesSection() {
               <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
                  <div className="p-1 h-full">
                     <Card className="text-center flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 h-full">
-                        <div className="mb-4 text-primary">
+                        <div className="mb-4 text-accent">
                             <service.icon className="w-12 h-12" />
                         </div>
                         <CardHeader className="p-0 mb-2">
@@ -94,7 +94,7 @@ export function ServicesSection() {
               key={index}
               onClick={() => api?.scrollTo(index)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                current === index ? 'bg-primary' : 'bg-primary/30'
+                current === index ? 'bg-accent' : 'bg-accent/30'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

@@ -76,11 +76,11 @@ export function TestimonialsSection() {
                             alt={`Avatar of ${testimonial.name}`}
                             width={80}
                             height={80}
-                            className="rounded-full mb-4 border-4 border-primary/50"
+                            className="rounded-full mb-4 border-4 border-accent/50"
                             data-ai-hint={avatar.imageHint}
                           />
                         )}
-                        <div className="flex gap-1 text-primary mb-4">
+                        <div className="flex gap-1 text-accent mb-4">
                             {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
                         </div>
                         <p className="italic text-foreground/90 mb-4">&ldquo;{testimonial.quote}&rdquo;</p>
@@ -101,7 +101,7 @@ export function TestimonialsSection() {
               key={index}
               onClick={() => api?.scrollTo(index)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                current === index ? 'bg-primary' : 'bg-primary/30'
+                current === index ? 'bg-accent' : 'bg-accent/30'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

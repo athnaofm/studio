@@ -79,7 +79,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           </div>
 
           <div className="text-center mt-12">
-            <Link href="/#guides" className="text-primary hover:underline">
+            <Link href="/#guides" className="text-accent hover:underline">
               &larr; Back to Guides
             </Link>
           </div>
