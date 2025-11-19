@@ -6,21 +6,51 @@ import { Menu, X, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
+import { useLanguage } from '@/context/language-context';
 
-const navLinks = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About Us' },
-  { href: '#services', label: 'Services' },
-  { href: '#testimonials', label: 'Testimonials' },
-  { href: '#events', label: 'Events' },
-  { href: '#contact', label: 'Contact' },
-  { href: '#faq', label: 'FAQ' },
-  { href: '#sponsors', label: 'Sponsors' },
-];
+const navContent = {
+  en: {
+    home: 'Home',
+    about: 'About Us',
+    services: 'Services',
+    testimonials: 'Testimonials',
+    events: 'Events',
+    contact: 'Contact',
+    faq: 'FAQ',
+    sponsors: 'Sponsors',
+    getInvolved: 'Get Involved',
+    language: 'Español'
+  },
+  es: {
+    home: 'Inicio',
+    about: 'Nosotros',
+    services: 'Servicios',
+    testimonials: 'Testimonios',
+    events: 'Eventos',
+    contact: 'Contacto',
+    faq: 'Preguntas',
+    sponsors: 'Patrocinadores',
+    getInvolved: 'Involúcrese',
+    language: 'English'
+  },
+};
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const { language, toggleLanguage } = useLanguage();
+  const t = navContent[language];
+
+  const navLinks = [
+    { href: '#home', label: t.home },
+    { href: '#about', label: t.about },
+    { href: '#services', label: t.services },
+    { href: '#events', label: t.events },
+    { href: '#testimonials', label: t.testimonials },
+    { href: '#faq', label: t.faq },
+    { href: '#contact', label: t.contact },
+    { href: '#sponsors', label: t.sponsors },
+  ];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -29,6 +59,11 @@ export function Header() {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const handleLanguageToggle = () => {
+    toggleLanguage();
+    setIsOpen(false);
+  };
 
   return (
     <header
@@ -52,15 +87,15 @@ export function Header() {
               {link.label}
             </Link>
           ))}
-          <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary">
+          <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary" onClick={handleLanguageToggle}>
             <Globe className="mr-2 h-4 w-4" />
-            Español
+            {t.language}
           </Button>
         </nav>
 
         <div className="flex items-center gap-4">
           <Button asChild className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground">
-             <Link href="#contact">Get Involved</Link>
+             <Link href="#contact">{t.getInvolved}</Link>
           </Button>
           <Button
             variant="ghost"
@@ -87,12 +122,12 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-             <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary" onClick={() => setIsOpen(false)}>
+             <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary" onClick={handleLanguageToggle}>
                 <Globe className="mr-2 h-4 w-4" />
-                Español
+                {t.language}
             </Button>
             <Button asChild className="mt-4 bg-primary hover:bg-primary/90 text-primary-foreground" onClick={() => setIsOpen(false)}>
-              <Link href="#contact">Get Involved</Link>
+              <Link href="#contact">{t.getInvolved}</Link>
             </Button>
           </nav>
         </div>

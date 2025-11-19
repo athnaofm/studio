@@ -6,29 +6,62 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Star } from 'lucide-react';
 import React from 'react';
+import { useLanguage } from '@/context/language-context';
 
-const testimonials = [
-  {
-    id: 1,
-    name: 'The Rodriguez Family',
-    avatarId: 'testimonial-avatar-1',
-    quote: "HISEN was a light in our path. When we arrived in Alberta, we felt lost. Their team guided us with the school system and helped our son get the support he needed. We are eternally grateful.",
+const content = {
+  en: {
+    sectionTitle: 'Stories & Testimonials',
+    sectionSubtitle: 'Every family has a story. Here we honor their voices and their journey.',
+    testimonials: [
+      {
+        id: 1,
+        name: 'The Rodriguez Family',
+        avatarId: 'testimonial-avatar-1',
+        quote: "HISEN was a light in our path. When we arrived in Alberta, we felt lost. Their team guided us with the school system and helped our son get the support he needed. We are eternally grateful.",
+      },
+      {
+        id: 2,
+        name: 'Maria G.',
+        avatarId: 'testimonial-avatar-2',
+        quote: "Finding support that understands our culture and language was crucial. HISEN not only helped us navigate the health system but also made us feel part of a community. Thank you for everything!",
+      },
+      {
+        id: 3,
+        name: 'Carlos and Sofia P.',
+        avatarId: 'testimonial-avatar-3',
+        quote: "The neurodiversity support program has been a game-changer for our family. The guidance for our daughter's autism diagnosis was compassionate and incredibly helpful. We finally feel understood and supported.",
+      },
+    ]
   },
-  {
-    id: 2,
-    name: 'Maria G.',
-    avatarId: 'testimonial-avatar-2',
-    quote: "Finding support that understands our culture and language was crucial. HISEN not only helped us navigate the health system but also made us feel part of a community. Thank you for everything!",
-  },
-  {
-    id: 3,
-    name: 'Carlos and Sofia P.',
-    avatarId: 'testimonial-avatar-3',
-    quote: "The neurodiversity support program has been a game-changer for our family. The guidance for our daughter's autism diagnosis was compassionate and incredibly helpful. We finally feel understood and supported.",
-  },
-];
+  es: {
+    sectionTitle: 'Historias y Testimonios',
+    sectionSubtitle: 'Cada familia tiene una historia. Aquí honramos sus voces y su viaje.',
+    testimonials: [
+      {
+        id: 1,
+        name: 'La Familia Rodríguez',
+        avatarId: 'testimonial-avatar-1',
+        quote: "HISEN fue una luz en nuestro camino. Cuando llegamos a Alberta, nos sentíamos perdidos. Su equipo nos guió con el sistema escolar y ayudó a nuestro hijo a obtener el apoyo que necesitaba. Estamos eternamente agradecidos.",
+      },
+      {
+        id: 2,
+        name: 'Maria G.',
+        avatarId: 'testimonial-avatar-2',
+        quote: "Encontrar apoyo que entienda nuestra cultura e idioma fue crucial. HISEN no solo nos ayudó a navegar el sistema de salud, sino que también nos hizo sentir parte de una comunidad. ¡Gracias por todo!",
+      },
+      {
+        id: 3,
+        name: 'Carlos y Sofia P.',
+        avatarId: 'testimonial-avatar-3',
+        quote: "El programa de apoyo a la neurodiversidad ha cambiado las reglas del juego para nuestra familia. La orientación para el diagnóstico de autismo de nuestra hija fue compasiva e increíblemente útil. Finalmente nos sentimos comprendidos y apoyados.",
+      },
+    ]
+  }
+};
 
 export function TestimonialsSection() {
+  const { language } = useLanguage();
+  const t = content[language];
   const imagePlaceholders = PlaceHolderImages;
   const [api, setApi] = React.useState<CarouselApi>()
   const [current, setCurrent] = React.useState(0)
@@ -49,9 +82,9 @@ export function TestimonialsSection() {
     <section id="testimonials" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Stories & Testimonials</h2>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.sectionTitle}</h2>
           <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
-            Every family has a story. Here we honor their voices and their journey.
+            {t.sectionSubtitle}
           </p>
         </div>
         <Carousel
@@ -63,7 +96,7 @@ export function TestimonialsSection() {
           className="w-full max-w-xl md:max-w-4xl mx-auto"
         >
           <CarouselContent>
-            {testimonials.map((testimonial) => {
+            {t.testimonials.map((testimonial) => {
               const avatar = imagePlaceholders.find(p => p.id === testimonial.avatarId);
               return (
                 <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/1">
@@ -96,7 +129,7 @@ export function TestimonialsSection() {
           <CarouselNext className="hidden md:flex" />
         </Carousel>
         <div className="flex justify-center gap-2 mt-8">
-          {testimonials.map((_, index) => (
+          {t.testimonials.map((_, index) => (
             <button
               key={index}
               onClick={() => api?.scrollTo(index)}
