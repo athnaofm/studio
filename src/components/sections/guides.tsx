@@ -11,13 +11,15 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 const content = {
   en: {
-    sectionTitle: 'Guides for Newcomers & Neurodiverse Families',
-    sectionSubtitle: 'Practical, supportive articles for families navigating autism, education, and settling in Canada.',
-    tagline: 'Autism • Newcomer Support • Parenting Tools',
-    readMore: 'Read More',
     viewAllBlogs: 'View All Blogs',
     newcomerTab: 'Guides for Newcomers',
     neurodiverseTab: 'Neurodiverse Families',
+    newcomerTitle: 'Guides for Newcomers',
+    newcomerSubtitle: 'Practical, supportive articles for families settling in Canada and navigating the education system.',
+    newcomerTagline: 'Newcomer Support',
+    neurodiverseTitle: 'Guides for Neurodiverse Families',
+    neurodiverseSubtitle: 'Practical, supportive articles for families navigating autism and education.',
+    neurodiverseTagline: 'Autism • Parenting Tools',
     newcomerGuides: [
       {
         title: 'Newly Arrived in Canada: How to Navigate Services',
@@ -48,13 +50,15 @@ const content = {
     ]
   },
   es: {
-    sectionTitle: 'Guías para Recién Llegados y Familias Neurodiversas',
-    sectionSubtitle: 'Ofrecemos artículos prácticos y de apoyo para familias que navegan el autismo, la educación y el establecimiento en Canadá.',
-    tagline: 'Autismo • Apoyo a Recién Llegados • Herramientas para Padres',
-    readMore: 'Leer Más',
     viewAllBlogs: 'Ver Todos los Blogs',
     newcomerTab: 'Guías para Recién Llegados',
     neurodiverseTab: 'Familias Neurodiversas',
+    newcomerTitle: 'Guías para Recién Llegados',
+    newcomerSubtitle: 'Artículos prácticos y de apoyo para familias que se establecen en Canadá y navegan el sistema educativo.',
+    newcomerTagline: 'Apoyo para Recién Llegados',
+    neurodiverseTitle: 'Guías para Familias Neurodiversas',
+    neurodiverseSubtitle: 'Artículos prácticos y de apoyo para familias que navegan el autismo y la educación.',
+    neurodiverseTagline: 'Autismo • Herramientas para Padres',
     newcomerGuides: [
       {
         title: 'Recién Llegado a Canadá: Cómo Navegar los Servicios',
@@ -120,29 +124,37 @@ export function GuidesSection() {
   return (
     <section id="guides" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.sectionTitle}</h2>
-          <p className="mt-4 text-lg text-primary font-semibold">{t.tagline}</p>
-          <p className="mt-2 max-w-3xl mx-auto text-foreground/80">
-            {t.sectionSubtitle}
-          </p>
-        </div>
-
-        <Tabs defaultValue="neurodiverse" className="w-full">
+        <Tabs defaultValue="newcomer" className="w-full">
           <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-8">
-            <TabsTrigger value="neurodiverse">{t.neurodiverseTab}</TabsTrigger>
             <TabsTrigger value="newcomer">{t.newcomerTab}</TabsTrigger>
+            <TabsTrigger value="neurodiverse">{t.neurodiverseTab}</TabsTrigger>
           </TabsList>
-          <TabsContent value="neurodiverse">
+          
+          <TabsContent value="newcomer">
+            <div className="text-center mb-12">
+                <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.newcomerTitle}</h2>
+                <p className="mt-4 text-lg text-primary font-semibold">{t.newcomerTagline}</p>
+                <p className="mt-2 max-w-3xl mx-auto text-foreground/80">
+                    {t.newcomerSubtitle}
+                </p>
+            </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              {t.neurodiverseGuides.map((guide) => (
+              {t.newcomerGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
             </div>
           </TabsContent>
-          <TabsContent value="newcomer">
+
+          <TabsContent value="neurodiverse">
+            <div className="text-center mb-12">
+                <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.neurodiverseTitle}</h2>
+                <p className="mt-4 text-lg text-primary font-semibold">{t.neurodiverseTagline}</p>
+                <p className="mt-2 max-w-3xl mx-auto text-foreground/80">
+                    {t.neurodiverseSubtitle}
+                </p>
+            </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              {t.newcomerGuides.map((guide) => (
+              {t.neurodiverseGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
             </div>
