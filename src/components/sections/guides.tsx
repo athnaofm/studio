@@ -56,6 +56,12 @@ const content = {
         imageId: 'guide-early-signs'
       },
       {
+        title: 'How to Apply for FSCD',
+        preview: 'Step-by-step guidance for families to secure funding and services for children with developmental needs in Alberta.',
+        slug: 'how-to-apply-fscd',
+        imageId: 'guide-fscd-application'
+      },
+      {
         title: 'Sample Letters for Schools and Doctors',
         preview: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
         slug: 'sample-letters',
@@ -113,6 +119,12 @@ const content = {
         preview: 'Reconozca las diferencias de desarrollo temprano para acceder a apoyo, recursos y atención personalizada para su hijo.',
         slug: 'guide-early-signs-autism',
         imageId: 'guide-early-signs'
+      },
+      {
+        title: 'Cómo Aplicar para FSCD',
+        preview: 'Guía paso a paso para que las familias obtengan financiamiento y servicios para niños con necesidades de desarrollo en Alberta.',
+        slug: 'how-to-apply-fscd',
+        imageId: 'guide-fscd-application'
       },
       {
         title: 'Cartas de Muestra para Escuelas y Médicos',

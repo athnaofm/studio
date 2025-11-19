@@ -83,6 +83,12 @@
       "description": "A calendar with appointments and notes.",
       "imageUrl": "https://images.unsplash.com/photo-1633526543814-9718c8922b7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYWxlbmRhciUyMGFwcG9pbnRtZW50fGVufDB8fHx8MTc2MzQ4NjYyMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "calendar appointment"
+    },
+    {
+      "id": "guide-fscd-application",
+      "description": "A person filling out a form or application document.",
+      "imageUrl": "https://images.unsplash.com/photo-1554224155-169544351742?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb3JtJTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzYzNTg1MTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "form application"
     }
   ]
 }

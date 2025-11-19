@@ -823,6 +823,14 @@ const blogPosts = [
     content: <PlaceholderContent title="Guide to Early Signs of Autism" />
   },
   {
+    slug: 'how-to-apply-fscd',
+    title: 'How to Apply for FSCD',
+    subtitle: 'Step-by-step guidance for families to secure funding and services for children with developmental needs in Alberta.',
+    preview: 'Step-by-step guidance for families to secure funding and services for children with developmental needs in Alberta.',
+    imageId: 'guide-fscd-application',
+    content: <PlaceholderContent title="How to Apply for FSCD" />
+  },
+  {
     slug: 'sample-letters',
     title: 'Sample Letters for Schools and Doctors',
     subtitle: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
