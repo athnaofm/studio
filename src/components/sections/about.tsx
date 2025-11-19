@@ -1,7 +1,15 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { CheckCircle } from 'lucide-react';
+import { Users, Globe, Award, Eye, Building, TrendingUp } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 
-const values = ['Inclusion', 'Cultural Respect', 'Dignity', 'Transparency', 'Community', 'Empowerment'];
+const values: { name: string; icon: LucideIcon }[] = [
+  { name: 'Inclusion', icon: Users },
+  { name: 'Cultural Respect', icon: Globe },
+  { name: 'Dignity', icon: Award },
+  { name: 'Transparency', icon: Eye },
+  { name: 'Community', icon: Building },
+  { name: 'Empowerment', icon: TrendingUp },
+];
 
 export function AboutSection() {
   return (
@@ -41,11 +49,11 @@ export function AboutSection() {
           <h3 className="font-headline text-2xl md:text-3xl font-bold text-center text-accent mb-8">Our Values</h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
             {values.map((value) => (
-              <div key={value} className="flex flex-col items-center">
+              <div key={value.name} className="flex flex-col items-center">
                 <div className="flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-3">
-                    <CheckCircle className="w-8 h-8 text-primary" />
+                    <value.icon className="w-8 h-8 text-primary" />
                 </div>
-                <span className="font-semibold text-foreground">{value}</span>
+                <span className="font-semibold text-foreground">{value.name}</span>
               </div>
             ))}
           </div>
