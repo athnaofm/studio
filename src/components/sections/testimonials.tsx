@@ -80,7 +80,7 @@ export function TestimonialsSection() {
                             data-ai-hint={avatar.imageHint}
                           />
                         )}
-                        <div className="flex gap-1 text-accent mb-4">
+                        <div className="flex gap-1 text-primary mb-4">
                             {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
                         </div>
                         <p className="italic text-foreground/90 mb-4">&ldquo;{testimonial.quote}&rdquo;</p>

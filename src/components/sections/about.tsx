@@ -23,7 +23,7 @@ export function AboutSection() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 items-stretch">
-          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-accent/5">
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-secondary/50">
             <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent/10 mb-4">
               <Target className="w-10 h-10 text-accent" />
             </div>
@@ -36,7 +36,7 @@ export function AboutSection() {
               </p>
             </CardContent>
           </Card>
-          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-accent/5">
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-secondary/50">
              <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent/10 mb-4">
               <Binoculars className="w-10 h-10 text-accent" />
             </div>
