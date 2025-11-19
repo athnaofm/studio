@@ -53,7 +53,7 @@ export function ServicesSection() {
     <section id="services" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Programs & Services</h2>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Programs & Services</h2>
           <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
             We offer a range of culturally-sensitive services to empower Hispanic families.
           </p>
@@ -70,12 +70,12 @@ export function ServicesSection() {
             {services.map((service, index) => (
               <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
                  <div className="p-1 h-full">
-                    <Card className="text-center flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 h-full">
-                        <div className="mb-4 text-accent">
+                    <Card className="text-center bg-background flex flex-col items-center p-6 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 h-full">
+                        <div className="mb-4 text-primary">
                             <service.icon className="w-12 h-12" />
                         </div>
                         <CardHeader className="p-0 mb-2">
-                            <CardTitle className="font-headline text-xl">{service.title}</CardTitle>
+                            <CardTitle className="font-headline text-xl text-foreground">{service.title}</CardTitle>
                         </CardHeader>
                         <CardContent className="p-0">
                             <p className="text-foreground/80 text-sm">{service.description}</p>
@@ -94,7 +94,7 @@ export function ServicesSection() {
               key={index}
               onClick={() => api?.scrollTo(index)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                current === index ? 'bg-accent' : 'bg-accent/30'
+                current === index ? 'bg-primary' : 'bg-primary/30'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

@@ -13,22 +13,22 @@ const values: { name: string; icon: LucideIcon }[] = [
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-16 md:py-24 bg-white">
+    <section id="about" className="py-16 md:py-24 bg-background text-foreground">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">About HISEN</h2>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">About HISEN</h2>
           <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
             We are a nonprofit organization dedicated to supporting Hispanic families in Alberta.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 items-stretch">
-          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-secondary/50">
-            <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent/10 mb-4">
-              <Target className="w-10 h-10 text-accent" />
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-secondary">
+            <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent mb-4">
+              <Target className="w-10 h-10 text-primary" />
             </div>
             <CardHeader>
-              <CardTitle className="font-headline text-2xl text-accent">Our Mission</CardTitle>
+              <CardTitle className="font-headline text-2xl text-foreground">Our Mission</CardTitle>
             </CardHeader>
             <CardContent className="flex-grow">
               <p className="text-foreground/90">
@@ -36,12 +36,12 @@ export function AboutSection() {
               </p>
             </CardContent>
           </Card>
-          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-secondary/50">
-             <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent/10 mb-4">
-              <Binoculars className="w-10 h-10 text-accent" />
+          <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col text-center items-center p-6 bg-secondary">
+             <div className="flex items-center justify-center w-20 h-20 rounded-full bg-accent mb-4">
+              <Binoculars className="w-10 h-10 text-primary" />
             </div>
             <CardHeader>
-              <CardTitle className="font-headline text-2xl text-accent">Our Vision</CardTitle>
+              <CardTitle className="font-headline text-2xl text-foreground">Our Vision</CardTitle>
             </CardHeader>
             <CardContent className="flex-grow">
               <p className="text-foreground/90">
@@ -52,12 +52,12 @@ export function AboutSection() {
         </div>
 
         <div className="mt-16">
-          <h3 className="font-headline text-2xl md:text-3xl font-bold text-center text-accent mb-8">Our Values</h3>
+          <h3 className="font-headline text-2xl md:text-3xl font-bold text-center text-foreground mb-8">Our Values</h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
             {values.map((value) => (
               <div key={value.name} className="flex flex-col items-center">
-                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-accent/10 mb-3">
-                    <value.icon className="w-8 h-8 text-accent" />
+                <div className="flex items-center justify-center w-16 h-16 rounded-full bg-accent mb-3">
+                    <value.icon className="w-8 h-8 text-primary" />
                 </div>
                 <span className="font-semibold text-foreground">{value.name}</span>
               </div>

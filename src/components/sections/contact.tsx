@@ -43,16 +43,16 @@ export function ContactSection() {
     <section id="contact" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Get Involved & Contact Us</h2>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Get Involved & Contact Us</h2>
           <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
             Join our community support network or send us a message.
           </p>
         </div>
 
         <div className="max-w-2xl mx-auto">
-          <Card className="shadow-lg">
+          <Card className="shadow-lg bg-background">
             <CardHeader>
-              <CardTitle className="font-headline text-2xl text-center">Send a Message</CardTitle>
+              <CardTitle className="font-headline text-2xl text-center text-foreground">Send a Message</CardTitle>
               <p className="text-center text-foreground/80 pt-2">We&apos;d love to hear from you!</p>
             </CardHeader>
             <CardContent>

@@ -46,10 +46,10 @@ export function TestimonialsSection() {
   }, [api])
 
   return (
-    <section id="testimonials" className="py-16 md:py-24 bg-white">
+    <section id="testimonials" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Stories & Testimonials</h2>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Stories & Testimonials</h2>
           <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
             Every family has a story. Here we honor their voices and their journey.
           </p>
@@ -68,7 +68,7 @@ export function TestimonialsSection() {
               return (
                 <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/1">
                   <div className="p-1">
-                    <Card className="overflow-hidden shadow-lg">
+                    <Card className="overflow-hidden shadow-lg bg-secondary">
                       <CardContent className="flex flex-col items-center justify-center p-8 text-center">
                         {avatar && (
                           <Image
@@ -76,7 +76,7 @@ export function TestimonialsSection() {
                             alt={`Avatar of ${testimonial.name}`}
                             width={80}
                             height={80}
-                            className="rounded-full mb-4 border-4 border-accent/50"
+                            className="rounded-full mb-4 border-4 border-primary/50"
                             data-ai-hint={avatar.imageHint}
                           />
                         )}
@@ -84,7 +84,7 @@ export function TestimonialsSection() {
                             {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
                         </div>
                         <p className="italic text-foreground/90 mb-4">&ldquo;{testimonial.quote}&rdquo;</p>
-                        <p className="font-bold font-headline text-accent">{testimonial.name}</p>
+                        <p className="font-bold font-headline text-foreground">{testimonial.name}</p>
                       </CardContent>
                     </Card>
                   </div>
@@ -101,7 +101,7 @@ export function TestimonialsSection() {
               key={index}
               onClick={() => api?.scrollTo(index)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                current === index ? 'bg-accent' : 'bg-accent/30'
+                current === index ? 'bg-primary' : 'bg-primary/30'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

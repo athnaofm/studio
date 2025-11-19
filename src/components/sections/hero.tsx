@@ -18,23 +18,23 @@ export function HeroSection() {
           data-ai-hint={heroImage.imageHint}
         />
       )}
-      <div className="absolute inset-0 bg-gradient-to-t from-accent/80 via-accent/40 to-transparent -z-10"></div>
+      <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/40 to-transparent -z-10"></div>
       
-      <div className="text-primary-foreground px-4">
+      <div className="text-foreground px-4">
         <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold drop-shadow-lg">
           Puentes de Esperanza
         </h1>
         <p className="font-headline mt-2 text-xl md:text-2xl font-semibold text-primary drop-shadow-md">
           Building Bridges of Inclusion and Hope
         </p>
-        <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto drop-shadow-md text-primary-foreground/90">
+        <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto drop-shadow-md text-foreground/90">
           HISEN accompanies, guides, and strengthens Hispanic families in Alberta, providing culturally and linguistically accessible support.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
             <Link href="#services">Our Services</Link>
           </Button>
-          <Button asChild size="lg" variant="outline" className="bg-accent border-primary text-primary-foreground hover:bg-accent/90">
+          <Button asChild size="lg" variant="outline" className="bg-accent/50 border-primary text-foreground hover:bg-accent/80">
             <Link href="#contact">Get Involved</Link>
           </Button>
         </div>

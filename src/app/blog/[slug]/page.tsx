@@ -13,10 +13,10 @@ const FirstSignsOfAutismContent = () => (
       <div className="absolute left-6 top-0 bottom-0 w-px bg-soft-red"></div>
       <div
         className="absolute inset-0 bg-repeat-y bg-[length:100%_28px] opacity-60"
-        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 27px, #E0DCDC 27px)' }}
+        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 27px, hsl(var(--notebook-lines)) 27px)' }}
       ></div>
       <div className="relative p-7 md:p-8">
-        <h3 className="font-handwriting text-2xl font-bold text-accent mb-4 flex items-center gap-3">
+        <h3 className="font-handwriting text-2xl font-bold text-foreground mb-4 flex items-center gap-3">
           <Heart className="w-6 h-6 text-primary" />
           A Message to Parents
         </h3>
@@ -27,7 +27,7 @@ const FirstSignsOfAutismContent = () => (
           <p>
             Many of us at HISEN are parents too. Some of us have autistic children. We know the feeling of searching online at 2 AM, wondering whether something is “a phase,” “a delay,” or something more.
           </p>
-          <p className="font-bold text-accent text-xl text-center !my-6">
+          <p className="font-bold text-foreground text-xl text-center !my-6">
             You are not alone. And whatever the outcome, your child is still the same wonderful, unique little person they were yesterday.
           </p>
           <p>
@@ -37,9 +37,9 @@ const FirstSignsOfAutismContent = () => (
       </div>
     </div>
     
-    <div className="bg-white rounded-xl shadow-lg mb-12 p-8 md:p-10 border-t-4 border-primary">
+    <div className="bg-secondary rounded-xl shadow-lg mb-12 p-8 md:p-10 border-t-4 border-primary">
         <div className="text-center mb-8">
-            <h2 className="font-headline text-3xl font-bold text-accent mb-2 flex items-center justify-center gap-3">
+            <h2 className="font-headline text-3xl font-bold text-foreground mb-2 flex items-center justify-center gap-3">
               <BookOpen className="w-7 h-7 text-primary" />
               What Is Autism? (Explained Simply)
             </h2>
@@ -49,91 +49,91 @@ const FirstSignsOfAutismContent = () => (
             <p>
                 Autism Spectrum Disorder (ASD) is a developmental difference that affects how a child interacts, communicates, and processes the world around them. It’s not an illness. It’s not anyone’s fault. It’s simply a different way of experiencing life.
             </p>
-            <div className="bg-[#F5F8F6] border-l-4 border-accent p-5 rounded-lg my-4">
-                <p className="font-semibold text-accent italic">The spectrum is wide — no two autistic children are the same.</p>
+            <div className="bg-accent border-l-4 border-primary p-5 rounded-lg my-4">
+                <p className="font-semibold text-foreground italic">The spectrum is wide — no two autistic children are the same.</p>
             </div>
             <ul className="space-y-4 pl-2">
                 <li className="flex items-start gap-3">
-                    <CheckCircle className="w-5 h-5 text-accent mt-1.5 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
                     <span>Many autistic children show signs between 12–36 months, though some signs can appear earlier or later.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                    <CheckCircle className="w-5 h-5 text-accent mt-1.5 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
                     <span>Early understanding helps families access support, therapy, and tools that can make daily life easier and help your child thrive.</span>
                 </li>
             </ul>
         </div>
-        <div className="bg-[#FFF8EC] rounded-lg p-5 mt-8 text-center text-sm text-foreground/80">
+        <div className="bg-accent rounded-lg p-5 mt-8 text-center text-sm text-foreground/80">
             <p>Every child grows at their own pace. If you're wondering whether something feels different, you're not alone — many parents have asked the same questions.</p>
         </div>
     </div>
 
-    <div className="mb-8 bg-[#FAFBF9] max-w-[760px] mx-auto p-7 md:p-8 rounded-xl shadow-[0_4px_14px_rgba(0,0,0,0.04)]">
-      <h2 className="font-headline text-2xl font-semibold mb-3 text-accent text-center">Common Early Signs (12–36 Months)</h2>
+    <div className="mb-8 bg-secondary max-w-[760px] mx-auto p-7 md:p-8 rounded-xl shadow-[0_4px_14px_rgba(0,0,0,0.04)]">
+      <h2 className="font-headline text-2xl font-semibold mb-3 text-foreground text-center">Common Early Signs (12–36 Months)</h2>
       <p className="mb-6 italic text-lg text-center text-foreground/80 leading-relaxed">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
       
       <div className="space-y-5">
-        <div className="bg-[#FFF8EC] p-6 rounded-xl">
-          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-accent"><BookMarked className="w-5 h-5 text-primary" />Communication Differences</h3>
+        <div className="bg-accent p-6 rounded-xl">
+          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-foreground"><BookMarked className="w-5 h-5 text-primary" />Communication Differences</h3>
           <ul className="space-y-4 list-none pl-2">
             <li className="flex items-start gap-3">
-              <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+              <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
               <div><strong>Limited eye contact:</strong> My child did look at me — just not as often as other babies. He just connected differently.</div>
             </li>
             <li className="flex items-start gap-3">
-              <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+              <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
               <div><strong>Minimal response to their name:</strong> You might feel like your child “ignores” you. Many autistic kids don’t associate their name with needing to respond.</div>
             </li>
             <li className="flex items-start gap-3">
-              <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+              <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
               <div><strong>Delayed babbling or speech:</strong> Some kids talk later, some talk in their own way first.</div>
             </li>
             <li className="flex items-start gap-3">
-              <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+              <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
               <div><strong>Repeating words or phrases (echolalia):</strong> They might quote shows, songs, or repeat what you say — it’s their way of communicating and processing language.</div>
             </li>
           </ul>
         </div>
         
-        <div className="bg-[#FFF8EC] p-6 rounded-xl">
-          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-accent"><Users className="w-5 h-5 text-primary" />Social Interaction Differences</h3>
+        <div className="bg-accent p-6 rounded-xl">
+          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-foreground"><Users className="w-5 h-5 text-primary" />Social Interaction Differences</h3>
            <ul className="space-y-4 list-none pl-2">
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Prefers to play alone:</strong> They might enjoy being near others but prefer their own play style.</div>
              </li>
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Doesn't point to objects they want:</strong> Instead, they may pull your hand toward something or simply go get it themselves.</div>
              </li>
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Limited facial expressions:</strong> Some autistic children smile less or use fewer gestures, but still feel deeply.</div>
              </li>
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Difficulty sharing attention:</strong> For example, not showing you a toy or looking back and forth between you and something interesting.</div>
              </li>
           </ul>
         </div>
 
-        <div className="bg-[#FFF8EC] p-6 rounded-xl">
-          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-accent"><ToyBrick className="w-5 h-5 text-primary" />Behavior & Play Patterns</h3>
+        <div className="bg-accent p-6 rounded-xl">
+          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-foreground"><ToyBrick className="w-5 h-5 text-primary" />Behavior & Play Patterns</h3>
            <ul className="space-y-4 list-none pl-2">
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Lines up toys instead of playing pretend:</strong> This is calming and predictable for many autistic kids.</div>
              </li>
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Strong focus on spinning wheels, lights, textures:</strong> These aren’t “odd behaviors” — they are sensory regulation tools.</div>
              </li>
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Repetitive movements (stimming):</strong> Hand flapping, rocking, toe walking — these help children manage emotions or sensory overload.</div>
              </li>
              <li className="flex items-start gap-3">
-                <Check className="w-4 h-4 text-accent mt-1.5 flex-shrink-0" />
+                <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
                 <div><strong>Distress with changes in routine:</strong> Transitions can feel overwhelming without preparation.</div>
              </li>
           </ul>
@@ -141,8 +141,8 @@ const FirstSignsOfAutismContent = () => (
       </div>
     </div>
     
-    <div className="bg-primary/10 border-l-4 border-primary p-8 rounded-lg my-16 shadow-md">
-        <h3 className="font-headline text-2xl font-bold text-accent flex items-center gap-3 mb-4"><Heart className="w-7 h-7 text-primary"/> Very Human Signs Parents Notice</h3>
+    <div className="bg-accent/50 border-l-4 border-primary p-8 rounded-lg my-16 shadow-md">
+        <h3 className="font-headline text-2xl font-bold text-foreground flex items-center gap-3 mb-4"><Heart className="w-7 h-7 text-primary"/> Very Human Signs Parents Notice</h3>
         <p className="mb-6 text-lg">These are the moments parents remember privately but rarely see listed online:</p>
         <ul className="space-y-3 list-disc pl-5 marker:text-primary text-lg">
             <li>Feeling like your child is “in their own world”</li>
@@ -152,11 +152,11 @@ const FirstSignsOfAutismContent = () => (
             <li>They have intense reactions to certain fabrics, sounds, or lights</li>
             <li>They are very calm… or very sensitive</li>
         </ul>
-        <p className="mt-6 font-semibold text-accent text-lg">None of these make your child “wrong.” They make your child different — and deeply worth understanding.</p>
+        <p className="mt-6 font-semibold text-foreground text-lg">None of these make your child “wrong.” They make your child different — and deeply worth understanding.</p>
     </div>
 
     <div className="my-16 max-w-[760px] mx-auto bg-warm-off-white p-8 md:p-9 rounded-2xl shadow-[0_6px_20px_rgba(0,0,0,0.06)]">
-      <h2 className="font-headline text-2xl md:text-[26px] font-bold text-accent text-center leading-snug">When Should Parents Seek Support?</h2>
+      <h2 className="font-headline text-2xl md:text-[26px] font-bold text-foreground text-center leading-snug">When Should Parents Seek Support?</h2>
       <div className="w-16 h-1 bg-primary/70 mx-auto mt-4 mb-5 rounded-full"></div>
       <p className="mb-7 text-center text-lg text-foreground/80 leading-relaxed italic max-w-2xl mx-auto">
         You don’t need a full checklist of symptoms to ask questions. All you need is concern, curiosity, or the feeling that something is different. Seeking guidance early can make a real difference for your child’s growth and confidence.
@@ -164,7 +164,7 @@ const FirstSignsOfAutismContent = () => (
       
       <div className="space-y-5 md:space-y-6">
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-          <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><Lightbulb className="w-5 h-5 text-primary"/>Signs to Pay Attention To</h3>
+          <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><Lightbulb className="w-5 h-5 text-primary"/>Signs to Pay Attention To</h3>
           <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
             <p><strong>Difficulty with communication:</strong> limited eye contact, delayed speech, minimal response to their name, or repeating words unusually.</p>
             <p><strong>Social differences:</strong> preferring to play alone, not pointing to show interest, or limited facial expressions.</p>
@@ -177,7 +177,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
 
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-          <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><UserCheck className="w-5 h-5 text-primary"/>Professionals You Can Talk To</h3>
+          <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><UserCheck className="w-5 h-5 text-primary"/>Professionals You Can Talk To</h3>
           <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
             <p><strong>Family doctor or pediatrician:</strong> first step for questions, concerns, and referrals.</p>
             <p><strong>Speech-language pathologist:</strong> for communication challenges or delayed speech.</p>
@@ -190,7 +190,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
         
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-          <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><PiggyBank className="w-5 h-5 text-primary"/>Support & Funding in Alberta</h3>
+          <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><PiggyBank className="w-5 h-5 text-primary"/>Support & Funding in Alberta</h3>
           <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
             <p><strong>FSCD (Family Support for Children with Disabilities):</strong> provides funding and resources for developmental support.</p>
             <p><strong>PUF (Program Unit Funding) for preschoolers:</strong> additional support in school settings.</p>
@@ -203,7 +203,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
 
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-          <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><FolderKanban className="w-5 h-5 text-primary"/>Practical Steps for Parents</h3>
+          <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><FolderKanban className="w-5 h-5 text-primary"/>Practical Steps for Parents</h3>
           <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
             <p><strong>Document observations:</strong> keep notes, photos, or videos of behaviors to share with professionals.</p>
             <p><strong>Ask questions early:</strong> don’t wait for a “full checklist” of symptoms before seeking advice.</p>
@@ -216,7 +216,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
 
         <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-          <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><HandHeart className="w-5 h-5 text-primary"/>Emotional Support for Families</h3>
+          <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><HandHeart className="w-5 h-5 text-primary"/>Emotional Support for Families</h3>
           <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
             <p><strong>Connect with other parents</strong> or support groups to share experiences and gain guidance.</p>
             <p><strong>Practice self-care:</strong> supporting your child can be stressful, so taking care of yourself is vital.</p>
@@ -228,14 +228,14 @@ const FirstSignsOfAutismContent = () => (
         </div>
       </div>
       <div className="mt-8 text-center">
-        <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold text-lg">
+        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
           <Link href="/#contact" className="no-underline">HISEN can guide you through all of these.</Link>
         </Button>
       </div>
     </div>
 
     <div className="my-16 max-w-[760px] mx-auto bg-warm-off-white p-8 md:p-9 rounded-2xl shadow-[0_6px_20px_rgba(0,0,0,0.06)]">
-        <h2 className="font-headline text-2xl md:text-[26px] font-bold text-accent text-center leading-snug">How Families Can Support Development at Home</h2>
+        <h2 className="font-headline text-2xl md:text-[26px] font-bold text-foreground text-center leading-snug">How Families Can Support Development at Home</h2>
         <div className="w-16 h-1 bg-primary/70 mx-auto my-4 rounded-full"></div>
         <p className="mb-7 text-center text-lg text-foreground/80 leading-relaxed italic max-w-2xl mx-auto">
           “Every child develops at their own pace, and every small moment counts. Families can support development at home by creating a structured, predictable environment, fostering communication and social skills, attending to sensory needs, and nurturing emotional growth. Here are practical ways to help your child thrive.”
@@ -243,7 +243,7 @@ const FirstSignsOfAutismContent = () => (
         <div className="space-y-5 md:space-y-6">
             
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><CalendarDays className="w-5 h-5 text-primary"/>Create Structure and Predictability</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><CalendarDays className="w-5 h-5 text-primary"/>Create Structure and Predictability</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p><strong>Establish a daily routine:</strong> Predictability reduces anxiety. Use visual schedules with pictures, lists, or calendars to outline the day’s activities.</p>
               <p><strong>Use visual aids:</strong> Timers, checklists, and picture schedules help children anticipate transitions.</p>
@@ -255,7 +255,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
 
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><BrainCircuit className="w-5 h-5 text-primary"/>Build a Sensory-Friendly Environment</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><BrainCircuit className="w-5 h-5 text-primary"/>Build a Sensory-Friendly Environment</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p><strong>Identify sensory needs:</strong> Many children have sensitivities. Occupational therapists can help create a sensory profile.</p>
               <p><strong>Create a quiet space:</strong> A calm area lets your child retreat when feeling overwhelmed.</p>
@@ -267,7 +267,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
           
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><ToyBrick className="w-5 h-5 text-primary"/>Encourage Play and Exploration</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><ToyBrick className="w-5 h-5 text-primary"/>Encourage Play and Exploration</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p>Let your child explore toys, objects, and activities they are curious about.</p>
               <p>Offer choices and follow their lead — their imagination is a guide.</p>
@@ -280,7 +280,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
 
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><MessageSquare className="w-5 h-5 text-primary"/>Support Communication</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><MessageSquare className="w-5 h-5 text-primary"/>Support Communication</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p>Talk, narrate, and describe daily routines. Respond to gestures, sounds, and words.</p>
               <p>Use visual aids, picture cards, or simple signs to assist communication.</p>
@@ -293,7 +293,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
 
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><CalendarDays className="w-5 h-5 text-primary"/>Establish Gentle Routines</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><CalendarDays className="w-5 h-5 text-primary"/>Establish Gentle Routines</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p>Predictable schedules make transitions easier.</p>
               <p>Give warnings before changes: “In 5 minutes, we’ll clean up.”</p>
@@ -305,7 +305,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
 
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><Users className="w-5 h-5 text-primary"/>Foster Social and Emotional Skills</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><Users className="w-5 h-5 text-primary"/>Foster Social and Emotional Skills</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p>Play alongside your child and follow their lead in social activities.</p>
               <p>Provide safe, structured opportunities for peer interaction.</p>
@@ -318,7 +318,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
           
           <div className="bg-warm-cream p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-            <h3 className="font-headline text-xl font-bold text-accent mb-3 flex items-center gap-3"><BarChart className="w-5 h-5 text-primary"/>Reinforce Learning and Celebrate Milestones</h3>
+            <h3 className="font-headline text-xl font-bold text-foreground mb-3 flex items-center gap-3"><BarChart className="w-5 h-5 text-primary"/>Reinforce Learning and Celebrate Milestones</h3>
             <div className="space-y-3 text-foreground/90 leading-relaxed text-[17px]">
               <p>Small steps count: first words, new play skills, or shared attention.</p>
               <p>Keep a journal or photo log to track growth over time.</p>
@@ -336,8 +336,8 @@ const FirstSignsOfAutismContent = () => (
         </p>
     </div>
     
-    <div className="bg-accent/10 border-t-4 border-accent p-8 rounded-lg mt-20 text-center shadow-lg">
-        <h3 className="font-headline text-2xl font-bold text-accent mb-4 flex items-center justify-center gap-2"><Star className="w-6 h-6 text-primary"/> Final Reminder (From One Parent to Another)</h3>
+    <div className="bg-accent/50 border-t-4 border-accent p-8 rounded-lg mt-20 text-center shadow-lg">
+        <h3 className="font-headline text-2xl font-bold text-foreground mb-4 flex items-center justify-center gap-2"><Star className="w-6 h-6 text-primary"/> Final Reminder (From One Parent to Another)</h3>
         <p className="mb-4 text-lg">You didn’t cause this. You didn’t miss anything. Your child is not broken. And you’re not behind.</p>
         <p className="text-xl font-semibold mb-4">You are learning. Your child is learning.<br />And together? You will grow in ways you never expected.</p>
         <p className="mb-4 text-lg">No matter what path your child takes — early support, diagnosis, therapies, school plans — your child is still your child, beautifully unique, capable, and deserving of every opportunity.</p>
@@ -403,9 +403,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             data-ai-hint={image.imageHint}
             priority
           />
-          <div className="absolute inset-0 bg-accent/40 z-10"></div>
+          <div className="absolute inset-0 bg-black/50 z-10"></div>
           <div className="relative z-20 px-4 max-w-4xl mx-auto">
-            <h1 className="font-headline text-4xl md:text-6xl font-bold drop-shadow-md">{post.title}</h1>
+            <h1 className="font-headline text-4xl md:text-6xl font-bold drop-shadow-md text-foreground">{post.title}</h1>
             <p className="mt-2 text-xl md:text-2xl font-semibold text-primary drop-shadow-md">{post.subtitle}</p>
           </div>
         </header>
@@ -416,7 +416,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg my-4 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
             <div>
-              <h3 className="font-bold text-base text-accent">Disclaimer</h3>
+              <h3 className="font-bold text-base text-foreground">Disclaimer</h3>
               <p className="text-foreground/80 text-sm">
                 This content is for informational purposes only and does not replace professional, medical, or legal advice.
               </p>
@@ -430,7 +430,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="mt-20 bg-accent text-accent-foreground rounded-lg p-8 text-center shadow-xl">
             <h3 className="font-headline text-3xl font-bold mb-4">Ready to find support?</h3>
             <p className="mb-6 text-lg">HISEN is here to guide your family. Reach out to connect with our network.</p>
-            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-accent-foreground font-bold text-lg">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
               <Link href="/#contact">Get Support From HISEN</Link>
             </Button>
           </div>

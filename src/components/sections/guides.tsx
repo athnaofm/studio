@@ -39,8 +39,8 @@ export function GuidesSection() {
     <section id="guides" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Guides for Newcomers & Neurodiverse Families</h2>
-          <p className="mt-4 text-lg text-accent font-semibold">Autism • Newcomer Support • Parenting Tools</p>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Guides for Newcomers & Neurodiverse Families</h2>
+          <p className="mt-4 text-lg text-primary font-semibold">Autism • Newcomer Support • Parenting Tools</p>
           <p className="mt-2 max-w-3xl mx-auto text-foreground/80">
             Provide practical, supportive articles for families navigating autism, education, and settling in Canada.
           </p>
@@ -50,7 +50,7 @@ export function GuidesSection() {
           {guides.map((guide) => {
             const image = imagePlaceholders.find((p) => p.id === guide.imageId);
             return (
-              <Card key={guide.slug} className="overflow-hidden bg-white shadow-[0_8px_30px_rgb(31,61,43,0.15)] hover:shadow-[0_8px_30px_rgb(31,61,43,0.2)] transition-shadow duration-300 flex flex-col">
+              <Card key={guide.slug} className="overflow-hidden bg-background shadow-[0_8px_30px_rgb(0,0,0,0.15)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.2)] transition-shadow duration-300 flex flex-col">
                 {image && (
                   <div className="relative h-48 w-full">
                     <Image
@@ -63,11 +63,11 @@ export function GuidesSection() {
                   </div>
                 )}
                 <CardHeader>
-                  <CardTitle className="font-headline text-xl h-14">{guide.title}</CardTitle>
+                  <CardTitle className="font-headline text-xl h-14 text-foreground">{guide.title}</CardTitle>
                 </CardHeader>
                 <CardContent className="flex flex-col flex-grow">
                   <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
-                  <Button asChild className="mt-4 bg-accent hover:bg-accent/90 text-accent-foreground w-full sm:w-auto">
+                  <Button asChild className="mt-4 bg-primary hover:bg-primary/90 text-primary-foreground w-full sm:w-auto">
                     <Link href={`/blog/${guide.slug}`}>
                       Read More <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>

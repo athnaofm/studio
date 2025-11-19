@@ -54,7 +54,7 @@ export function EventsSection() {
     <section id="events" className="py-16 md:py-24 bg-secondary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-3xl md:text-4xl font-bold text-accent">Events & Workshops</h2>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">Events & Workshops</h2>
           <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
             Join us for upcoming talks, support groups, and community events.
           </p>
@@ -73,7 +73,7 @@ export function EventsSection() {
               return (
                 <CarouselItem key={event.id} className="pl-4 md:basis-1/2 lg:basis-1/3">
                   <div className="p-1 h-full">
-                    <Card className="overflow-hidden shadow-lg h-full flex flex-col hover:shadow-xl transition-shadow duration-300">
+                    <Card className="overflow-hidden shadow-lg h-full flex flex-col hover:shadow-xl transition-shadow duration-300 bg-background">
                       {image && (
                         <div className="relative h-56 w-full">
                           <Image
@@ -86,21 +86,21 @@ export function EventsSection() {
                         </div>
                       )}
                       <CardHeader>
-                        <CardTitle className="font-headline text-xl">{event.title}</CardTitle>
+                        <CardTitle className="font-headline text-xl text-foreground">{event.title}</CardTitle>
                       </CardHeader>
                       <CardContent className="flex flex-col flex-grow p-6 pt-0">
                         <div className="flex-grow">
                           <div className="flex items-center gap-2 text-sm text-foreground/80 mb-2">
-                            <Calendar className="h-4 w-4 text-accent" />
+                            <Calendar className="h-4 w-4 text-primary" />
                             <span>{event.date}</span>
                           </div>
                           <div className="flex items-center gap-2 text-sm text-foreground/80 mb-4">
-                            <Clock className="h-4 w-4 text-accent" />
+                            <Clock className="h-4 w-4 text-primary" />
                             <span>{event.time}</span>
                           </div>
-                          <CardDescription>{event.description}</CardDescription>
+                          <CardDescription className="text-foreground/90">{event.description}</CardDescription>
                         </div>
-                        <Button className="mt-6 w-full bg-accent hover:bg-accent/90">Register Now</Button>
+                        <Button className="mt-6 w-full bg-primary hover:bg-primary/90 text-primary-foreground">Register Now</Button>
                       </CardContent>
                     </Card>
                   </div>
@@ -117,7 +117,7 @@ export function EventsSection() {
               key={index}
               onClick={() => api?.scrollTo(index)}
               className={`h-2 w-2 rounded-full transition-colors ${
-                current === index ? 'bg-accent' : 'bg-accent/30'
+                current === index ? 'bg-primary' : 'bg-primary/30'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />

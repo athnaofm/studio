@@ -18,9 +18,9 @@ export function Footer() {
           {/* Left Column: Logo and Socials */}
           <div className="md:col-span-1 flex flex-col items-start gap-6">
             <Link href="#home">
-              <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={200} height={56} className="object-contain" />
+              <Image src="https://i.ibb.co/gLvfr4cp/HISEN-logo.png" alt="HISEN Logo" width={200} height={56} className="object-contain filter invert" />
             </Link>
-            <p className="text-sm text-gray-300 max-w-xs">
+            <p className="text-sm text-foreground/80 max-w-xs">
               Building Bridges of Inclusion and Hope for Hispanic families in Alberta.
             </p>
             <div className="flex gap-4">
@@ -32,15 +32,15 @@ export function Footer() {
           
           {/* Right Column: Contact Info */}
           <div className="md:col-span-2">
-            <h3 className="font-headline text-xl font-bold mb-2 text-white">Contact Us</h3>
-            <p className="text-gray-300 mb-6">For any inquiries, please reach out to the appropriate department. We are here to help.</p>
+            <h3 className="font-headline text-xl font-bold mb-2 text-foreground">Contact Us</h3>
+            <p className="text-foreground/80 mb-6">For any inquiries, please reach out to the appropriate department. We are here to help.</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
               {contactEmails.map((contact) => (
                 <a key={contact.address} href={`mailto:${contact.address}`} className="flex items-start gap-3 group">
                   <Mail className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <p className="font-bold text-white">{contact.label}</p>
-                    <p className="text-sm text-gray-300 group-hover:underline break-all">{contact.address}</p>
+                    <p className="font-bold text-foreground">{contact.label}</p>
+                    <p className="text-sm text-foreground/80 group-hover:underline break-all">{contact.address}</p>
                   </div>
                 </a>
               ))}
@@ -48,7 +48,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-gray-600 pt-6 text-center text-sm text-gray-400">
+        <div className="mt-12 border-t border-border pt-6 text-center text-sm text-foreground/70">
           <p>&copy; {currentYear} HISEN – Hispanic Inclusion & Support Network Society. All rights reserved.</p>
         </div>
       </div>
