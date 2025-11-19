@@ -16,11 +16,11 @@ const FirstSignsOfAutismContent = () => (
       ></div>
       
       <div className="relative p-7 md:p-8 pl-10">
-        <h3 className="font-handwriting text-2xl font-bold text-neutral-800 mb-4 flex items-center gap-3">
-          <Heart className="w-6 h-6 text-primary" />
-          A Message to Parents
-        </h3>
         <div className="space-y-5 text-neutral-800 text-lg leading-relaxed font-handwriting text-[21px]">
+           <h3 className="font-handwriting text-2xl font-bold mb-4 flex items-center gap-3 text-neutral-800">
+             <Heart className="w-6 h-6 text-primary" />
+             A Message to Parents
+           </h3>
           <p>
             If you’re reading this article, you might be wondering whether your child is developing differently—and that alone tells us something important: you’re paying attention, you’re trying to understand, and you care deeply.
           </p>
