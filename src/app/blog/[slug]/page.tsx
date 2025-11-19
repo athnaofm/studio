@@ -484,7 +484,7 @@ const NewlyArrivedInCanadaContent = () => (
     </div>
 
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Stethoscope className="w-5 h-5 text-primary"/>1. Health Services</h3>
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Stethoscope className="w-5 h-5 text-primary"/>Health Services</h3>
       <p className="mb-4">
         Understanding the Canadian health system is the most important first step—especially if your child needs developmental, psychological, or autism-related supports.
       </p>
@@ -543,7 +543,7 @@ const NewlyArrivedInCanadaContent = () => (
     </div>
 
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><School className="w-5 h-5 text-primary"/>2. Education System (The Teenage Years)</h3>
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><School className="w-5 h-5 text-primary"/>Education System (The Teenage Years)</h3>
         <p className="mb-4">In Alberta, schools must support each student according to their learning, cultural, and developmental needs.</p>
         <h4 className="font-bold text-foreground mb-2">Your Child Has the Right To:</h4>
         <ul className="space-y-2 list-disc pl-5 mb-4">
@@ -579,7 +579,7 @@ const NewlyArrivedInCanadaContent = () => (
     </div>
 
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><HeartHandshake className="w-5 h-5 text-primary"/>3. Child & Family Development Supports</h3>
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><HeartHandshake className="w-5 h-5 text-primary"/>Child & Family Development Supports</h3>
         <p className="mb-4">These supports exist outside of school and are crucial for families raising children with developmental differences.</p>
         <h4 className="font-bold text-foreground mb-2">Key Programs in Alberta:</h4>
         <h5 className="font-semibold text-foreground/90 mt-4 mb-2">FSCD (Family Support for Children with Disabilities)</h5>
@@ -600,7 +600,7 @@ const NewlyArrivedInCanadaContent = () => (
     </div>
 
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Globe className="w-5 h-5 text-primary"/>4. Community Settlement Supports</h3>
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><Globe className="w-5 h-5 text-primary"/>Community Settlement Supports</h3>
         <p className="mb-4">Newcomers do not need to navigate Canada alone. Many organizations help with settlement, culture, and connection.</p>
         <h4 className="font-bold text-foreground mb-2">Helpful Organizations in Alberta:</h4>
         <ul className="space-y-3 list-disc pl-5 mb-4">
@@ -622,7 +622,7 @@ const NewlyArrivedInCanadaContent = () => (
     </div>
     
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><ClipboardCheck className="w-5 h-5 text-primary"/>5. Tips for New Families</h3>
+      <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><ClipboardCheck className="w-5 h-5 text-primary"/>Tips for New Families</h3>
       <ul className="space-y-4">
         <li>
           <h4 className="font-bold text-foreground mb-1">Stay Organized</h4>
