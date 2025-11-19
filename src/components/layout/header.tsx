@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -50,7 +51,7 @@ export function Header() {
   ];
 
   const secondaryLinks = [
-      { href: '#faq', label: t.faq },
+      { href: '/#faq', label: t.faq },
       { href: '/sponsors', label: t.sponsors },
   ]
 
@@ -93,13 +94,13 @@ export function Header() {
                 <p className="text-sm font-medium text-foreground hover:text-primary transition-colors">
                   <Link href="/#faq">{t.faq}</Link>
                 </p>
+                <p className="text-sm font-medium text-foreground hover:text-primary transition-colors">
+                  <Link href="/sponsors">{t.sponsors}</Link>
+                </p>
                 <Button variant="ghost" size="sm" className="text-foreground/80 hover:text-primary" onClick={handleLanguageToggle}>
                   <Globe className="mr-2 h-4 w-4" />
                   {t.language}
                 </Button>
-                <p className="text-sm font-medium text-foreground hover:text-primary transition-colors">
-                  <Link href="/sponsors">{t.sponsors}</Link>
-                </p>
             </div>
         </nav>
 
