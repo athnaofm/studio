@@ -227,14 +227,18 @@ const FirstSignsOfAutismContent = () => (
           </div>
         </div>
       </div>
-      <p className="text-center text-foreground font-bold mt-8">HISEN can guide you through all of these.</p>
+      <div className="mt-8 text-center">
+        <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground font-bold text-lg">
+          <Link href="/#contact">HISEN can guide you through all of these.</Link>
+        </Button>
+      </div>
     </div>
 
     <div className="my-16 max-w-[760px] mx-auto bg-warm-off-white p-8 md:p-9 rounded-2xl shadow-[0_6px_20px_rgba(0,0,0,0.06)]">
         <h2 className="font-headline text-2xl md:text-[26px] font-bold text-accent text-center leading-snug">How Families Can Support Development at Home</h2>
         <div className="w-16 h-1 bg-primary/70 mx-auto my-4 rounded-full"></div>
         <p className="mb-7 text-center text-lg text-foreground/80 leading-relaxed italic max-w-2xl mx-auto">
-          Every child develops at their own pace, and every small moment counts. Families can support development at home by creating a structured, predictable environment, fostering communication and social skills, attending to sensory needs, and nurturing emotional growth. Here are practical ways to help your child thrive.
+          “Every child develops at their own pace, and every small moment counts. Families can support development at home by creating a structured, predictable environment, fostering communication and social skills, attending to sensory needs, and nurturing emotional growth. Here are practical ways to help your child thrive.”
         </p>
         <div className="space-y-5 md:space-y-6">
             
@@ -402,12 +406,12 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="absolute inset-0 bg-accent/40 z-10"></div>
           <div className="relative z-20 px-4 max-w-4xl mx-auto">
             <h1 className="font-headline text-4xl md:text-6xl font-bold drop-shadow-md">{post.title}</h1>
-            <p className="mt-4 text-xl md:text-2xl font-semibold text-primary drop-shadow-md">{post.subtitle}</p>
+            <p className="mt-2 text-xl md:text-2xl font-semibold text-primary drop-shadow-md">{post.subtitle}</p>
           </div>
         </header>
       )}
 
-      <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
+      <div className="container mx-auto px-4 md:px-6 py-8 md:py-16">
         <div className="max-w-4xl mx-auto">
           <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg my-4 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
