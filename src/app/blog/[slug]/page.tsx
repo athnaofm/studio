@@ -71,10 +71,10 @@ const FirstSignsOfAutismContent = () => (
 
     <div className="mb-12">
       <h2 className="font-headline text-3xl font-bold mb-2 text-accent text-center">Common Early Signs (12–36 Months)</h2>
-      <p className="mb-8 italic text-lg text-center text-foreground/80">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
+      <p className="mb-6 italic text-lg text-center text-foreground/80">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
       
-      <div className="space-y-10">
-        <div>
+      <div className="space-y-6">
+        <div className="bg-secondary/50 p-6 rounded-lg">
           <h3 className="font-headline text-2xl font-semibold mb-4 flex items-center gap-3">Communication Differences</h3>
           <ul className="space-y-5">
             <li className="flex items-start gap-4">
@@ -96,7 +96,7 @@ const FirstSignsOfAutismContent = () => (
           </ul>
         </div>
         
-        <div>
+        <div className="bg-secondary/50 p-6 rounded-lg">
           <h3 className="font-headline text-2xl font-semibold mb-4 flex items-center gap-3">Social Interaction Differences</h3>
            <ul className="space-y-5">
              <li className="flex items-start gap-4">
@@ -118,7 +118,7 @@ const FirstSignsOfAutismContent = () => (
           </ul>
         </div>
 
-        <div>
+        <div className="bg-secondary/50 p-6 rounded-lg">
           <h3 className="font-headline text-2xl font-semibold mb-4 flex items-center gap-3">Behavior & Play Patterns</h3>
            <ul className="space-y-5">
              <li className="flex items-start gap-4">
@@ -160,7 +160,7 @@ const FirstSignsOfAutismContent = () => (
       <h2 className="font-headline text-2xl md:text-3xl font-bold mb-2 text-accent">When Should Parents Seek Support?</h2>
       <p className="mb-4 text-lg italic text-foreground/80">You don’t need a list of symptoms to ask questions. You only need:</p>
       
-      <ul className="list-disc list-inside mb-6 space-y-0">
+      <ul className="list-disc list-inside mb-6 space-y-1">
         <li className="font-bold">Concern</li>
         <li className="font-bold">Curiosity</li>
         <li className="font-bold">The feeling that something is different</li>
@@ -291,7 +291,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <div className="container mx-auto px-4 md:px-6 py-12 md:py-20">
         <div className="max-w-4xl mx-auto">
-          <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg mb-6 shadow-sm flex items-start gap-4">
+          <div className="bg-secondary border-l-4 border-primary p-3 rounded-lg my-6 shadow-sm flex items-start gap-4">
             <AlertTriangle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
             <div>
               <h3 className="font-bold text-base text-accent">Disclaimer</h3>
