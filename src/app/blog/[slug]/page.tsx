@@ -70,12 +70,12 @@ const FirstSignsOfAutismContent = () => (
 
 
     <div className="mb-12">
-      <h2 className="font-headline text-3xl font-bold mb-6 text-accent">🔎 Common Early Signs (12–36 Months)</h2>
+      <h2 className="font-headline text-3xl font-bold mb-6 text-accent">Common Early Signs (12–36 Months)</h2>
       <p className="mb-8 italic text-lg text-center">These signs do not mean a diagnosis on their own. They are clues — things that might deserve a closer look.</p>
       
       <div className="space-y-10">
         <div>
-          <h3 className="font-headline text-2xl font-semibold mb-4">1. Communication Differences</h3>
+          <h3 className="font-headline text-2xl font-semibold mb-4">Communication Differences</h3>
           <ul className="space-y-5">
             <li className="flex items-start gap-4">
               <CheckCircle className="w-6 h-6 text-accent mt-1 flex-shrink-0" />
@@ -97,7 +97,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
         
         <div>
-          <h3 className="font-headline text-2xl font-semibold mb-4">2. Social Interaction Differences</h3>
+          <h3 className="font-headline text-2xl font-semibold mb-4">Social Interaction Differences</h3>
            <ul className="space-y-5">
              <li className="flex items-start gap-4">
                 <CheckCircle className="w-6 h-6 text-accent mt-1 flex-shrink-0" />
@@ -119,7 +119,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
 
         <div>
-          <h3 className="font-headline text-2xl font-semibold mb-4">3. Behavior & Play Patterns</h3>
+          <h3 className="font-headline text-2xl font-semibold mb-4">Behavior & Play Patterns</h3>
            <ul className="space-y-5">
              <li className="flex items-start gap-4">
                 <CheckCircle className="w-6 h-6 text-accent mt-1 flex-shrink-0" />
