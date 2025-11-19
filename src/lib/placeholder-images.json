@@ -9,20 +9,38 @@
     {
       "id": "testimonial-avatar-1",
       "description": "Avatar for first testimonial, a happy person",
-      "imageUrl": "https://images.unsplash.com/photo-1525186402429-b4ff38bedec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3NjMzOTg0MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/C2p1Nb7/testimonial-avatar-1.jpg",
       "imageHint": "happy person"
     },
     {
       "id": "testimonial-avatar-2",
       "description": "Avatar for second testimonial, a smiling woman",
-      "imageUrl": "https://images.unsplash.com/photo-1612994451093-c6791c8989cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYzNDcwODE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/1MpKk5s/testimonial-avatar-2.jpg",
       "imageHint": "smiling woman"
     },
     {
       "id": "testimonial-avatar-3",
       "description": "Avatar for third testimonial, a grateful man",
-      "imageUrl": "https://images.unsplash.com/photo-1509460181860-1f17dd8cb0b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmF0ZWZ1bCUyMG1hbnxlbnwwfHx8fDE3NjM1MTY1ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.ibb.co/9Gz2dgN/testimonial-avatar-3.jpg",
       "imageHint": "grateful man"
+    },
+    {
+      "id": "event-neurodiversity-workshop",
+      "description": "A compassionate workshop setting focused on neurodiversity.",
+      "imageUrl": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXBwb3J0JTIwZ3JvdXB8ZW58MHx8fHwxNzYzNjMyNDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "support group"
+    },
+    {
+      "id": "event-community-potluck",
+      "description": "A vibrant and happy community potluck event outdoors.",
+      "imageUrl": "https://images.unsplash.com/photo-1579203361893-bedfb7a71853?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHxjb21tdW5pdHklMjBwb3RsdWNrfGVufDB8fHx8MTc2MzYzMjQ1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community potluck"
+    },
+    {
+      "id": "event-mental-health-talk",
+      "description": "An engaging speaker giving a talk on mental health and well-being.",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b3Jrc2hvcHxlbnwwfHx8fDE3NjM2MzI0ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "workshop speaker"
     }
   ]
 }
