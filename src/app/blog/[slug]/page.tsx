@@ -188,28 +188,28 @@ const FirstSignsOfAutismContent = () => (
     </div>
 
     <div className="my-16">
-        <h2 className="font-headline text-3xl font-bold mb-6 text-accent">🧡 How Families Can Support Development at Home</h2>
-        <p className="mb-8 italic text-lg text-center">These strategies are parent-tested and gentle:</p>
+        <h2 className="font-headline text-3xl font-bold mb-6 text-accent text-center">How Families Can Support Development at Home</h2>
+        <p className="mb-8 italic text-lg text-center text-foreground/80">These strategies are parent-tested and gentle:</p>
         <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-secondary/50 p-6 rounded-lg">
-                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> 1. Use simple, clear language</h4>
+                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> Use simple, clear language</h4>
                 <p className="pl-8 text-foreground/80">Short phrases work best: “Look,” “Come here,” “All done.”</p>
             </div>
              <div className="bg-secondary/50 p-6 rounded-lg">
-                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> 2. Encourage back-and-forth moments</h4>
+                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> Encourage back-and-forth moments</h4>
                 <p className="pl-8 text-foreground/80">Instead of asking questions, try simple games like Peek-a-boo or rolling a ball.</p>
             </div>
              <div className="bg-secondary/50 p-6 rounded-lg">
-                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> 3. Narrate daily routines</h4>
+                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> Narrate daily routines</h4>
                 <p className="pl-8 text-foreground/80">“Mom is cutting apples.” “Shoes on.” This builds connection and language.</p>
             </div>
              <div className="bg-secondary/50 p-6 rounded-lg">
-                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> 4. Reduce sensory overload</h4>
+                <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> Reduce sensory overload</h4>
                 <p className="pl-8 text-foreground/80">A quiet corner, noise-reducing headphones, predictable routines, and soft clothing can help.</p>
             </div>
         </div>
         <div className="bg-secondary/50 p-6 rounded-lg mt-6">
-            <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> 5. Celebrate all progress</h4>
+            <h4 className="font-semibold text-lg flex items-center gap-3 mb-2"><CircleDot className="w-5 h-5 text-accent" /> Celebrate all progress</h4>
             <p className="pl-8 text-foreground/80">A new sound, a glance, touching a toy differently — all of these matter. Autistic progress is often slow but incredibly meaningful.</p>
         </div>
     </div>
