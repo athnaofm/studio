@@ -227,6 +227,7 @@ const FirstSignsOfAutismContent = () => (
           </div>
         </div>
       </div>
+      <p className="text-center text-foreground font-bold mt-8">HISEN can guide you through all of these.</p>
     </div>
 
     <div className="my-16 max-w-[760px] mx-auto bg-warm-off-white p-8 md:p-9 rounded-2xl shadow-[0_6px_20px_rgba(0,0,0,0.06)]">
