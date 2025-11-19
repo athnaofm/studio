@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { Mail, Twitter, Facebook, Instagram } from 'lucide-react';
 
 export function Footer() {
@@ -17,8 +16,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Left Column: Logo and Socials */}
           <div className="md:col-span-1 flex flex-col items-start gap-6">
-            <Link href="#home">
-              <Image src="https://i.ibb.co/1G1SFQtr/9a5045d9-2bf3-48cd-8a1c-ef1be3dd0d59.png" alt="HISEN Logo" width={200} height={56} className="object-contain" />
+            <Link href="#home" className="text-2xl font-bold font-headline text-foreground">
+              HISEN
             </Link>
             <p className="text-sm text-foreground/80 max-w-xs">
               Building Bridges of Inclusion and Hope for Hispanic families in Alberta.
