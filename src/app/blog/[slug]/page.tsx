@@ -819,7 +819,7 @@ const GuideToEarlySignsOfAutismContent = () => (
         </div>
 
         <div>
-          <h4 className="font-bold text-xl text-foreground mb-2 flex items-center gap-3"><GitBranch className="w-5 h-5 text-primary"/>Behavior, Routines & Repetitive Patterns</h4>
+          <h4 className="font-bold text-xl text-foreground mb-2 flex items-center gap-3"><GitBranch className="w-5 h-5 text-primary"/>Behavior, Routines &amp; Repetitive Patterns</h4>
           <ul className="list-disc pl-5 space-y-2">
             <li>Strong need for sameness; distress with minor changes</li>
             <li>Repetitive movements (hand-flapping, rocking, lining up objects)</li>
@@ -1669,7 +1669,6 @@ const LowCostSupportsContent = () => (
           </CardTitle>
         </CardHeader>
         <CardContent className="p-0 space-y-4">
-            <h4 className="font-bold text-xl text-foreground">Examples:</h4>
             <ul className="list-disc pl-5 space-y-2">
                 <li><strong>Autism Alberta / Autism Society of Alberta:</strong> peer support, parent coaching, online workshops.</li>
                 <li><strong>FCSS:</strong> parenting programs, counseling referrals, skill-building groups.</li>
@@ -1911,7 +1910,7 @@ const blogPosts = [
   },
   {
     slug: 'understanding-child-rights',
-    title: 'Understanding Your Child’s Rights & Access to Services in Canada',
+    title: 'Understanding Your Child’s Rights &amp; Access to Services in Canada',
     subtitle: 'What your child is entitled to — healthcare, education, and disability supports — no matter how new you are to the country.',
     preview: 'A guide to your child\'s rights for healthcare, education, and disability support as a newcomer to Canada.',
     imageId: 'guide-rights-services',
@@ -1919,7 +1918,7 @@ const blogPosts = [
   },
   {
     slug: 'low-cost-supports',
-    title: 'Low-Cost & Free Supports While Waiting for Funding',
+    title: 'Low-Cost &amp; Free Supports While Waiting for Funding',
     subtitle: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
     preview: 'Discover free and low-cost therapies, programs, and tools available while you wait for funding.',
     imageId: 'guide-low-cost-supports',
