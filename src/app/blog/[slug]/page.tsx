@@ -921,11 +921,9 @@ const GuideToEarlySignsOfAutismContent = () => (
       </Card>
       
       <div className="text-center mt-12">
-        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
-          <Link href="/blog/early-signs-checklist">
-            Early Signs Checklist <ArrowRight className="ml-2 h-4 w-4" />
-          </Link>
-        </Button>
+        <Link href="/blog/early-signs-checklist" className="text-primary hover:underline font-bold text-lg">
+          Early Signs Checklist <ArrowRight className="inline-block ml-2 h-4 w-4" />
+        </Link>
       </div>
     </div>
   );
