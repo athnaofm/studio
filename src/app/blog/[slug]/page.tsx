@@ -921,10 +921,10 @@ const GuideToEarlySignsOfAutismContent = () => (
       </CardContent>
     </Card>
     
-    <div className="text-center mt-12 text-primary hover:underline text-xl font-bold">
-      <Link href="/blog/early-signs-checklist" className='text-lg'>
-          Early Signs Checklist &rarr;
-      </Link>
+    <div className="text-center mt-8">
+      <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
+        <Link href="/blog/early-signs-checklist">Early Signs Checklist &rarr;</Link>
+      </Button>
     </div>
   </div>
 );
@@ -1624,41 +1624,6 @@ const UnderstandingChildRightsContent = () => (
               <li>Organization, persistence, and documentation are critical.</li>
               <li>HISEN and community partners provide culturally informed guidance and support.</li>
           </ul>
-          <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-6 overflow-hidden">
-              <div
-                  className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
-                  style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
-              ></div>
-              <div className="relative pl-4">
-                  <p className="font-bold">Sample Advocacy Letter</p>
-                  <br />
-                  <p>[Date]</p>
-                  <p>To: [School / Doctor / FSCD Caseworker]</p>
-                  <p>Subject: Request for [Assessment / Accommodation / Support]</p>
-                  <br />
-                  <p>Dear [Recipient Name],</p>
-                  <p>I am writing to formally request [assessment/accommodation/service] for my child, [Child Name], aged [X] years.</p>
-                  <br />
-                  <p>Observations / Concerns:</p>
-                  <ul className="list-disc pl-6">
-                      <li>[Example 1]</li>
-                      <li>[Example 2]</li>
-                  </ul>
-                  <br />
-                  <p>Requested Support:</p>
-                  <ul className="list-disc pl-6">
-                      <li>[Support 1]</li>
-                      <li>[Support 2]</li>
-                  </ul>
-                  <br />
-                  <p>Thank you for your attention to this matter. I am happy to provide further documentation or meet to discuss my child’s needs.</p>
-                  <br />
-                  <p>Sincerely,</p>
-                  <p>[Parent Name]</p>
-                  <p>[Contact Info]</p>
-              </div>
-          </div>
-          <p className="text-sm text-center italic text-muted-foreground mt-2">This is a sample template for illustration only.</p>
         </CardContent>
       </Card>
     </div>
