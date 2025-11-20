@@ -4,7 +4,6 @@ import React from 'react';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from '@/components/ui/carousel';
-import { Calendar, Clock } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/context/language-context';
@@ -18,24 +17,18 @@ const content = {
       {
         id: 1,
         title: 'Parenting with Neurodiversity',
-        date: 'October 26, 2024',
-        time: '2:00 PM - 4:00 PM',
         description: 'A workshop offering strategies and support for parents of neurodivergent children. Connect with experts and other families.',
         imageId: 'event-neurodiversity-workshop',
       },
       {
         id: 2,
         title: 'Community Welcome Potluck',
-        date: 'November 15, 2024',
-        time: '5:00 PM - 7:00 PM',
         description: 'Join us for a community potluck to welcome new Hispanic families to Alberta. Share food, stories, and build connections.',
         imageId: 'event-community-potluck',
       },
       {
         id: 3,
         title: 'Mental Health & Well-being Talk',
-        date: 'December 5, 2024',
-        time: '7:00 PM - 8:30 PM',
         description: 'An informative session with a mental health professional on managing stress and fostering well-being.',
         imageId: 'event-mental-health-talk',
       },
@@ -49,24 +42,18 @@ const content = {
       {
         id: 1,
         title: 'Crianza con Neurodiversidad',
-        date: '26 de Octubre, 2024',
-        time: '2:00 PM - 4:00 PM',
         description: 'Un taller que ofrece estrategias y apoyo para padres de niños neurodivergentes. Conéctese con expertos y otras familias.',
         imageId: 'event-neurodiversity-workshop',
       },
       {
         id: 2,
         title: 'Potluck de Bienvenida Comunitaria',
-        date: '15 de Noviembre, 2024',
-        time: '5:00 PM - 7:00 PM',
         description: 'Únase a nosotros para un potluck comunitario para dar la bienvenida a las nuevas familias hispanas a Alberta. Comparta comida, historias y establezca conexiones.',
         imageId: 'event-community-potluck',
       },
       {
         id: 3,
         title: 'Charla sobre Salud Mental y Bienestar',
-        date: '5 de Diciembre, 2024',
-        time: '7:00 PM - 8:30 PM',
         description: 'Una sesión informativa con un profesional de la salud mental sobre el manejo del estrés y el fomento del bienestar.',
         imageId: 'event-mental-health-talk',
       },
@@ -132,15 +119,7 @@ export function EventsSection() {
                       </CardHeader>
                       <CardContent className="flex flex-col flex-grow p-6 pt-0">
                         <div className="flex-grow">
-                          <div className="flex items-center gap-2 text-sm text-foreground/80 mb-2">
-                            <Calendar className="h-4 w-4 text-primary" />
-                            <span>{event.date}</span>
-                          </div>
-                          <div className="flex items-center gap-2 text-sm text-foreground/80 mb-4">
-                            <Clock className="h-4 w-4 text-primary" />
-                            <span>{event.time}</span>
-                          </div>
-                          <CardDescription className="text-foreground/90">{event.description}</CardDescription>
+                          <CardDescription className="text-foreground/90 mb-4">{event.description}</CardDescription>
                         </div>
                         <Button className="mt-6 w-full bg-primary hover:bg-primary/90 text-primary-foreground">{t.registerButton}</Button>
                       </CardContent>
