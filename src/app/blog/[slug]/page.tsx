@@ -1099,25 +1099,31 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this letter to ask the school or a doctor for a formal assessment (e.g., developmental, educational, clinical).</p>
-                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
-                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                  <br/>
-                  <p>[Recipient Name / Title]<br/>[School or Clinic Name]<br/>[Address]</p>
-                  <br/>
-                  <p>Dear [Recipient Name],</p>
-                  <br/>
-                  <p>I am writing to request a [type of assessment] for my child, [Child’s Name], age [X years]. Over the past [time period], I have observed concerns with [e.g., speech, attention, social interaction].</p>
-                  <br/>
-                  <p>Examples of behaviors include:</p>
-                  <ul className="list-disc pl-6">
-                    <li>[Behavior 1]</li>
-                    <li>[Behavior 2]</li>
-                    <li>[Behavior 3]</li>
-                  </ul>
-                  <br/>
-                  <p>I believe a formal assessment will help us better understand [Child’s Name]’s needs and how to provide the right support. Please let me know the next steps.</p>
-                  <br/>
-                  <p>Sincerely,<br/>[Your Name]</p>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                  <div
+                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
+                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
+                  ></div>
+                  <div className="relative pl-4">
+                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                    <br/>
+                    <p>[Recipient Name / Title]<br/>[School or Clinic Name]<br/>[Address]</p>
+                    <br/>
+                    <p>Dear [Recipient Name],</p>
+                    <br/>
+                    <p>I am writing to request a [type of assessment] for my child, [Child’s Name], age [X years]. Over the past [time period], I have observed concerns with [e.g., speech, attention, social interaction].</p>
+                    <br/>
+                    <p>Examples of behaviors include:</p>
+                    <ul className="list-disc pl-6">
+                        <li>[Behavior 1]</li>
+                        <li>[Behavior 2]</li>
+                        <li>[Behavior 3]</li>
+                    </ul>
+                    <br/>
+                    <p>I believe a formal assessment will help us better understand [Child’s Name]’s needs and how to provide the right support. Please let me know the next steps.</p>
+                    <br/>
+                    <p>Sincerely,<br/>[Your Name]</p>
+                  </div>
                 </div>
             </CardContent>
         </Card>
@@ -1131,25 +1137,31 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this letter to ask the school for specific accommodations, supports, or modifications for your child.</p>
-                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
-                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                  <br/>
-                  <p>[Teacher / Principal / Coordinator Name]<br/>[School Name]<br/>[Address]</p>
-                  <br/>
-                  <p>Dear [Recipient Name],</p>
-                  <br/>
-                  <p>I am writing to request accommodations for my child, [Child’s Name]. I have observed that my child struggles with [challenge, e.g., sensory sensitivities, focusing in class].</p>
-                  <br/>
-                  <p>Some supports that might help include:</p>
-                  <ul className="list-disc pl-6">
-                    <li>[Support 1, e.g., Flexible seating]</li>
-                    <li>[Support 2, e.g., Extra time on tests]</li>
-                    <li>[Support 3, e.g., Use of noise-canceling headphones]</li>
-                  </ul>
-                  <br/>
-                  <p>I would appreciate the opportunity to discuss these and other strategies to help [Child’s Name] succeed. Thank you for your partnership.</p>
-                  <br/>
-                  <p>Sincerely,<br/>[Your Name]</p>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                  <div
+                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
+                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
+                  ></div>
+                  <div className="relative pl-4">
+                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                    <br/>
+                    <p>[Teacher / Principal / Coordinator Name]<br/>[School Name]<br/>[Address]</p>
+                    <br/>
+                    <p>Dear [Recipient Name],</p>
+                    <br/>
+                    <p>I am writing to request accommodations for my child, [Child’s Name]. I have observed that my child struggles with [challenge, e.g., sensory sensitivities, focusing in class].</p>
+                    <br/>
+                    <p>Some supports that might help include:</p>
+                    <ul className="list-disc pl-6">
+                        <li>[Support 1, e.g., Flexible seating]</li>
+                        <li>[Support 2, e.g., Extra time on tests]</li>
+                        <li>[Support 3, e.g., Use of noise-canceling headphones]</li>
+                    </ul>
+                    <br/>
+                    <p>I would appreciate the opportunity to discuss these and other strategies to help [Child’s Name] succeed. Thank you for your partnership.</p>
+                    <br/>
+                    <p>Sincerely,<br/>[Your Name]</p>
+                  </div>
                 </div>
             </CardContent>
         </Card>
@@ -1163,20 +1175,26 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this letter to maintain ongoing communication and check in on your child's progress with teachers or clinicians.</p>
-                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
-                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                  <br/>
-                  <p>[Teacher / Clinician Name]<br/>[School / Clinic Name]<br/>[Address]</p>
-                  <br/>
-                  <p>Dear [Recipient Name],</p>
-                  <br/>
-                  <p>I am following up regarding my child, [Child’s Name]’s, progress since our last discussion on [date or topic]. I have noticed [brief updates on improvements or ongoing challenges].</p>
-                  <br/>
-                  <p>I would like to schedule a brief meeting to review how things are going and discuss any new strategies, particularly regarding [subject/area].</p>
-                  <br/>
-                  <p>Thank you for your continued support.</p>
-                  <br/>
-                  <p>Sincerely,<br/>[Your Name]</p>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                  <div
+                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
+                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
+                  ></div>
+                  <div className="relative pl-4">
+                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                    <br/>
+                    <p>[Teacher / Clinician Name]<br/>[School / Clinic Name]<br/>[Address]</p>
+                    <br/>
+                    <p>Dear [Recipient Name],</p>
+                    <br/>
+                    <p>I am following up regarding my child, [Child’s Name]’s, progress since our last discussion on [date or topic]. I have noticed [brief updates on improvements or ongoing challenges].</p>
+                    <br/>
+                    <p>I would like to schedule a brief meeting to review how things are going and discuss any new strategies, particularly regarding [subject/area].</p>
+                    <br/>
+                    <p>Thank you for your continued support.</p>
+                    <br/>
+                    <p>Sincerely,<br/>[Your Name]</p>
+                  </div>
                 </div>
             </CardContent>
         </Card>
@@ -1190,16 +1208,21 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this template to ensure your voice is included in any decisions affecting your child, from support plans to meetings.</p>
-                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
-                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                  <br/>
-                  <p>[Recipient Name / Title]<br/>[School / Clinic Name]<br/>[Address]</p>
-                  <br/>
-                  <p>Dear [Recipient Name],</p>
-                  <br/>
-                  <p>I am writing to advocate for my child, [Child’s Name], regarding [specific concern]. From my perspective at home, I have observed [brief description of behaviors or needs].</p>
-                  <br/>
-                  <p>I am requesting the following actions:</p>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                  <div
+                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
+                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
+                  ></div>
+                  <div className="relative pl-4">
+                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                    <br/>
+                    <p>[Recipient Name / Title]<br/>[School / Clinic Name]<br/>[Address]</p>
+                    <br/>
+                    <p>Dear [Recipient Name],</p>
+                    <br/>
+                    <p>I am writing to advocate for my child, [Child’s Name], regarding [specific concern]. From my perspective at home, I have observed [brief description of behaviors or needs].</p>
+                    <br/>
+                    <p>I am requesting the following actions:</p>
                    <ul className="list-disc pl-6">
                     <li>[Request 1, e.g., Schedule an IEP meeting]</li>
                     <li>[Request 2, e.g., Provide a behavior report]</li>
@@ -1208,6 +1231,7 @@ const SampleLettersContent = () => (
                   <p>Please let me know a convenient time to meet. Thank you for including me as a partner in [Child’s Name]’s support plan.</p>
                   <br/>
                   <p>Sincerely,<br/>[Your Name]</p>
+                  </div>
                 </div>
             </CardContent>
         </Card>
