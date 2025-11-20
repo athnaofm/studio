@@ -47,9 +47,9 @@ export function Footer() {
   return (
     <footer id="footer" className="bg-accent text-accent-foreground py-12 md:py-16">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
           {/* Left Column: Logo and Socials */}
-          <div className="md:col-span-1 flex flex-col items-start gap-6">
+          <div className="flex flex-col items-start gap-6">
             <Link href="#home">
               <Image src="https://i.ibb.co/trZZx2Z/hisenlogoo.png" alt="HISEN Logo" width={150} height={40} className="object-contain" />
             </Link>
@@ -64,10 +64,10 @@ export function Footer() {
           </div>
           
           {/* Right Column: Contact Info */}
-          <div className="md:col-span-2">
+          <div className="lg:col-span-2">
             <h3 className="font-headline text-xl font-bold mb-2 text-foreground">{t.contactTitle}</h3>
             <p className="text-foreground/80 mb-6">{t.contactSubtitle}</p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+            <div className="grid grid-cols-2 gap-x-6 gap-y-6">
               {contactEmails.map((contact) => (
                 <a key={contact.address} href={`mailto:${contact.address}`} className="flex items-start gap-3 group">
                   <Mail className="h-5 w-5 text-primary flex-shrink-0 mt-1" />
