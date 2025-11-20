@@ -1,5 +1,4 @@
 
-
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded } from 'lucide-react';
 import Image from 'next/image';
@@ -122,7 +121,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
 
         <div className="bg-accent p-6 rounded-xl">
-          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-foreground"><ToyBrick className="w-5 h-5 text-primary" />Behavior & Play Patterns</h3>
+          <h3 className="font-headline text-xl font-semibold mb-4 flex items-center gap-3 text-foreground"><ToyBrick className="w-5 h-5 text-primary" />Behavior &amp; Play Patterns</h3>
            <ul className="space-y-4 list-none pl-2">
              <li className="flex items-start gap-3">
                 <Check className="w-4 h-4 text-primary mt-1.5 flex-shrink-0" />
@@ -194,7 +193,7 @@ const FirstSignsOfAutismContent = () => (
         </div>
         
         <div className="bg-accent p-6 rounded-2xl shadow-[0_6px_18px_rgba(0,0,0,0.08)]">
-          <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><PiggyBank className="w-5 h-5 text-primary"/>Support & Funding in Alberta</h3>
+          <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><PiggyBank className="w-5 h-5 text-primary"/>Support &amp; Funding in Alberta</h3>
           <div className="space-y-3 text-foreground/90 leading-tight text-[17px]">
             <p><strong>FSCD (Family Support for Children with Disabilities):</strong> provides funding and resources for developmental support.</p>
             <p><strong>PUF (Program Unit Funding) for preschoolers:</strong> additional support in school settings.</p>
@@ -383,7 +382,7 @@ const AutismInTeenageYearsContent = () => (
     </div>
 
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><MessageCircle className="w-5 h-5 text-primary"/>Communication & Social Interaction</h3>
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><MessageCircle className="w-5 h-5 text-primary"/>Communication &amp; Social Interaction</h3>
       <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed mb-4">
         <li>Difficulty interpreting sarcasm or subtle social cues.</li>
         <li>Preference for structured or online communication.</li>
@@ -402,7 +401,7 @@ const AutismInTeenageYearsContent = () => (
     </div>
     
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><BrainCircuit className="w-5 h-5 text-primary"/>Emotional Regulation & Mental Health</h3>
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><BrainCircuit className="w-5 h-5 text-primary"/>Emotional Regulation &amp; Mental Health</h3>
       <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed mb-4">
         <li>Sensory overload may intensify, especially in noisy or unpredictable settings.</li>
         <li>Mood fluctuations, strong reactions, and potential burnout.</li>
@@ -420,7 +419,7 @@ const AutismInTeenageYearsContent = () => (
     </div>
     
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><ClipboardCheck className="w-5 h-5 text-primary"/>Home Environment & Demand Management</h3>
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><ClipboardCheck className="w-5 h-5 text-primary"/>Home Environment &amp; Demand Management</h3>
       <p className="text-foreground/90 text-[17px] leading-relaxed mb-4">
         Autistic teens may resist tasks, viewing them as overwhelming demands.
       </p>
@@ -436,7 +435,7 @@ const AutismInTeenageYearsContent = () => (
     </div>
     
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><Smile className="w-5 h-5 text-primary"/>Identity, Self-Esteem & Special Interests</h3>
+      <h3 className="font-headline text-xl font-bold text-primary mb-3 flex items-center gap-3"><Smile className="w-5 h-5 text-primary"/>Identity, Self-Esteem &amp; Special Interests</h3>
       <ul className="space-y-2 list-disc pl-5 text-[17px] text-foreground/90 leading-relaxed mb-4">
         <li>Masking to “fit in” can be exhausting and harm self-esteem.</li>
         <li>Friendships may be few but deeply meaningful.</li>
@@ -512,7 +511,7 @@ const NewlyArrivedInCanadaContent = () => (
         <li>Ask clinics if they accept new patients</li>
       </ul>
 
-      <h4 className="font-bold text-foreground mt-6 mb-2">Pediatric & Developmental Assessments</h4>
+      <h4 className="font-bold text-foreground mt-6 mb-2">Pediatric &amp; Developmental Assessments</h4>
       <p className="mb-4">Most specialists require a referral. You can request:</p>
       <ul className="space-y-2 list-disc pl-5 mb-4">
         <li>Pediatricians (for ages 0–18)</li>
@@ -583,7 +582,7 @@ const NewlyArrivedInCanadaContent = () => (
     </div>
 
     <div className="bg-accent p-6 rounded-2xl shadow-lg">
-        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><HeartHandshake className="w-5 h-5 text-primary"/>Child & Family Development Supports</h3>
+        <h3 className="font-headline text-xl font-bold text-primary mb-4 flex items-center gap-3"><HeartHandshake className="w-5 h-5 text-primary"/>Child &amp; Family Development Supports</h3>
         <p className="mb-4">These supports exist outside of school and are crucial for families raising children with developmental differences.</p>
         <h4 className="font-bold text-foreground mb-2">Key Programs in Alberta:</h4>
         <h5 className="font-semibold text-foreground/90 mt-4 mb-2">FSCD (Family Support for Children with Disabilities)</h5>
@@ -803,7 +802,7 @@ const GuideToEarlySignsOfAutismContent = () => (
         </CardHeader>
         <CardContent className="p-0 space-y-6">
           <div>
-            <h4 className="font-bold text-xl text-foreground mb-2">Social Interaction & Communication</h4>
+            <h4 className="font-bold text-xl text-foreground mb-2">Social Interaction &amp; Communication</h4>
             <ul className="list-disc pl-5 space-y-2">
               <li>Reduced or inconsistent eye contact</li>
               <li>Limited gestures (pointing, waving, showing objects)</li>
@@ -820,7 +819,7 @@ const GuideToEarlySignsOfAutismContent = () => (
           </div>
   
           <div>
-            <h4 className="font-bold text-xl text-foreground mb-2 flex items-center gap-3"><GitBranch className="w-5 h-5 text-primary"/>Behavior, Routines & Repetitive Patterns</h4>
+            <h4 className="font-bold text-xl text-foreground mb-2 flex items-center gap-3"><GitBranch className="w-5 h-5 text-primary"/>Behavior, Routines &amp; Repetitive Patterns</h4>
             <ul className="list-disc pl-5 space-y-2">
               <li>Strong need for sameness; distress with minor changes</li>
               <li>Repetitive movements (hand-flapping, rocking, lining up objects)</li>
@@ -841,7 +840,7 @@ const GuideToEarlySignsOfAutismContent = () => (
           </div>
   
           <div>
-            <h4 className="font-bold text-xl text-foreground mb-2">Rigidity in Play & Imagination</h4>
+            <h4 className="font-bold text-xl text-foreground mb-2">Rigidity in Play &amp; Imagination</h4>
             <ul className="list-disc pl-5 space-y-2">
               <li>Reduced imaginative play</li>
               <li>Prefers organizing, sorting, lining items</li>
@@ -923,12 +922,9 @@ const GuideToEarlySignsOfAutismContent = () => (
       </Card>
       
       <div className="text-center mt-12">
-        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
-            <Link href="/blog/early-signs-checklist">
-                Early Signs Checklist
-                <ArrowRight className="inline-block ml-2 h-5 w-5" />
-            </Link>
-        </Button>
+        <Link href="/blog/early-signs-checklist" className="text-primary hover:underline text-xl font-bold">
+            Early Signs Checklist &rarr;
+        </Link>
       </div>
     </div>
 );
@@ -937,7 +933,7 @@ const HowToApplyForFSCDContent = () => (
     <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
         <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
             <CardHeader className="p-0 mb-4">
-                <CardTitle className="font-headline text-2xl text-primary">Introduction & Purpose</CardTitle>
+                <CardTitle className="font-headline text-2xl text-primary">Introduction &amp; Purpose</CardTitle>
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Applying for Family Support for Children with Disabilities (FSCD) can feel overwhelming—especially if you're new to Canada or navigating systems in a second language. This guide breaks everything down step by step so you can feel confident, supported, and prepared.</p>
@@ -951,7 +947,7 @@ const HowToApplyForFSCDContent = () => (
             <CardHeader className="p-0 mb-4">
                 <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
                     <Library className="w-6 h-6 text-primary" />
-                    What Is FSCD & Why It’s Worth Exploring
+                    What Is FSCD &amp; Why It’s Worth Exploring
                 </CardTitle>
             </CardHeader>
             <CardContent className="p-0 space-y-4">
@@ -978,7 +974,7 @@ const HowToApplyForFSCDContent = () => (
                         <TableBody>
                             <TableRow>
                                 <TableCell>This is the basic level families receive after eligibility. Includes respite care, counselling, medical travel reimbursement, and clothing/footwear related to disability needs.</TableCell>
-                                <TableCell>Requires a full Assessment of Needs. Includes Specialized Services, Behavioural & Development Supports (BDS), community aides or personal care aides, and multidisciplinary, intensive support for severe disabilities. This is where most therapy funding comes from.</TableCell>
+                                <TableCell>Requires a full Assessment of Needs. Includes Specialized Services, Behavioural &amp; Development Supports (BDS), community aides or personal care aides, and multidisciplinary, intensive support for severe disabilities. This is where most therapy funding comes from.</TableCell>
                             </TableRow>
                         </TableBody>
                     </Table>
@@ -1043,7 +1039,7 @@ const HowToApplyForFSCDContent = () => (
                     <li><strong>Eligibility Review:</strong> The Disability Application Processing (DAP) unit will review your application.</li>
                     <li><strong>Initial FSS Agreement:</strong> If eligible, you will first receive a basic Family Support Services (FSS) agreement.</li>
                     <li><strong>Request CFS:</strong> It is important to ask to be placed on the waitlist for Child Focused Supports (CFS) to get a full assessment for specialized services.</li>
-                    <li><strong>Assessment & IFSP:</strong> Work with a caseworker to build an Individualized Family Support Plan (IFSP).</li>
+                    <li><strong>Assessment &amp; IFSP:</strong> Work with a caseworker to build an Individualized Family Support Plan (IFSP).</li>
                 </ol>
             </CardContent>
         </Card>
@@ -1083,7 +1079,7 @@ const SampleLettersContent = () => (
     <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
         <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
             <CardHeader className="p-0 mb-4">
-                <CardTitle className="font-headline text-2xl text-primary">Introduction & Overview</CardTitle>
+                <CardTitle className="font-headline text-2xl text-primary">Introduction &amp; Overview</CardTitle>
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>These templates are designed to help families communicate their child’s needs clearly and effectively to teachers, administrators, or healthcare providers.</p>
@@ -1248,7 +1244,7 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-2">
                  <ul className="list-disc pl-5 space-y-2">
-                    <li><strong>Be Polite & Factual:</strong> Keep your tone respectful and focus on objective observations.</li>
+                    <li><strong>Be Polite &amp; Factual:</strong> Keep your tone respectful and focus on objective observations.</li>
                     <li><strong>Include Details:</strong> Mention dates, specific behaviors, and examples.</li>
                     <li><strong>Attach Documents:</strong> If you have reports or notes, include copies.</li>
                     <li><strong>Keep Records:</strong> Always save a copy of the letters you send for your own records.</li>
@@ -1277,7 +1273,7 @@ const WaitlistAndAppointmentPrepContent = () => (
         <CardHeader className="p-0 mb-4">
           <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
             <Info className="w-6 h-6 text-primary" />
-            Introduction & Overview
+            Introduction &amp; Overview
           </CardTitle>
         </CardHeader>
         <CardContent className="p-0 space-y-4">
@@ -1367,7 +1363,7 @@ const WaitlistAndAppointmentPrepContent = () => (
           </CardTitle>
         </CardHeader>
         <CardContent className="p-0 space-y-4">
-          <h4 className="font-bold text-xl text-foreground">Crisis & Emotional Support (Free, No Referral Needed)</h4>
+          <h4 className="font-bold text-xl text-foreground">Crisis &amp; Emotional Support (Free, No Referral Needed)</h4>
           <ul className="list-disc pl-5 space-y-2">
             <li>Alberta Mental Health Helpline: <a href="tel:1-877-303-2642" className="hover:underline">1-877-303-2642</a> (24/7)</li>
             <li>Kids Help Phone: <a href="tel:1-800-668-6868" className="hover:underline">1-800-668-6868</a> (Text/call options for teens)</li>
@@ -1400,7 +1396,7 @@ const WaitlistAndAppointmentPrepContent = () => (
         <CardHeader className="p-0 mb-4">
           <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
             <Globe className="w-6 h-6 text-primary" />
-            HISEN Perspective & Cultural Tips
+            HISEN Perspective &amp; Cultural Tips
           </CardTitle>
         </CardHeader>
         <CardContent className="p-0 space-y-4">
@@ -1420,6 +1416,249 @@ const WaitlistAndAppointmentPrepContent = () => (
         </CardHeader>
         <CardContent className="p-0 space-y-4">
           <p>You don’t have to wait idly: support exists immediately. Organization, preparation, and persistence improve access and outcomes. HISEN and community partners are ready to walk with you every step of the way.</p>
+        </CardContent>
+      </Card>
+    </div>
+);
+
+const UnderstandingChildRightsContent = () => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Info className="w-6 h-6 text-primary" />
+            Introduction &amp; Overview
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Every child in Canada has protected rights to healthcare, education, and disability supports, regardless of immigration status. These rights are supported by laws like the Canadian Charter of Rights and Freedoms and the UN Convention on the Rights of the Child. It is essential for families to understand and actively advocate for these rights.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <HeartPulse className="w-6 h-6 text-primary" />
+            Right to Healthcare
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>The Canada Health Act ensures access to medically necessary services. Here’s what newcomer families need to know:</p>
+          <div className="overflow-x-auto mt-4">
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Right / Access Point</TableHead>
+                  <TableHead>Details</TableHead>
+                  <TableHead>Advocacy Focus</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                <TableRow>
+                  <TableCell>Universality &amp; Eligibility</TableCell>
+                  <TableCell>Apply for AHCIP as soon as residency is established; waiting period up to 3 months.</TableCell>
+                  <TableCell>Apply immediately to minimize delays.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Medically Necessary Services</TableCell>
+                  <TableCell>Covers family doctor visits, ER, hospital procedures, referrals to specialists (pediatricians, child psychiatrists).</TableCell>
+                  <TableCell>Request referrals proactively; include co-occurring mental health concerns.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Interpreter Services</TableCell>
+                  <TableCell>AHS provides professional interpreters for complex appointments.</TableCell>
+                  <TableCell>Do not allow child to translate; request interpreters in advance.</TableCell>
+                </TableRow>
+              </TableBody>
+            </Table>
+          </div>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Tips:</span> Keep records organized, track appointments and referrals, and advocate early for specialist referrals.
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <School className="w-6 h-6 text-primary" />
+            Right to Education
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Inclusive education guarantees quality schooling for all students, regardless of disability or newcomer status.</p>
+          <div className="overflow-x-auto mt-4">
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Right / Access Point</TableHead>
+                  <TableHead>Details</TableHead>
+                  <TableHead>Advocacy Focus</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                <TableRow>
+                  <TableCell>Free Public Education</TableCell>
+                  <TableCell>All children in Alberta may attend school until Grade 12 (or 19).</TableCell>
+                  <TableCell>Enroll immediately to start assessment and support planning.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Individualized Education Plan (IEP)</TableCell>
+                  <TableCell>Required for students with special education needs; outlines goals, supports, accommodations.</TableCell>
+                  <TableCell>Be involved; request amendments; appeal if necessary.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Accommodation vs Modification</TableCell>
+                  <TableCell>Accommodations help access curriculum; modifications lower curriculum standards.</TableCell>
+                  <TableCell>Advocate for accommodations to maintain diploma eligibility.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Language Support</TableCell>
+                  <TableCell>ELL/ESL programs run alongside special education support.</TableCell>
+                  <TableCell>Request interpreters for all official meetings, including IEP reviews.</TableCell>
+                </TableRow>
+              </TableBody>
+            </Table>
+          </div>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Tips:</span> Keep school records, assessments, and communication logs; advocate for culturally responsive support.
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <HandHeart className="w-6 h-6 text-primary" />
+            Right to Disability Supports (FSCD)
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>FSCD provides supports to help children with disabilities live full, supported lives.</p>
+          <div className="overflow-x-auto mt-4">
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Right / Access Point</TableHead>
+                  <TableHead>Details</TableHead>
+                  <TableHead>Advocacy Focus</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                <TableRow>
+                  <TableCell>Eligibility for Funding</TableCell>
+                  <TableCell>Child must be under 18, a citizen or permanent resident, reside in Alberta.</TableCell>
+                  <TableCell>Have PR card or IMM 5292 ready.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Family Support Services (FSS)</TableCell>
+                  <TableCell>Respite care, family counselling, help with medical costs.</TableCell>
+                  <TableCell>Apply for respite; caregiver support is critical.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell>Child-Focused Supports (CFS)</TableCell>
+                  <TableCell>Intensive therapy, BDS, personal aides; requires Assessment of Needs.</TableCell>
+                  <TableCell>If initially offered FSS only, request CFS waitlist; keep documentation organized.</TableCell>
+                </TableRow>
+              </TableBody>
+            </Table>
+          </div>
+           <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Tips:</span> Keep detailed notes of your child’s needs, advocate in writing, and use community supports.
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Users className="w-6 h-6 text-primary" />
+            Additional Supports While Accessing Services
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <h4 className="font-bold text-xl text-foreground">Crisis &amp; Emotional Support (Free, No Referral Needed)</h4>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Alberta Mental Health Helpline: 1-877-303-2642</li>
+            <li>Kids Help Phone: 1-800-668-6868</li>
+          </ul>
+          <h4 className="font-bold text-xl text-foreground pt-4">Community Resources</h4>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Family Resource Networks (FRNs)</li>
+            <li>Local community centers: social skills groups, workshops</li>
+          </ul>
+          <h4 className="font-bold text-xl text-foreground pt-4">FSCD Respite Services</h4>
+          <p>Scheduled breaks for parents while awaiting therapy or assessments.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <ListChecks className="w-6 h-6 text-primary" />
+            Practical Steps for Newcomer Families
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-2">
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Organize documentation: medical, school, legal</li>
+            <li>Track referrals and appointments in a waitlist log</li>
+            <li>Advocate early: submit letters requesting assessments, accommodations, supports</li>
+            <li>Request interpretation services for school, medical, or legal meetings</li>
+            <li>Leverage HISEN and community resources</li>
+          </ul>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Star className="w-6 h-6 text-primary" />
+            Key Takeaways &amp; Encouragement
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <ul className="list-disc pl-5 space-y-2">
+              <li>Every child has protected rights to healthcare, education, and disability supports.</li>
+              <li>Families must actively request and advocate for services.</li>
+              <li>Organization, persistence, and documentation are critical.</li>
+              <li>HISEN and community partners provide culturally informed guidance and support.</li>
+          </ul>
+          <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-6 overflow-hidden">
+              <div
+                  className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                  style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+              ></div>
+              <div className="relative pl-4">
+                  <p className="font-bold">Sample Advocacy Letter</p>
+                  <br />
+                  <p>[Date]</p>
+                  <p>To: [School / Doctor / FSCD Caseworker]</p>
+                  <p>Subject: Request for [Assessment / Accommodation / Support]</p>
+                  <br />
+                  <p>Dear [Recipient Name],</p>
+                  <p>I am writing to formally request [assessment/accommodation/service] for my child, [Child Name], aged [X] years.</p>
+                  <br />
+                  <p>Observations / Concerns:</p>
+                  <ul className="list-disc pl-6">
+                      <li>[Example 1]</li>
+                      <li>[Example 2]</li>
+                  </ul>
+                  <br />
+                  <p>Requested Support:</p>
+                  <ul className="list-disc pl-6">
+                      <li>[Support 1]</li>
+                      <li>[Support 2]</li>
+                  </ul>
+                  <br />
+                  <p>Thank you for your attention to this matter. I am happy to provide further documentation or meet to discuss my child’s needs.</p>
+                  <br />
+                  <p>Sincerely,</p>
+                  <p>[Parent Name]</p>
+                  <p>[Contact Info]</p>
+              </div>
+          </div>
+          <p className="text-sm text-center italic text-muted-foreground mt-2">This is a sample template for illustration only.</p>
         </CardContent>
       </Card>
     </div>
@@ -1498,24 +1737,25 @@ const blogPosts = [
     slug: 'waitlist-preparation',
     title: 'Waitlist Information and Appointment Preparation',
     subtitle: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
+    preview: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
     imageId: 'guide-waitlist-prep',
     content: <WaitlistAndAppointmentPrepContent />
   },
   {
     slug: 'understanding-child-rights',
-    title: 'Understanding Your Child’s Rights & Access to Services in Canada',
+    title: 'Understanding Your Child’s Rights &amp; Access to Services in Canada',
     subtitle: 'What your child is entitled to — healthcare, education, and disability supports — no matter how new you are to the country.',
     preview: 'A guide to your child\'s rights for healthcare, education, and disability support as a newcomer to Canada.',
     imageId: 'guide-rights-services',
-    content: <PlaceholderContent title="Understanding Your Child’s Rights & Access to Services in Canada" />
+    content: <UnderstandingChildRightsContent />
   },
   {
     slug: 'low-cost-supports',
-    title: 'Low-Cost & Free Supports While Waiting for Funding',
+    title: 'Low-Cost &amp; Free Supports While Waiting for Funding',
     subtitle: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
     preview: 'Discover free and low-cost therapies, programs, and tools available while you wait for funding.',
     imageId: 'guide-low-cost-supports',
-    content: <PlaceholderContent title="Low-Cost & Free Supports While Waiting for Funding" />
+    content: <PlaceholderContent title="Low-Cost &amp; Free Supports While Waiting for Funding" />
   },
   {
     slug: 'communication-tools-newcomer',
