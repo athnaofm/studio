@@ -10,6 +10,7 @@ import { GuidesSection } from '@/components/sections/guides';
 import { useLanguage } from '@/context/language-context';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { FadeInOnScroll } from '@/components/animations/fade-in-on-scroll';
 
 const faqContent = {
   en: [
@@ -79,27 +80,41 @@ export default function Home() {
   return (
     <>
       <HeroSection />
-      <AboutSection />
-      <GuidesSection />
-      <ServicesSection />
-      <EventsSection />
-      <TestimonialsSection />
-      <FaqSection items={faqItems} />
-      <section id="get-involved" className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4 md:px-6">
-            <div className="text-center">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.title}</h2>
-            <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
-                {t.subtitle}
-            </p>
-            <div className="mt-8">
-                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-6 text-lg font-bold">
-                  <Link href="/contact">{t.button}</Link>
-                </Button>
-            </div>
-            </div>
-        </div>
-      </section>
+      <FadeInOnScroll>
+        <AboutSection />
+      </FadeInOnScroll>
+      <FadeInOnScroll>
+        <GuidesSection />
+      </FadeInOnScroll>
+      <FadeInOnScroll>
+        <ServicesSection />
+      </FadeInOnScroll>
+      <FadeInOnScroll>
+        <EventsSection />
+      </FadeInOnScroll>
+      <FadeInOnScroll>
+        <TestimonialsSection />
+      </FadeInOnScroll>
+      <FadeInOnScroll>
+        <FaqSection items={faqItems} />
+      </FadeInOnScroll>
+      <FadeInOnScroll>
+        <section id="get-involved" className="py-16 md:py-24 bg-background">
+          <div className="container mx-auto px-4 md:px-6">
+              <div className="text-center">
+              <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.title}</h2>
+              <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                  {t.subtitle}
+              </p>
+              <div className="mt-8">
+                  <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-6 text-lg font-bold">
+                    <Link href="/contact">{t.button}</Link>
+                  </Button>
+              </div>
+              </div>
+          </div>
+        </section>
+      </FadeInOnScroll>
     </>
   );
 }
