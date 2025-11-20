@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded, HeartPulse } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -923,7 +923,7 @@ const GuideToEarlySignsOfAutismContent = () => (
       
       <div className="text-center mt-12">
         <Link href="/blog/early-signs-checklist" className="text-primary hover:underline text-xl font-bold">
-            Early Signs Checklist &rarr;
+          Early Signs Checklist &rarr;
         </Link>
       </div>
     </div>
@@ -1755,7 +1755,7 @@ const blogPosts = [
     subtitle: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
     preview: 'Discover free and low-cost therapies, programs, and tools available while you wait for funding.',
     imageId: 'guide-low-cost-supports',
-    content: <PlaceholderContent title="Low-Cost &amp; Free Supports While Waiting for Funding" />
+    content: <PlaceholderContent title="Low-Cost & Free Supports While Waiting for Funding" />
   },
   {
     slug: 'communication-tools-newcomer',
