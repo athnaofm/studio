@@ -93,19 +93,19 @@
     {
       "id": "guide-rights-services",
       "description": "A scale of justice, representing rights and services.",
-      "imageUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqdXN0aWNlJTIwc2NhbGV8ZW58MHx8fHwxNzYzNjYxMTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.pinimg.com/1200x/98/40/34/984034329f0e1183202b229cc7ca41e8.jpg",
       "imageHint": "justice scale"
     },
     {
       "id": "guide-low-cost-supports",
       "description": "Hands holding a plant, symbolizing growth and support.",
-      "imageUrl": "https://images.unsplash.com/photo-1758923530406-53e9e37cd0e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VwcG9ydCUyMGdyb3d0aHxlbnwwfHx8fDE3NjM2NTMyMjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.pinimg.com/736x/a4/fe/da/a4feda2573e84a349db82afae0326ea5.jpg",
       "imageHint": "support growth"
     },
     {
       "id": "guide-communication-tools",
       "description": "Two people having a conversation with speech bubbles.",
-      "imageUrl": "https://images.unsplash.com/photo-1760931657881-93916b137d67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb252ZXJzYXRpb24lMjB0b29sc3xlbnwwfHx8fDE3NjM2NjExNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://i.pinimg.com/736x/5d/f1/44/5df14410e05919391aa0b233f6856b0b.jpg",
       "imageHint": "conversation tools"
     }
   ]
