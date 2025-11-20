@@ -1500,6 +1500,30 @@ const blogPosts = [
     subtitle: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
     imageId: 'guide-waitlist-prep',
     content: <WaitlistAndAppointmentPrepContent />
+  },
+  {
+    slug: 'understanding-child-rights',
+    title: 'Understanding Your Child’s Rights & Access to Services in Canada',
+    subtitle: 'What your child is entitled to — healthcare, education, and disability supports — no matter how new you are to the country.',
+    preview: 'A guide to your child\'s rights for healthcare, education, and disability support as a newcomer to Canada.',
+    imageId: 'guide-rights-services',
+    content: <PlaceholderContent title="Understanding Your Child’s Rights & Access to Services in Canada" />
+  },
+  {
+    slug: 'low-cost-supports',
+    title: 'Low-Cost & Free Supports While Waiting for Funding',
+    subtitle: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
+    preview: 'Discover free and low-cost therapies, programs, and tools available while you wait for funding.',
+    imageId: 'guide-low-cost-supports',
+    content: <PlaceholderContent title="Low-Cost & Free Supports While Waiting for Funding" />
+  },
+  {
+    slug: 'communication-tools-newcomer',
+    title: 'Communication Tools for Newcomer Parents',
+    subtitle: 'Simple templates to help you talk to doctors, teachers, and service providers with confidence.',
+    preview: 'Templates and scripts to help newcomer parents communicate effectively with schools and healthcare providers.',
+    imageId: 'guide-communication-tools',
+    content: <PlaceholderContent title="Communication Tools for Newcomer Parents" />
   }
 ];
 

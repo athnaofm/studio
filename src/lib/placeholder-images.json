@@ -89,6 +89,24 @@
       "description": "A person filling out a form or application document.",
       "imageUrl": "https://i.pinimg.com/736x/93/1e/b8/931eb87be7e9d9b47595f47742657b90.jpg",
       "imageHint": "form application"
+    },
+    {
+      "id": "guide-rights-services",
+      "description": "A scale of justice, representing rights and services.",
+      "imageUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqdXN0aWNlJTIwc2NhbGV8ZW58MHx8fHwxNzYzNjYxMTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "justice scale"
+    },
+    {
+      "id": "guide-low-cost-supports",
+      "description": "Hands holding a plant, symbolizing growth and support.",
+      "imageUrl": "https://images.unsplash.com/photo-1758923530406-53e9e37cd0e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VwcG9ydCUyMGdyb3d0aHxlbnwwfHx8fDE3NjM2NTMyMjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "support growth"
+    },
+    {
+      "id": "guide-communication-tools",
+      "description": "Two people having a conversation with speech bubbles.",
+      "imageUrl": "https://images.unsplash.com/photo-1760931657881-93916b137d67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb252ZXJzYXRpb24lMjB0b29sc3xlbnwwfHx8fDE3NjM2NjExNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conversation tools"
     }
   ]
 }

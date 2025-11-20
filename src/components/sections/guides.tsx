@@ -34,6 +34,26 @@ const content = {
         imageId: 'guide-advocacy'
       }
     ],
+    extraNewcomerGuides: [
+      {
+        title: 'Understanding Your Child’s Rights & Access to Services in Canada',
+        preview: 'What your child is entitled to — healthcare, education, and disability supports — no matter how new you are to the country.',
+        slug: 'understanding-child-rights',
+        imageId: 'guide-rights-services'
+      },
+      {
+        title: 'Low-Cost & Free Supports While Waiting for Funding',
+        preview: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
+        slug: 'low-cost-supports',
+        imageId: 'guide-low-cost-supports'
+      },
+      {
+        title: 'Communication Tools for Newcomer Parents (Letters, Scripts & Helpful Phrases)',
+        preview: 'Simple templates to help you talk to doctors, teachers, and service providers with confidence.',
+        slug: 'communication-tools-newcomer',
+        imageId: 'guide-communication-tools'
+      }
+    ],
     neurodiverseGuides: [
       {
         title: 'First Signs of Autism',
@@ -97,6 +117,26 @@ const content = {
         preview: 'Aprenda a comunicarse con los maestros, solicitar apoyos y comprender los derechos de su hijo.',
         slug: 'advocate-for-your-child',
         imageId: 'guide-advocacy'
+      }
+    ],
+    extraNewcomerGuides: [
+      {
+        title: 'Comprendiendo los Derechos de su Hijo y el Acceso a Servicios en Canadá',
+        preview: 'A qué tiene derecho su hijo (atención médica, educación y apoyos por discapacidad), sin importar qué tan nuevo sea en el país.',
+        slug: 'understanding-child-rights',
+        imageId: 'guide-rights-services'
+      },
+      {
+        title: 'Apoyos Gratuitos o de Bajo Costo Mientras Espera Financiamiento',
+        preview: 'Terapias, programas y herramientas que puede usar ahora mismo, sin esperar el financiamiento oficial.',
+        slug: 'low-cost-supports',
+        imageId: 'guide-low-cost-supports'
+      },
+      {
+        title: 'Herramientas de Comunicación para Padres Recién Llegados',
+        preview: 'Plantillas simples para ayudarle a hablar con médicos, maestros y proveedores de servicios con confianza.',
+        slug: 'communication-tools-newcomer',
+        imageId: 'guide-communication-tools'
       }
     ],
     neurodiverseGuides: [
@@ -178,6 +218,7 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
   const { language } = useLanguage();
   const t = content[language];
   const neurodiverseGuides = showAllGuides ? [...t.neurodiverseGuides, ...t.extraNeurodiverseGuides] : t.neurodiverseGuides;
+  const newcomerGuides = showAllGuides ? [...t.newcomerGuides, ...t.extraNewcomerGuides] : t.newcomerGuides;
 
   return (
     <section id="guides" className="py-16 md:py-24 bg-secondary">
@@ -196,8 +237,8 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
                     {t.newcomerSubtitle}
                 </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              {t.newcomerGuides.map((guide) => (
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+              {newcomerGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
             </div>
@@ -211,7 +252,7 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
                     {t.neurodiverseSubtitle}
                 </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
               {neurodiverseGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
