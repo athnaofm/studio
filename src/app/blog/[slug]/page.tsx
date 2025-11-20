@@ -1,6 +1,7 @@
 
+
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -8,6 +9,7 @@ import React from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Checkbox } from '@/components/ui/checkbox';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 
 const FirstSignsOfAutismContent = () => (
   <>
@@ -926,7 +928,153 @@ const GuideToEarlySignsOfAutismContent = () => (
         </Link>
       </div>
     </div>
-  );
+);
+
+const HowToApplyForFSCDContent = () => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary">Introduction & Purpose</CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>Applying for Family Support for Children with Disabilities (FSCD) can feel overwhelming—especially if you're new to Canada or navigating systems in a second language. This guide breaks everything down step by step so you can feel confident, supported, and prepared.</p>
+                <div className="bg-accent p-4 rounded-lg italic">
+                  <p><span className="font-bold text-primary">HISEN Perspective:</span> We understand that navigating FSCD can be challenging for immigrant and Hispanic families. HISEN provides Spanish-language guidance, step-by-step support, and culturally informed workshops to help you through the process.</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <Library className="w-6 h-6 text-primary" />
+                    What Is FSCD & Why It’s Worth Exploring
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>FSCD is a program from the Alberta Government that provides support to families raising a child with a chronic, developmental, physical, sensory, mental, or neurological disability. The goal is to strengthen your child’s development and your family’s well-being.</p>
+                <h4 className="font-bold text-xl text-foreground mb-2">FSCD Can Help With:</h4>
+                <ul className="list-disc pl-5 space-y-2">
+                    <li>Respite care (a break for parents)</li>
+                    <li>Specialized therapies (OT, Speech, Behavioural Supports)</li>
+                    <li>Mileage and parking for medical appointments</li>
+                    <li>Counselling for caregivers</li>
+                    <li>Help finding or hiring service providers</li>
+                    <li>Intensive specialized services for complex needs</li>
+                </ul>
+
+                <h4 className="font-bold text-xl text-foreground mt-6 mb-2">Understanding FSCD Supports: The Two Levels</h4>
+                <div className="overflow-x-auto">
+                    <Table>
+                        <TableHeader>
+                            <TableRow>
+                                <TableHead className="text-primary font-bold">Family Support Services (FSS)</TableHead>
+                                <TableHead className="text-primary font-bold">Child Focused Supports (CFS)</TableHead>
+                            </TableRow>
+                        </TableHeader>
+                        <TableBody>
+                            <TableRow>
+                                <TableCell>This is the basic level families receive after eligibility. Includes respite care, counselling, medical travel reimbursement, and clothing/footwear related to disability needs.</TableCell>
+                                <TableCell>Requires a full Assessment of Needs. Includes Specialized Services, Behavioural & Development Supports (BDS), community aides or personal care aides, and multidisciplinary, intensive support for severe disabilities. This is where most therapy funding comes from.</TableCell>
+                            </TableRow>
+                        </TableBody>
+                    </Table>
+                </div>
+                 <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                    <p><span className="font-bold text-primary">Supports Include:</span> Respite care, therapy, developmental aids, medical cost assistance, and specialized services.</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <BadgeCheck className="w-6 h-6 text-primary" />
+                    Eligibility Requirements
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <ul className="list-disc pl-5 space-y-2">
+                    <li><strong>Age:</strong> Your child must be under 18.</li>
+                    <li><strong>Residency:</strong> Your child must live in Alberta and be a Canadian citizen or permanent resident.</li>
+                    <li><strong>Guardianship:</strong> You must be the legal guardian and live with the child.</li>
+                    <li><strong>Disability:</strong> Your child must have a diagnosed OR suspected disability with medical documentation.</li>
+                </ul>
+                <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                    <p><span className="font-bold text-primary">HISEN Tip:</span> We can assist with interpretation, translation of documents, and provide culturally sensitive guidance throughout your application process. You can apply even if the diagnosis is not finalized, as long as you have a letter confirming your child is on a diagnostic waitlist.</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <FilePlus className="w-6 h-6 text-primary" />
+                    Getting Ready: What to Gather
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <ul className="list-disc pl-5 space-y-2">
+                    <li><strong>Proof of Child’s Status:</strong> Birth certificate, PR Card, IMM5292, or Canadian Passport.</li>
+                    <li><strong>Medical Documentation:</strong> A report from a qualified professional with the diagnosis or suspected condition, date, professional’s name, and how the disability affects daily life.</li>
+                    <li><strong>Relationship Documents:</strong> Birth certificate or guardianship/adoption records.</li>
+                    <li><strong>Financial Note:</strong> Be prepared to pay for reports, as FSCD does not cover diagnostic report fees but may reimburse some costs later.</li>
+                </ul>
+                <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                    <p><span className="font-bold text-primary">HISEN Tip:</span> Do not delay your application while awaiting a final diagnosis if you have a confirmation letter for the waitlist.</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <Workflow className="w-6 h-6 text-primary" />
+                    How to Apply Step by Step
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <ol className="list-decimal pl-5 space-y-2">
+                    <li><strong>Initiate Online:</strong> Apply via the MyAlbertaSupports portal. If you need help, call Alberta Supports at 1-877-644-9992 and request an interpreter.</li>
+                    <li><strong>Submit Documents:</strong> Upload all required documents at once, as you cannot add more after submission.</li>
+                    <li><strong>Eligibility Review:</strong> The Disability Application Processing (DAP) unit will review your application.</li>
+                    <li><strong>Initial FSS Agreement:</strong> If eligible, you will first receive a basic Family Support Services (FSS) agreement.</li>
+                    <li><strong>Request CFS:</strong> It is important to ask to be placed on the waitlist for Child Focused Supports (CFS) to get a full assessment for specialized services.</li>
+                    <li><strong>Assessment & IFSP:</strong> Work with a caseworker to build an Individualized Family Support Plan (IFSP).</li>
+                </ol>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <HandHeart className="w-6 h-6 text-primary" />
+                    Advocacy for Specialized Services (CFS)
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>To be eligible for CFS, your child must show needs in at least two areas, such as communication, behavior, sensory regulation, cognitive skills, or daily living. During the Assessment of Needs, be specific about the level of supervision required, safety concerns, extra disability-related expenses, and the impact on daily routines.</p>
+                <h4 className="font-bold text-xl text-foreground mt-4 mb-2">Choosing Service Providers</h4>
+                <p>You can choose an agency, a private provider, or a bilingual/culturally aligned specialist. Prioritize providers who are neurodiversity-affirming, trauma-informed, and experienced with immigrant families.</p>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <ShieldQuestion className="w-6 h-6 text-primary" />
+                    What If Things Don’t Go as Expected & Final Message
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>If you disagree with a decision, first try to resolve it with your worker. If that fails, you have the right to file a formal appeal within 45 days. You can request mediation and interpretation. A Citizen’s Appeal Panel will review your case. The 45-day deadline is strict.</p>
+                <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                    <p><span className="font-bold text-primary">Final Encouragement:</span> You don’t have to do this alone. FSCD can bring stability, respite, and access to therapies. HISEN and community partners are here to walk with you every step of the way.</p>
+                </div>
+            </CardContent>
+        </Card>
+    </div>
+);
 
 const PlaceholderContent = ({ title }: { title: string }) => (
     <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
@@ -986,7 +1134,7 @@ const blogPosts = [
     subtitle: 'Step-by-step guidance for families to secure funding and services for children with developmental needs in Alberta.',
     preview: 'Step-by-step guidance for families to secure funding and services for children with developmental needs in Alberta.',
     imageId: 'guide-fscd-application',
-    content: <PlaceholderContent title="How to Apply for FSCD" />
+    content: <HowToApplyForFSCDContent />
   },
   {
     slug: 'sample-letters',
