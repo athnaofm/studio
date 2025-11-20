@@ -93,8 +93,8 @@ export default function Home() {
                 {t.subtitle}
             </p>
             <div className="mt-8">
-                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-                <Link href="/contact">{t.button}</Link>
+                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-6 text-lg font-bold">
+                  <Link href="/contact">{t.button}</Link>
                 </Button>
             </div>
             </div>
