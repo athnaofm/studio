@@ -1,11 +1,13 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import React from 'react';
 import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Checkbox } from '@/components/ui/checkbox';
 
 const FirstSignsOfAutismContent = () => (
   <>
@@ -770,6 +772,164 @@ const AdvocateForYourChildContent = () => (
   </div>
 );
 
+const GuideToEarlySignsOfAutismContent = () => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary">What Is Autism?</CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Autism Spectrum Disorder (ASD) is a neurodevelopmental condition involving differences in social communication, behaviors, and sensory processing. Every autistic child is unique in how they see and interact with the world. Many early traits appear in infancy or toddlerhood, and recognizing them early helps families access support more effectively.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary">HISEN Community Perspective</CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>For many Hispanic families in Alberta, early autism signs can feel confusing due to language barriers, lack of information, and unfamiliar systems. HISEN provides Spanish-language support, culturally informed workshops, and step-by-step guidance to help families access services confidently.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Users className="w-6 h-6 text-primary" />
+            Recognizing Early Signs
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-6">
+          <div>
+            <h4 className="font-bold text-xl text-foreground mb-2">Social Interaction & Communication</h4>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>Reduced or inconsistent eye contact</li>
+              <li>Limited gestures (pointing, waving, showing objects)</li>
+              <li>Less sharing of interests</li>
+              <li>Delayed response to name</li>
+              <li>Delayed babbling (9–12 months)</li>
+              <li>Few or no words by 12–18 months</li>
+              <li>Echolalia (repeating phrases)</li>
+              <li>Difficulty with pretend play</li>
+            </ul>
+            <div className="mt-4 bg-accent p-4 rounded-lg italic">
+              <span className="font-bold text-primary">HISEN Guidance:</span> Families are encouraged to document behaviors using videos, journals, or charts. HISEN can provide Spanish interpretation for medical or school appointments.
+            </div>
+          </div>
+  
+          <div>
+            <h4 className="font-bold text-xl text-foreground mb-2 flex items-center gap-3"><GitBranch className="w-5 h-5 text-primary"/>Behavior, Routines & Repetitive Patterns</h4>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>Strong need for sameness; distress with minor changes</li>
+              <li>Repetitive movements (hand-flapping, rocking, lining up objects)</li>
+              <li>Intense focus on specific toys or topics</li>
+            </ul>
+          </div>
+  
+          <div>
+            <h4 className="font-bold text-xl text-foreground mb-2 flex items-center gap-3"><BrainCircuit className="w-5 h-5 text-primary"/>Sensory Differences</h4>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>Overreaction to sounds, textures, lights</li>
+              <li>Underreaction or muted sensory responses</li>
+              <li>Seeking sensory input repeatedly</li>
+            </ul>
+             <div className="mt-4 bg-accent p-4 rounded-lg italic">
+              <span className="font-bold text-primary">Community Tip:</span> HISEN teaches families how to adjust home and school environments to support sensory comfort.
+            </div>
+          </div>
+  
+          <div>
+            <h4 className="font-bold text-xl text-foreground mb-2">Rigidity in Play & Imagination</h4>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>Reduced imaginative play</li>
+              <li>Prefers organizing, sorting, lining items</li>
+              <li>Difficulty with transitions during play</li>
+            </ul>
+          </div>
+  
+           <div>
+            <h4 className="font-bold text-xl text-foreground mb-2">Regression or Loss of Skills</h4>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>Loss of speech, gestures, or social responses</li>
+              <li>Skills may plateau, especially in communication or pretend play</li>
+            </ul>
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Home className="w-6 h-6 text-primary" />
+            Supporting Your Child in Early Years Settings
+          </CardTitle>
+          <CardDescription>(Adapted from Neurodivergence Wales)</CardDescription>
+        </CardHeader>
+        <CardContent className="p-0 space-y-2">
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Create predictable routines (visual schedules, pictures)</li>
+            <li>Simplify verbal instructions</li>
+            <li>Encourage turn-taking and guided play</li>
+            <li>Reduce sensory overload (quiet corners, dim lights)</li>
+            <li>Use timers and preparation for transitions</li>
+          </ul>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">HISEN Integration:</span> HISEN provides bilingual resources, parent coaching, and cultural support for families learning to apply these tools.
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary">When to Seek Help</CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-2">
+          <ul className="list-disc pl-5 space-y-2">
+            <li>If several signs appear across home, daycare, and playgroups</li>
+            <li>Bring videos, notes, or timelines to your pediatrician</li>
+            <li>Request referrals for speech, OT, developmental evaluation, or autism assessment</li>
+            <li>Ask for interpretation support if needed</li>
+          </ul>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary">Why Early Identification Matters</CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-2">
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Early intervention improves social, emotional, and developmental outcomes</li>
+            <li>Helps access FSCD, school plans, therapy, and community supports</li>
+            <li>Empowers families to advocate with confidence</li>
+          </ul>
+        </CardContent>
+      </Card>
+  
+       <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary">HISEN Commitment</CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-2">
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Step-by-step support for newcomer families</li>
+            <li>Spanish-language explanation of assessments, programs, and rights</li>
+            <li>Advocacy coaching for school and medical systems</li>
+            <li>Connection to other Hispanic families for shared learning</li>
+          </ul>
+        </CardContent>
+      </Card>
+      
+      <div className="text-center mt-12">
+        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+          <Link href="/blog/early-signs-checklist">
+            Early Signs Checklist <ArrowRight className="ml-2 h-4 w-4" />
+          </Link>
+        </Button>
+      </div>
+    </div>
+  );
+
 const PlaceholderContent = ({ title }: { title: string }) => (
     <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
       <div className="bg-secondary p-8 rounded-2xl shadow-lg">
@@ -820,7 +980,7 @@ const blogPosts = [
     subtitle: 'Recognize developmental differences early to access support, resources, and tailored care for your child.',
     preview: 'Recognize developmental differences early to access support, resources, and tailored care for your child.',
     imageId: 'guide-early-signs',
-    content: <PlaceholderContent title="Guide to Early Signs of Autism" />
+    content: <GuideToEarlySignsOfAutismContent />
   },
   {
     slug: 'how-to-apply-fscd',
