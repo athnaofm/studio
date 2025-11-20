@@ -37,19 +37,19 @@ const content = {
     extraNewcomerGuides: [
       {
         title: 'Understanding Your Child’s Rights & Access to Services in Canada',
-        preview: 'What your child is entitled to — healthcare, education, and disability supports — no matter how new you are to the country.',
+        preview: 'A guide to your child\'s rights for healthcare, education, and disability support as a newcomer to Canada.',
         slug: 'understanding-child-rights',
         imageId: 'guide-rights-services'
       },
       {
         title: 'Low-Cost & Free Supports While Waiting for Funding',
-        preview: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
+        preview: 'Discover free and low-cost therapies, programs, and tools available while you wait for funding.',
         slug: 'low-cost-supports',
         imageId: 'guide-low-cost-supports'
       },
       {
-        title: 'Communication Tools for Newcomer Parents (Letters, Scripts & Helpful Phrases)',
-        preview: 'Simple templates to help you talk to doctors, teachers, and service providers with confidence.',
+        title: 'Communication Tools for Newcomer Parents',
+        preview: 'Templates and scripts to help newcomer parents communicate effectively with schools and healthcare providers.',
         slug: 'communication-tools-newcomer',
         imageId: 'guide-communication-tools'
       }
@@ -237,7 +237,7 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
                     {t.newcomerSubtitle}
                 </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto justify-center">
               {newcomerGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
@@ -252,7 +252,7 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
                     {t.neurodiverseSubtitle}
                 </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto justify-center">
               {neurodiverseGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
