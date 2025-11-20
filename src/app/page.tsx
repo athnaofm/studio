@@ -5,7 +5,6 @@ import { AboutSection } from '@/components/sections/about';
 import { ServicesSection } from '@/components/sections/services';
 import { TestimonialsSection } from '@/components/sections/testimonials';
 import { FaqSection } from '@/components/sections/faq';
-import { ContactSection } from '@/components/sections/contact';
 import { EventsSection } from '@/components/sections/events';
 import { GuidesSection } from '@/components/sections/guides';
 import { useLanguage } from '@/context/language-context';
@@ -70,7 +69,6 @@ export default function Home() {
       <EventsSection />
       <TestimonialsSection />
       <FaqSection items={faqItems} />
-      <ContactSection />
     </>
   );
 }

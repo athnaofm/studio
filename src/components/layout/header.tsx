@@ -109,7 +109,7 @@ export function Header() {
 
         <div className="flex items-center gap-4">
           <Button asChild className="hidden md:flex bg-primary hover:bg-primary/90 text-primary-foreground">
-             <Link href="#contact">{t.getInvolved}</Link>
+             <Link href="/contact">{t.getInvolved}</Link>
           </Button>
           <Button
             variant="ghost"
@@ -141,7 +141,7 @@ export function Header() {
                 {t.language}
             </Button>
             <Button asChild className="mt-4 bg-primary hover:bg-primary/90 text-primary-foreground" onClick={() => setIsOpen(false)}>
-              <Link href="#contact">{t.getInvolved}</Link>
+              <Link href="/contact">{t.getInvolved}</Link>
             </Button>
           </nav>
         </div>

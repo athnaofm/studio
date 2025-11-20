@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded, HeartPulse, Building, Laptop, Gamepad2 } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded, Building, Laptop, Gamepad2, HeartPulse } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -19,7 +19,7 @@ const FirstSignsOfAutismContent = () => (
       ></div>
       
       <div className="relative p-7 md:p-8 pl-10">
-        <div className="space-y-5 text-lg leading-relaxed font-handwriting text-[21px] text-primary-foreground">
+        <div className="space-y-5 text-lg leading-relaxed font-handwriting text-[21px] text-neutral-800">
            <h3 className="font-handwriting text-2xl font-bold mb-4 flex items-center gap-3 text-primary-foreground">
              <Heart className="w-6 h-6 text-primary" />
              A Message to Parents
@@ -1011,7 +1011,7 @@ const HowToApplyForFSCDContent = () => (
                 <ul className="list-disc pl-5 space-y-2">
                     <li><strong>Proof of Child’s Status:</strong> Birth certificate, PR Card, IMM5292, or Canadian Passport.</li>
                     <li><strong>Medical Documentation:</strong> A report from a qualified professional with the diagnosis or suspected condition, date, professional’s name, and how the disability affects daily life.</li>
-                    <li><strong>Relationship Documents:</strong> Birth certificate or guardianship/adoption records.</li>
+                    <li><strong>Proof of Relationship:</strong> Birth certificate or guardianship/adoption records.</li>
                     <li><strong>Financial Note:</strong> Be prepared to pay for reports, as FSCD does not cover diagnostic report fees but may reimburse some costs later.</li>
                 </ul>
                 <div className="mt-4 bg-accent p-4 rounded-lg italic">
@@ -1318,7 +1318,7 @@ const WaitlistAndAppointmentPrepContent = () => (
           <h4 className="font-bold text-xl text-foreground pt-4">Top 5 Concerns List</h4>
           <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
             <div
-                className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
                 style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
             ></div>
             <div className="relative pl-4">
@@ -1665,7 +1665,7 @@ const LowCostSupportsContent = () => (
         <CardHeader className="p-0 mb-4">
           <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
             <HeartHandshake className="w-6 h-6 text-primary" />
-            Non-Profit &amp; Charitable Organizations
+            Non-Profit & Charitable Organizations
           </CardTitle>
         </CardHeader>
         <CardContent className="p-0 space-y-4">
@@ -1827,7 +1827,6 @@ const LowCostSupportsContent = () => (
             </div>
         </CardContent>
       </Card>
-
     </div>
 );
 
@@ -1983,7 +1982,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <h3 className="font-headline text-3xl font-bold mb-4">Ready to find support?</h3>
             <p className="mb-6 text-lg">HISEN is here to guide your family. Reach out to connect with our network.</p>
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
-              <Link href="/#contact">Get Support From HISEN</Link>
+              <Link href="/contact">Get Support From HISEN</Link>
             </Button>
           </div>
 
