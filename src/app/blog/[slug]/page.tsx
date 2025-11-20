@@ -921,9 +921,6 @@ const GuideToEarlySignsOfAutismContent = () => (
       </CardContent>
     </Card>
     
-    <div className="text-center mt-8 text-lg text-primary hover:underline font-bold">
-        <Link href="/blog/early-signs-checklist">Early Signs Checklist &rarr;</Link>
-    </div>
   </div>
 );
 
@@ -1790,23 +1787,44 @@ const LowCostSupportsContent = () => (
             </ul>
         </CardContent>
         <CardContent className="p-0 pt-6">
-            <h4 className="font-bold text-xl text-foreground mb-4">Sample Notepad-Style Activity Tracker</h4>
-             <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
-                <div
-                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
-                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
-                ></div>
-                <div className="relative pl-4">
-                    <p className="mb-4">Child Name: [Name] &nbsp;&nbsp;&nbsp;&nbsp; Age: [X] &nbsp;&nbsp;&nbsp;&nbsp; Date Started: [MM/DD/YYYY]</p>
-                    <pre className="font-handwriting whitespace-pre-wrap">
-{`Activity Type         Duration      Notes / Observations
-------------------    ---------    ------------------------
-Speech / Language      15 min      Practiced "s" sounds
-Fine Motor             10 min      Bead threading
-Sensory / Calm-down    5 min       Used rice bin
-Social / Play          20 min      Turn-taking board game`}
-                    </pre>
-                </div>
+            <h4 className="font-bold text-xl text-foreground mb-4">Sample Activity Tracker</h4>
+            <div className="border rounded-lg overflow-hidden">
+                <Table>
+                    <TableHeader>
+                        <TableRow>
+                            <TableHead>Activity Type</TableHead>
+                            <TableHead>Duration</TableHead>
+                            <TableHead>Notes / Observations</TableHead>
+                        </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                        <TableRow>
+                            <TableCell>Speech / Language</TableCell>
+                            <TableCell>15 min</TableCell>
+                            <TableCell>Practiced "s" and "r" sounds</TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>Fine Motor</TableCell>
+                            <TableCell>10 min</TableCell>
+                            <TableCell>Bead threading, hand strengthening</TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>Sensory / Calm-down</TableCell>
+                            <TableCell>5 min</TableCell>
+                            <TableCell>Used rice bin, calm jar</TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>Social / Play</TableCell>
+                            <TableCell>20 min</TableCell>
+                            <TableCell>Turn-taking board game</TableCell>
+                        </TableRow>
+                        <TableRow>
+                            <TableCell>Behavior / Regulation</TableCell>
+                            <TableCell>5 min</TableCell>
+                            <TableCell>Zones of Regulation check-in</TableCell>
+                        </TableRow>
+                    </TableBody>
+                </Table>
             </div>
         </CardContent>
       </Card>
