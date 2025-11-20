@@ -35,9 +35,10 @@ export function HeroSection() {
           src={heroImage.imageUrl}
           alt={heroImage.description}
           fill
-          className="object-cover -z-10"
+          className="object-contain -z-10"
           priority
           data-ai-hint={heroImage.imageHint}
+          style={{ backgroundColor: '#2a2a24' }}
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/40 to-transparent -z-10"></div>
@@ -57,7 +58,7 @@ export function HeroSection() {
             <Link href="#services">{t.primaryAction}</Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="bg-accent/50 border-primary text-foreground hover:bg-accent/80">
-            <Link href="#contact">{t.secondaryAction}</Link>
+            <Link href="/contact">{t.secondaryAction}</Link>
           </Button>
         </div>
       </div>
