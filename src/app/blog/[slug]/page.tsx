@@ -1,7 +1,7 @@
 
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -923,9 +923,12 @@ const GuideToEarlySignsOfAutismContent = () => (
       </Card>
       
       <div className="text-center mt-12">
-        <Link href="/blog/early-signs-checklist" className="text-primary text-xl font-bold hover:underline">
-          Early Signs Checklist <ArrowRight className="inline-block ml-2 h-5 w-5" />
-        </Link>
+        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
+            <Link href="/blog/early-signs-checklist">
+                Early Signs Checklist
+                <ArrowRight className="inline-block ml-2 h-5 w-5" />
+            </Link>
+        </Button>
       </div>
     </div>
 );
@@ -1099,31 +1102,31 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this letter to ask the school or a doctor for a formal assessment (e.g., developmental, educational, clinical).</p>
-                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
-                  <div
-                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
-                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
-                  ></div>
-                  <div className="relative pl-4">
-                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                    <br/>
-                    <p>[Recipient Name / Title]<br/>[School or Clinic Name]<br/>[Address]</p>
-                    <br/>
-                    <p>Dear [Recipient Name],</p>
-                    <br/>
-                    <p>I am writing to request a [type of assessment] for my child, [Child’s Name], age [X years]. Over the past [time period], I have observed concerns with [e.g., speech, attention, social interaction].</p>
-                    <br/>
-                    <p>Examples of behaviors include:</p>
-                    <ul className="list-disc pl-6">
-                        <li>[Behavior 1]</li>
-                        <li>[Behavior 2]</li>
-                        <li>[Behavior 3]</li>
-                    </ul>
-                    <br/>
-                    <p>I believe a formal assessment will help us better understand [Child’s Name]’s needs and how to provide the right support. Please let me know the next steps.</p>
-                    <br/>
-                    <p>Sincerely,<br/>[Your Name]</p>
-                  </div>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                    <div
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+                    ></div>
+                    <div className="relative pl-4">
+                        <p>[Your Name]<br />[Address, City, ZIP]<br />[Email / Phone Number]<br />[Date]</p>
+                        <br />
+                        <p>[Recipient Name / Title]<br />[School or Clinic Name]<br />[Address]</p>
+                        <br />
+                        <p>Dear [Recipient Name],</p>
+                        <br />
+                        <p>I am writing to request a [type of assessment] for my child, [Child’s Name], age [X years]. Over the past [time period], I have observed concerns with [e.g., speech, attention, social interaction].</p>
+                        <br />
+                        <p>Examples of behaviors include:</p>
+                        <ul className="list-disc pl-6">
+                            <li>[Behavior 1]</li>
+                            <li>[Behavior 2]</li>
+                            <li>[Behavior 3]</li>
+                        </ul>
+                        <br />
+                        <p>I believe a formal assessment will help us better understand [Child’s Name]’s needs and how to provide the right support. Please let me know the next steps.</p>
+                        <br />
+                        <p>Sincerely,<br />[Your Name]</p>
+                    </div>
                 </div>
             </CardContent>
         </Card>
@@ -1137,31 +1140,31 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this letter to ask the school for specific accommodations, supports, or modifications for your child.</p>
-                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
-                  <div
-                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
-                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
-                  ></div>
-                  <div className="relative pl-4">
-                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                    <br/>
-                    <p>[Teacher / Principal / Coordinator Name]<br/>[School Name]<br/>[Address]</p>
-                    <br/>
-                    <p>Dear [Recipient Name],</p>
-                    <br/>
-                    <p>I am writing to request accommodations for my child, [Child’s Name]. I have observed that my child struggles with [challenge, e.g., sensory sensitivities, focusing in class].</p>
-                    <br/>
-                    <p>Some supports that might help include:</p>
-                    <ul className="list-disc pl-6">
-                        <li>[Support 1, e.g., Flexible seating]</li>
-                        <li>[Support 2, e.g., Extra time on tests]</li>
-                        <li>[Support 3, e.g., Use of noise-canceling headphones]</li>
-                    </ul>
-                    <br/>
-                    <p>I would appreciate the opportunity to discuss these and other strategies to help [Child’s Name] succeed. Thank you for your partnership.</p>
-                    <br/>
-                    <p>Sincerely,<br/>[Your Name]</p>
-                  </div>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                    <div
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+                    ></div>
+                    <div className="relative pl-4">
+                        <p>[Your Name]<br />[Address, City, ZIP]<br />[Email / Phone Number]<br />[Date]</p>
+                        <br />
+                        <p>[Teacher / Principal / Coordinator Name]<br />[School Name]<br />[Address]</p>
+                        <br />
+                        <p>Dear [Recipient Name],</p>
+                        <br />
+                        <p>I am writing to request accommodations for my child, [Child’s Name]. I have observed that my child struggles with [challenge, e.g., sensory sensitivities, focusing in class].</p>
+                        <br />
+                        <p>Some supports that might help include:</p>
+                        <ul className="list-disc pl-6">
+                            <li>[Support 1, e.g., Flexible seating]</li>
+                            <li>[Support 2, e.g., Extra time on tests]</li>
+                            <li>[Support 3, e.g., Use of noise-canceling headphones]</li>
+                        </ul>
+                        <br />
+                        <p>I would appreciate the opportunity to discuss these and other strategies to help [Child’s Name] succeed. Thank you for your partnership.</p>
+                        <br />
+                        <p>Sincerely,<br />[Your Name]</p>
+                    </div>
                 </div>
             </CardContent>
         </Card>
@@ -1175,26 +1178,26 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this letter to maintain ongoing communication and check in on your child's progress with teachers or clinicians.</p>
-                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
-                  <div
-                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
-                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
-                  ></div>
-                  <div className="relative pl-4">
-                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                    <br/>
-                    <p>[Teacher / Clinician Name]<br/>[School / Clinic Name]<br/>[Address]</p>
-                    <br/>
-                    <p>Dear [Recipient Name],</p>
-                    <br/>
-                    <p>I am following up regarding my child, [Child’s Name]’s, progress since our last discussion on [date or topic]. I have noticed [brief updates on improvements or ongoing challenges].</p>
-                    <br/>
-                    <p>I would like to schedule a brief meeting to review how things are going and discuss any new strategies, particularly regarding [subject/area].</p>
-                    <br/>
-                    <p>Thank you for your continued support.</p>
-                    <br/>
-                    <p>Sincerely,<br/>[Your Name]</p>
-                  </div>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                    <div
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+                    ></div>
+                    <div className="relative pl-4">
+                        <p>[Your Name]<br />[Address, City, ZIP]<br />[Email / Phone Number]<br />[Date]</p>
+                        <br />
+                        <p>[Teacher / Clinician Name]<br />[School / Clinic Name]<br />[Address]</p>
+                        <br />
+                        <p>Dear [Recipient Name],</p>
+                        <br />
+                        <p>I am following up regarding my child, [Child’s Name]’s, progress since our last discussion on [date or topic]. I have noticed [brief updates on improvements or ongoing challenges].</p>
+                        <br />
+                        <p>I would like to schedule a brief meeting to review how things are going and discuss any new strategies, particularly regarding [subject/area].</p>
+                        <br />
+                        <p>Thank you for your continued support.</p>
+                        <br />
+                        <p>Sincerely,<br />[Your Name]</p>
+                    </div>
                 </div>
             </CardContent>
         </Card>
@@ -1208,30 +1211,30 @@ const SampleLettersContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Use this template to ensure your voice is included in any decisions affecting your child, from support plans to meetings.</p>
-                <div className="relative bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner mt-4 overflow-hidden">
-                  <div
-                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.5rem]"
-                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.4rem, hsl(var(--notebook-lines)) 1.4rem)' }}
-                  ></div>
-                  <div className="relative pl-4">
-                    <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
-                    <br/>
-                    <p>[Recipient Name / Title]<br/>[School / Clinic Name]<br/>[Address]</p>
-                    <br/>
-                    <p>Dear [Recipient Name],</p>
-                    <br/>
-                    <p>I am writing to advocate for my child, [Child’s Name], regarding [specific concern]. From my perspective at home, I have observed [brief description of behaviors or needs].</p>
-                    <br/>
-                    <p>I am requesting the following actions:</p>
-                   <ul className="list-disc pl-6">
-                    <li>[Request 1, e.g., Schedule an IEP meeting]</li>
-                    <li>[Request 2, e.g., Provide a behavior report]</li>
-                  </ul>
-                  <br/>
-                  <p>Please let me know a convenient time to meet. Thank you for including me as a partner in [Child’s Name]’s support plan.</p>
-                  <br/>
-                  <p>Sincerely,<br/>[Your Name]</p>
-                  </div>
+                <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                    <div
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+                    ></div>
+                    <div className="relative pl-4">
+                        <p>[Your Name]<br />[Address, City, ZIP]<br />[Email / Phone Number]<br />[Date]</p>
+                        <br />
+                        <p>[Recipient Name / Title]<br />[School / Clinic Name]<br />[Address]</p>
+                        <br />
+                        <p>Dear [Recipient Name],</p>
+                        <br />
+                        <p>I am writing to advocate for my child, [Child’s Name], regarding [specific concern]. From my perspective at home, I have observed [brief description of behaviors or needs].</p>
+                        <br />
+                        <p>I am requesting the following actions:</p>
+                        <ul className="list-disc pl-6">
+                            <li>[Request 1, e.g., Schedule an IEP meeting]</li>
+                            <li>[Request 2, e.g., Provide a behavior report]</li>
+                        </ul>
+                        <br />
+                        <p>Please let me know a convenient time to meet. Thank you for including me as a partner in [Child’s Name]’s support plan.</p>
+                        <br />
+                        <p>Sincerely,<br />[Your Name]</p>
+                    </div>
                 </div>
             </CardContent>
         </Card>
@@ -1265,6 +1268,160 @@ const SampleLettersContent = () => (
                 </div>
             </CardContent>
         </Card>
+    </div>
+);
+
+const WaitlistAndAppointmentPrepContent = () => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Info className="w-6 h-6 text-primary" />
+            Introduction & Overview
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Waiting for specialized services in Alberta can be stressful. This guide provides proactive strategies, organizational tools, and supportive tips so your child receives timely care and your family feels empowered while you wait.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <CalendarClock className="w-6 h-6 text-primary" />
+            Navigating the Alberta Waitlists
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Long wait times for AHS-funded services (diagnostics, psychiatry, speech therapy, developmental assessments) are common, but families can take strategic steps to reduce delays.</p>
+          <h4 className="font-bold text-xl text-foreground pt-4">Be Proactive</h4>
+          <p>Once your family doctor sends a referral, follow up within a week to confirm that your child is on the specialist’s list.</p>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">The Cancellation List (Your Shortcut)</h4>
+          <p>Every clinic maintains a cancellation list. This is often the fastest way to get an earlier appointment. Call and say:</p>
+          <blockquote className="border-l-4 border-primary pl-4 italic my-4">"Please place my child on the cancellation list. We are available to come in on very short notice."</blockquote>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">Keep a Waitlist Log</h4>
+          <p>Track details in a notebook or digital file:</p>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Date Referral Sent</li>
+            <li>Specialist/Clinic Name</li>
+            <li>Estimated Wait Time</li>
+            <li>Date of Last Follow-Up Call (call every 4–6 weeks)</li>
+          </ul>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Tip:</span> Being organized and persistent is seen positively and can help your child get appointments sooner.
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <ClipboardCheck className="w-6 h-6 text-primary" />
+            Appointment Preparation (Maximizing Your Time)
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Specialist appointments can be brief (20–45 minutes). Being prepared ensures your family communicates your child’s needs effectively.</p>
+          <h4 className="font-bold text-xl text-foreground pt-4">Top 5 Concerns List</h4>
+          <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
+            <div
+                className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+            ></div>
+            <div className="relative pl-4">
+                <ul className="list-disc pl-6 space-y-1">
+                    <li>Sleep challenges</li>
+                    <li>Anxiety</li>
+                    <li>School refusal</li>
+                    <li>Sensory needs</li>
+                    <li>Communication difficulties</li>
+                </ul>
+            </div>
+          </div>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">Document Specific Examples</h4>
+          <p>Provide concrete examples rather than general statements. For example:</p>
+          <blockquote className="border-l-4 border-primary pl-4 italic my-4">"Three times in the last month, my child became aggressive after a sudden change in routine, leading to a refusal to attend school."</blockquote>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">Organize Documentation</h4>
+          <p>Bring a folder with:</p>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Current medications</li>
+            <li>AHCIP card and ID</li>
+            <li>Diagnosis reports from your home country (translated if possible)</li>
+            <li>Most recent IEP or school report</li>
+          </ul>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">Prepare Your Teen</h4>
+          <p>Reassure them the doctor is there to help, not judge. Practice key phrases your teen might use to express feelings or concerns.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <HeartHandshake className="w-6 h-6 text-primary" />
+            Supports Available While You Wait
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <h4 className="font-bold text-xl text-foreground">Crisis & Emotional Support (Free, No Referral Needed)</h4>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Alberta Mental Health Helpline: <a href="tel:1-877-303-2642" className="hover:underline">1-877-303-2642</a> (24/7)</li>
+            <li>Kids Help Phone: <a href="tel:1-800-668-6868" className="hover:underline">1-800-668-6868</a> (Text/call options for teens)</li>
+          </ul>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">Community Resources</h4>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Local Family Resource Networks (FRNs) provide parenting programs, support groups, and connections to services without long waits.</li>
+            <li>Community centers offer drop-in programs, social skills groups, and workshops for children and teens.</li>
+          </ul>
+  
+          <h4 className="font-bold text-xl text-foreground pt-4">FSCD Respite Services</h4>
+          <p>If eligible, use the Respite portion of FSCD funding. Scheduled breaks give parents time to recharge and maintain family well-being while waiting for assessments or therapy.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Lightbulb className="w-6 h-6 text-primary" />
+            Pro Tips for Families
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Consistency and organization are your best allies. Track every referral, document behaviors, prepare for appointments, and use community supports. Your advocacy can make a real difference in reducing stress and accessing timely care.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Globe className="w-6 h-6 text-primary" />
+            HISEN Perspective & Cultural Tips
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Families new to Alberta may feel unsure navigating waitlists. Use interpretation services if needed. Keep copies of all documentation in your first language as well as English if possible.</p>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">HISEN Tip:</span> Proactive communication is viewed positively by providers and can help reduce delays.
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Star className="w-6 h-6 text-primary" />
+            Final Encouragement
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>You don’t have to wait idly: support exists immediately. Organization, preparation, and persistence improve access and outcomes. HISEN and community partners are ready to walk with you every step of the way.</p>
+        </CardContent>
+      </Card>
     </div>
 );
 
@@ -1341,9 +1498,8 @@ const blogPosts = [
     slug: 'waitlist-preparation',
     title: 'Waitlist Information and Appointment Preparation',
     subtitle: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
-    preview: 'Practical tips to manage waitlists, organize appointments, and maximize your child’s access to timely assessments and support.',
     imageId: 'guide-waitlist-prep',
-    content: <PlaceholderContent title="Waitlist Information and Appointment Preparation" />
+    content: <WaitlistAndAppointmentPrepContent />
   }
 ];
 
