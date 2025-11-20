@@ -12,7 +12,6 @@ const content = {
   en: {
     sectionTitle: 'Events & Workshops',
     sectionSubtitle: 'Join us for upcoming talks, support groups, and community events.',
-    registerButton: 'Register Now',
     events: [
       {
         id: 1,
@@ -37,7 +36,6 @@ const content = {
   es: {
     sectionTitle: 'Eventos y Talleres',
     sectionSubtitle: 'Únase a nosotros para próximas charlas, grupos de apoyo y eventos comunitarios.',
-    registerButton: 'Registrarse Ahora',
     events: [
       {
         id: 1,
@@ -121,7 +119,6 @@ export function EventsSection() {
                         <div className="flex-grow">
                           <CardDescription className="text-foreground/90 mb-4">{event.description}</CardDescription>
                         </div>
-                        <Button className="mt-6 w-full bg-primary hover:bg-primary/90 text-primary-foreground">{t.registerButton}</Button>
                       </CardContent>
                     </Card>
                   </div>
