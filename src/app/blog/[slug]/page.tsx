@@ -923,11 +923,9 @@ const GuideToEarlySignsOfAutismContent = () => (
       </Card>
       
       <div className="text-center mt-12">
-         <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
-          <Link href="/blog/early-signs-checklist">
-            Early Signs Checklist <ArrowRight className="inline-block ml-2 h-5 w-5" />
-          </Link>
-        </Button>
+        <Link href="/blog/early-signs-checklist" className="text-primary text-xl font-bold hover:underline">
+          Early Signs Checklist <ArrowRight className="inline-block ml-2 h-5 w-5" />
+        </Link>
       </div>
     </div>
 );
@@ -940,7 +938,7 @@ const HowToApplyForFSCDContent = () => (
             </CardHeader>
             <CardContent className="p-0 space-y-4">
                 <p>Applying for Family Support for Children with Disabilities (FSCD) can feel overwhelming—especially if you're new to Canada or navigating systems in a second language. This guide breaks everything down step by step so you can feel confident, supported, and prepared.</p>
-                <div className="bg-accent p-4 rounded-lg italic">
+                <div className="mt-4 bg-accent p-4 rounded-lg italic">
                   <p><span className="font-bold text-primary">HISEN Perspective:</span> We understand that navigating FSCD can be challenging for immigrant and Hispanic families. HISEN provides Spanish-language guidance, step-by-step support, and culturally informed workshops to help you through the process.</p>
                 </div>
             </CardContent>
@@ -1078,6 +1076,175 @@ const HowToApplyForFSCDContent = () => (
     </div>
 );
 
+const SampleLettersContent = () => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary">Introduction & Overview</CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>These templates are designed to help families communicate their child’s needs clearly and effectively to teachers, administrators, or healthcare providers.</p>
+                <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                  <p><span className="font-bold text-primary">HISEN Perspective:</span> Many immigrant or newcomer families may feel unsure how to request support. Letters are a professional, respectful way to ensure your voice is included in your child’s journey.</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <FileText className="w-6 h-6 text-primary" />
+                    Request for Assessment
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>Use this letter to ask the school or a doctor for a formal assessment (e.g., developmental, educational, clinical).</p>
+                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
+                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                  <br/>
+                  <p>[Recipient Name / Title]<br/>[School or Clinic Name]<br/>[Address]</p>
+                  <br/>
+                  <p>Dear [Recipient Name],</p>
+                  <br/>
+                  <p>I am writing to request a [type of assessment] for my child, [Child’s Name], age [X years]. Over the past [time period], I have observed concerns with [e.g., speech, attention, social interaction].</p>
+                  <br/>
+                  <p>Examples of behaviors include:</p>
+                  <ul className="list-disc pl-6">
+                    <li>[Behavior 1]</li>
+                    <li>[Behavior 2]</li>
+                    <li>[Behavior 3]</li>
+                  </ul>
+                  <br/>
+                  <p>I believe a formal assessment will help us better understand [Child’s Name]’s needs and how to provide the right support. Please let me know the next steps.</p>
+                  <br/>
+                  <p>Sincerely,<br/>[Your Name]</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <UserCheck className="w-6 h-6 text-primary" />
+                    Request for Accommodations / IEP Input
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>Use this letter to ask the school for specific accommodations, supports, or modifications for your child.</p>
+                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
+                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                  <br/>
+                  <p>[Teacher / Principal / Coordinator Name]<br/>[School Name]<br/>[Address]</p>
+                  <br/>
+                  <p>Dear [Recipient Name],</p>
+                  <br/>
+                  <p>I am writing to request accommodations for my child, [Child’s Name]. I have observed that my child struggles with [challenge, e.g., sensory sensitivities, focusing in class].</p>
+                  <br/>
+                  <p>Some supports that might help include:</p>
+                  <ul className="list-disc pl-6">
+                    <li>[Support 1, e.g., Flexible seating]</li>
+                    <li>[Support 2, e.g., Extra time on tests]</li>
+                    <li>[Support 3, e.g., Use of noise-canceling headphones]</li>
+                  </ul>
+                  <br/>
+                  <p>I would appreciate the opportunity to discuss these and other strategies to help [Child’s Name] succeed. Thank you for your partnership.</p>
+                  <br/>
+                  <p>Sincerely,<br/>[Your Name]</p>
+                </div>
+            </CardContent>
+        </Card>
+        
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <CalendarDays className="w-6 h-6 text-primary" />
+                    Follow-Up / Progress Check
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>Use this letter to maintain ongoing communication and check in on your child's progress with teachers or clinicians.</p>
+                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
+                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                  <br/>
+                  <p>[Teacher / Clinician Name]<br/>[School / Clinic Name]<br/>[Address]</p>
+                  <br/>
+                  <p>Dear [Recipient Name],</p>
+                  <br/>
+                  <p>I am following up regarding my child, [Child’s Name]’s, progress since our last discussion on [date or topic]. I have noticed [brief updates on improvements or ongoing challenges].</p>
+                  <br/>
+                  <p>I would like to schedule a brief meeting to review how things are going and discuss any new strategies, particularly regarding [subject/area].</p>
+                  <br/>
+                  <p>Thank you for your continued support.</p>
+                  <br/>
+                  <p>Sincerely,<br/>[Your Name]</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <ThumbsUp className="w-6 h-6 text-primary" />
+                    Advocacy Letters (General Support)
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                <p>Use this template to ensure your voice is included in any decisions affecting your child, from support plans to meetings.</p>
+                <div className="bg-warm-cream p-6 rounded-lg font-mono text-sm text-neutral-800 shadow-inner">
+                  <p>[Your Name]<br/>[Address, City, ZIP]<br/>[Email / Phone Number]<br/>[Date]</p>
+                  <br/>
+                  <p>[Recipient Name / Title]<br/>[School / Clinic Name]<br/>[Address]</p>
+                  <br/>
+                  <p>Dear [Recipient Name],</p>
+                  <br/>
+                  <p>I am writing to advocate for my child, [Child’s Name], regarding [specific concern]. From my perspective at home, I have observed [brief description of behaviors or needs].</p>
+                  <br/>
+                  <p>I am requesting the following actions:</p>
+                   <ul className="list-disc pl-6">
+                    <li>[Request 1, e.g., Schedule an IEP meeting]</li>
+                    <li>[Request 2, e.g., Provide a behavior report]</li>
+                  </ul>
+                  <br/>
+                  <p>Please let me know a convenient time to meet. Thank you for including me as a partner in [Child’s Name]’s support plan.</p>
+                  <br/>
+                  <p>Sincerely,<br/>[Your Name]</p>
+                </div>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+                    <Lightbulb className="w-6 h-6 text-primary" />
+                    Tips for Using These Letters
+                </CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-2">
+                 <ul className="list-disc pl-5 space-y-2">
+                    <li><strong>Be Polite & Factual:</strong> Keep your tone respectful and focus on objective observations.</li>
+                    <li><strong>Include Details:</strong> Mention dates, specific behaviors, and examples.</li>
+                    <li><strong>Attach Documents:</strong> If you have reports or notes, include copies.</li>
+                    <li><strong>Keep Records:</strong> Always save a copy of the letters you send for your own records.</li>
+                    <li><strong>Use Collaborative Language:</strong> Frame your requests as a partnership. Phrases like "working together" and "your insights are valuable" can be very effective.</li>
+                </ul>
+            </CardContent>
+        </Card>
+
+        <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+            <CardHeader className="p-0 mb-4">
+                <CardTitle className="font-headline text-2xl text-primary">Final Encouragement</CardTitle>
+            </CardHeader>
+            <CardContent className="p-0 space-y-4">
+                 <p>Using letters helps ensure your child’s needs are clearly communicated and officially documented. It creates a record of communication and supports ongoing collaboration.</p>
+                 <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                    <p><span className="font-bold text-primary">HISEN Tip:</span> Even if you feel unsure, sending a letter is a powerful step. It establishes a professional record and shows you are an active partner in your child’s education and well-being. Remember, interpretation services and culturally informed guidance are available to support you.</p>
+                </div>
+            </CardContent>
+        </Card>
+    </div>
+);
+
+
 const PlaceholderContent = ({ title }: { title: string }) => (
     <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
       <div className="bg-secondary p-8 rounded-2xl shadow-lg">
@@ -1144,7 +1311,7 @@ const blogPosts = [
     subtitle: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
     preview: 'Templates and examples to communicate your child’s needs effectively with teachers, administrators, and healthcare providers.',
     imageId: 'guide-sample-letters',
-    content: <PlaceholderContent title="Sample Letters for Schools and Doctors" />
+    content: <SampleLettersContent />
   },
   {
     slug: 'waitlist-preparation',
