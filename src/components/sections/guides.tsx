@@ -11,6 +11,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 const content = {
   en: {
+    readMore: 'Read More',
     viewAllBlogs: 'View All Blogs',
     newcomerTab: 'Guides for Immigration',
     neurodiverseTab: 'Guides for Autism',
@@ -96,6 +97,7 @@ const content = {
     ]
   },
   es: {
+    readMore: 'Leer Más',
     viewAllBlogs: 'Ver Todos los Blogs',
     newcomerTab: 'Guías de Inmigración',
     neurodiverseTab: 'Guías de Autismo',
@@ -184,8 +186,10 @@ const content = {
 
 const GuideCard = ({ guide }: { guide: { title: string; preview: string; slug: string; imageId: string } }) => {
   const image = PlaceHolderImages.find((p) => p.id === guide.imageId);
+  const { language } = useLanguage();
+  const t = content[language];
   return (
-    <Link href={`/blog/${guide.slug}`} className="group block">
+    <Link href={`/blog/${guide.slug}`} className="group block h-full">
       <Card className="overflow-hidden bg-background shadow-[0_8px_30px_rgb(0,0,0,0.15)] group-hover:shadow-[0_8px_30px_rgb(0,0,0,0.2)] transition-shadow duration-300 flex flex-col h-full">
         {image && (
           <div className="relative h-48 w-full">
@@ -202,7 +206,10 @@ const GuideCard = ({ guide }: { guide: { title: string; preview: string; slug: s
           <CardTitle className="font-headline text-xl h-14 text-foreground">{guide.title}</CardTitle>
         </CardHeader>
         <CardContent className="flex flex-col flex-grow">
-          <p className="text-foreground/80 text-sm flex-grow">{guide.preview}</p>
+          <p className="text-foreground/80 text-sm flex-grow mb-4">{guide.preview}</p>
+          <Button variant="link" className="p-0 h-auto justify-start text-primary group-hover:underline">
+            {t.readMore} <ArrowRight className="ml-1 h-4 w-4" />
+          </Button>
         </CardContent>
       </Card>
     </Link>
