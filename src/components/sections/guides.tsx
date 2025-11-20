@@ -237,7 +237,7 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
                     {t.newcomerSubtitle}
                 </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto justify-center">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto justify-center">
               {newcomerGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
@@ -252,7 +252,7 @@ export function GuidesSection({ showViewAllButton = true, showAllGuides = false 
                     {t.neurodiverseSubtitle}
                 </p>
             </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto justify-center">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto justify-center">
               {neurodiverseGuides.map((guide) => (
                 <GuideCard key={guide.slug} guide={guide} />
               ))}
