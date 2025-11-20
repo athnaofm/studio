@@ -14,6 +14,7 @@ import { useLanguage } from '@/context/language-context';
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
   email: z.string().email({ message: 'Please enter a valid email address.' }),
+  subject: z.string().min(2, { message: 'Subject must be at least 2 characters.' }),
   phone: z.string().optional(),
   message: z.string().min(10, { message: 'Message must be at least 10 characters.' }),
 });
@@ -27,12 +28,14 @@ const content = {
     formLabels: {
       name: 'Your Name',
       email: 'Your Email',
+      subject: 'Subject',
       phone: 'Your Phone Number (Optional)',
       message: 'Your Message',
     },
     formPlaceholders: {
       name: 'John Doe',
       email: 'john.doe@example.com',
+      subject: 'Regarding neurodiversity support...',
       phone: '(123) 456-7890',
       message: 'Tell us how we can help...',
     },
@@ -48,12 +51,14 @@ const content = {
     formLabels: {
       name: 'Su Nombre',
       email: 'Su Correo Electrónico',
+      subject: 'Asunto',
       phone: 'Su Número de Teléfono (Opcional)',
       message: 'Su Mensaje',
     },
     formPlaceholders: {
       name: 'Juan Pérez',
       email: 'juan.perez@example.com',
+      subject: 'Sobre el apoyo a la neurodiversidad...',
       phone: '(123) 456-7890',
       message: 'Díganos cómo podemos ayudar...',
     },
@@ -73,6 +78,7 @@ export function ContactSection() {
     defaultValues: {
       name: '',
       email: '',
+      subject: '',
       phone: '',
       message: '',
     },
@@ -127,6 +133,19 @@ export function ContactSection() {
                         <FormLabel>{t.formLabels.email}</FormLabel>
                         <FormControl>
                           <Input placeholder={t.formPlaceholders.email} {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  <FormField
+                    control={form.control}
+                    name="subject"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>{t.formLabels.subject}</FormLabel>
+                        <FormControl>
+                          <Input placeholder={t.formPlaceholders.subject} {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
