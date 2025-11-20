@@ -1,6 +1,6 @@
 
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded, HeartPulse } from 'lucide-react';
+import { AlertTriangle, Heart, CheckCircle, CircleDot, Star, BookOpen, BookMarked, Users, ToyBrick, MessageSquare, CalendarDays, BrainCircuit, BarChart, Check, Stethoscope, Lightbulb, UserCheck, PiggyBank, FolderKanban, HandHeart, ClipboardCheck, ArrowDownToDot, MessageCircle, HeartHandshake, Eye, Smile, Leaf, School, Globe, Scale, BookCopy, MessageCircleQuestion, FolderLock, ArrowRight, Home, GitBranch, ListChecks, ArrowLeft, FileText, User, Users2, BadgeCheck, FilePlus, Workflow, ShieldQuestion, ThumbsUp, Library, Info, CalendarClock, PhoneForwarded, HeartPulse, Building, Laptop, Gamepad2 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -921,10 +921,8 @@ const GuideToEarlySignsOfAutismContent = () => (
       </CardContent>
     </Card>
     
-    <div className="text-center mt-8">
-      <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
+    <div className="text-center mt-8 text-lg text-primary hover:underline font-bold">
         <Link href="/blog/early-signs-checklist">Early Signs Checklist &rarr;</Link>
-      </Button>
     </div>
   </div>
 );
@@ -1100,7 +1098,7 @@ const SampleLettersContent = () => (
                 <p>Use this letter to ask the school or a doctor for a formal assessment (e.g., developmental, educational, clinical).</p>
                 <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
                     <div
-                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
                         style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
                     ></div>
                     <div className="relative pl-4">
@@ -1138,7 +1136,7 @@ const SampleLettersContent = () => (
                 <p>Use this letter to ask the school for specific accommodations, supports, or modifications for your child.</p>
                 <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
                     <div
-                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
                         style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
                     ></div>
                     <div className="relative pl-4">
@@ -1176,7 +1174,7 @@ const SampleLettersContent = () => (
                 <p>Use this letter to maintain ongoing communication and check in on your child's progress with teachers or clinicians.</p>
                 <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
                     <div
-                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
                         style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
                     ></div>
                     <div className="relative pl-4">
@@ -1209,7 +1207,7 @@ const SampleLettersContent = () => (
                 <p>Use this template to ensure your voice is included in any decisions affecting your child, from support plans to meetings.</p>
                 <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
                     <div
-                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem]"
+                        className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
                         style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
                     ></div>
                     <div className="relative pl-4">
@@ -1629,6 +1627,193 @@ const UnderstandingChildRightsContent = () => (
     </div>
 );
 
+const LowCostSupportsContent = () => (
+    <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Info className="w-6 h-6 text-primary" />
+            Introduction &amp; Overview
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <p>Waiting for FSCD, specialized therapy, or other disability supports can take weeks or months. While official funding is pending, families can access free or low-cost services, programs, and tools to support development, routines, and reduce stress at home.</p>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Building className="w-6 h-6 text-primary" />
+            Community-Based Programs
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+          <h4 className="font-bold text-xl text-foreground">Local Family Resource Networks (FRNs)</h4>
+          <p>Parenting workshops, developmental screenings, support groups, free consultations, activity kits, peer mentoring.</p>
+
+          <h4 className="font-bold text-xl text-foreground pt-4">Community Centers & Libraries</h4>
+          <p>Social skills groups, storytime, sensory play, drop-in programs, recreational classes.</p>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Tips:</span>
+            <ul className="list-disc pl-5 mt-2">
+                <li>Call in advance to ask about accommodations for sensory sensitivities or behavioral challenges.</li>
+                <li>Keep a small notebook with attendance and observations for tracking progress.</li>
+            </ul>
+          </div>
+        </CardContent>
+      </Card>
+  
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <HeartHandshake className="w-6 h-6 text-primary" />
+            Non-Profit &amp; Charitable Organizations
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+            <h4 className="font-bold text-xl text-foreground">Examples:</h4>
+            <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Autism Alberta / Autism Society of Alberta:</strong> peer support, parent coaching, online workshops.</li>
+                <li><strong>FCSS:</strong> parenting programs, counseling referrals, skill-building groups.</li>
+                <li><strong>Specialized online communities:</strong> Facebook groups, forums for parents of children with ASD, ADHD, or developmental delays.</li>
+            </ul>
+          <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Pro Tips:</span>
+            <ul className="list-disc pl-5 mt-2">
+                <li>Ask for donation-based or sliding-scale services.</li>
+                <li>Explore virtual programs — many are free and reduce travel time.</li>
+            </ul>
+          </div>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Laptop className="w-6 h-6 text-primary" />
+            Online Therapy &amp; Skill-Building Tools
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+            <h4 className="font-bold text-xl text-foreground">Speech, Occupational, and Behavioral Supports:</h4>
+            <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Speech apps:</strong> Speech Blubs, Articulation Station, Starfall.</li>
+                <li><strong>Occupational therapy games:</strong> printable worksheets, home sensory activities.</li>
+                <li><strong>Behavioral skills:</strong> ClassDojo, Zones of Regulation tools, parent-guided social skills.</li>
+            </ul>
+            <div className="mt-4 bg-accent p-4 rounded-lg italic">
+            <span className="font-bold text-primary">Tips:</span>
+            <ul className="list-disc pl-5 mt-2">
+                <li>Limit screen time and supplement with hands-on activities.</li>
+                <li>Record sessions in a notebook: progress, successes, challenges.</li>
+            </ul>
+          </div>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <School className="w-6 h-6 text-primary" />
+            School &amp; Education Supports
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+            <h4 className="font-bold text-xl text-foreground">School-Based Supports Before Funding Arrives:</h4>
+            <ul className="list-disc pl-5 space-y-2">
+                <li>Request IEP assessments or accommodations early.</li>
+                <li>Access teacher or school resource specialist advice for at-home activities.</li>
+                <li>Check for after-school clubs or homework support programs.</li>
+            </ul>
+            <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                <span className="font-bold text-primary">Pro Tip:</span> Keep copies of all school communications; request meeting summaries in writing.
+            </div>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <PhoneForwarded className="w-6 h-6 text-primary" />
+            Mental Health &amp; Caregiver Support
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+            <h4 className="font-bold text-xl text-foreground">Free Helplines & Online Resources:</h4>
+            <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Alberta Mental Health Helpline:</strong> 1-877-303-2642 (24/7)</li>
+                <li><strong>Kids Help Phone:</strong> 1-800-668-6868 (Text/Call)</li>
+                <li><strong>Online parenting support:</strong> HISEN workshops, community forums</li>
+            </ul>
+
+            <h4 className="font-bold text-xl text-foreground pt-4">Respite & Peer Support:</h4>
+            <ul className="list-disc pl-5 space-y-2">
+                <li>Informal respite via volunteer networks, faith-based organizations, or extended family.</li>
+                <li>Parent-to-parent mentorship programs.</li>
+            </ul>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <Home className="w-6 h-6 text-primary" />
+            DIY &amp; Home-Based Therapy Activities
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-4">
+            <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Occupational Therapy:</strong> Fine motor (threading beads, puzzles, playdough, cutting), sensory bins (rice, beans, sand, water).</li>
+                <li><strong>Speech & Communication:</strong> Daily reading, turn-taking games, storytelling, visual schedules, social stories.</li>
+                <li><strong>Behavior & Emotional Regulation:</strong> Zones of Regulation, calm-down jars, breathing exercises, fidget tools.</li>
+            </ul>
+            <div className="mt-4 bg-accent p-4 rounded-lg italic">
+                <span className="font-bold text-primary">Tip:</span> Document all activities and progress — useful for future FSCD assessments and caseworker meetings.
+            </div>
+        </CardContent>
+      </Card>
+
+      <Card className="bg-secondary p-6 rounded-2xl shadow-lg">
+        <CardHeader className="p-0 mb-4">
+          <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
+            <ListChecks className="w-6 h-6 text-primary" />
+            Practical Tips for Families
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="p-0 space-y-2">
+            <ul className="list-disc pl-5 space-y-2">
+                <li><strong>Consistency is key:</strong> Small daily activities maintain skills.</li>
+                <li><strong>Use free community resources:</strong> Seek programs actively.</li>
+                <li><strong>Track all efforts:</strong> Record dates, duration, and outcomes.</li>
+                <li><strong>Advocate early:</strong> Demonstrating engagement strengthens FSCD or school funding cases.</li>
+            </ul>
+        </CardContent>
+        <CardContent className="p-0 pt-6">
+            <h4 className="font-bold text-xl text-foreground mb-4">Sample Notepad-Style Activity Tracker</h4>
+             <div className="relative bg-warm-cream p-6 rounded-lg font-handwriting text-lg text-neutral-800 shadow-inner mt-4 overflow-hidden">
+                <div
+                    className="absolute inset-0 bg-repeat-y bg-[length:100%_1.75rem] opacity-60"
+                    style={{ backgroundImage: 'linear-gradient(to bottom, transparent 1.65rem, hsl(var(--notebook-lines)) 1.65rem)' }}
+                ></div>
+                <div className="relative pl-4">
+                    <p className="mb-4">Child Name: [Name] &nbsp;&nbsp;&nbsp;&nbsp; Age: [X] &nbsp;&nbsp;&nbsp;&nbsp; Date Started: [MM/DD/YYYY]</p>
+                    <pre className="font-handwriting whitespace-pre-wrap">
+{`Activity Type         Duration      Notes / Observations
+------------------    ---------    ------------------------
+Speech / Language      15 min      Practiced "s" sounds
+Fine Motor             10 min      Bead threading
+Sensory / Calm-down    5 min       Used rice bin
+Social / Play          20 min      Turn-taking board game`}
+                    </pre>
+                </div>
+            </div>
+        </CardContent>
+      </Card>
+
+    </div>
+);
+
 
 const PlaceholderContent = ({ title }: { title: string }) => (
     <div className="max-w-[760px] mx-auto space-y-8 text-lg leading-relaxed text-foreground/90">
@@ -1720,7 +1905,7 @@ const blogPosts = [
     subtitle: 'Therapies, programs, and tools you can use right now — without waiting for official funding.',
     preview: 'Discover free and low-cost therapies, programs, and tools available while you wait for funding.',
     imageId: 'guide-low-cost-supports',
-    content: <PlaceholderContent title="Low-Cost & Free Supports While Waiting for Funding" />
+    content: <LowCostSupportsContent />
   },
   {
     slug: 'communication-tools-newcomer',
