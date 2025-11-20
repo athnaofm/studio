@@ -8,6 +8,8 @@ import { FaqSection } from '@/components/sections/faq';
 import { EventsSection } from '@/components/sections/events';
 import { GuidesSection } from '@/components/sections/guides';
 import { useLanguage } from '@/context/language-context';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 const faqContent = {
   en: [
@@ -56,9 +58,23 @@ const faqContent = {
   ]
 };
 
+const getInvolvedContent = {
+    en: {
+        title: 'Get Involved & Contact Us',
+        subtitle: 'Join our community support network or send us a message.',
+        button: 'Get Involved'
+    },
+    es: {
+        title: 'Involúcrese y Contáctenos',
+        subtitle: 'Únase a nuestra red de apoyo comunitario o envíenos un mensaje.',
+        button: 'Involúcrese'
+    }
+}
+
 export default function Home() {
   const { language } = useLanguage();
   const faqItems = faqContent[language];
+  const t = getInvolvedContent[language];
 
   return (
     <>
@@ -69,6 +85,21 @@ export default function Home() {
       <EventsSection />
       <TestimonialsSection />
       <FaqSection items={faqItems} />
+      <section id="get-involved" className="py-16 md:py-24 bg-background">
+        <div className="container mx-auto px-4 md:px-6">
+            <div className="text-center">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground">{t.title}</h2>
+            <p className="mt-4 max-w-3xl mx-auto text-lg text-foreground/80">
+                {t.subtitle}
+            </p>
+            <div className="mt-8">
+                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                <Link href="/contact">{t.button}</Link>
+                </Button>
+            </div>
+            </div>
+        </div>
+      </section>
     </>
   );
 }
