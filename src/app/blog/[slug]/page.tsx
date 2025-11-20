@@ -923,9 +923,11 @@ const GuideToEarlySignsOfAutismContent = () => (
       </Card>
       
       <div className="text-center mt-12">
-        <Link href="/blog/early-signs-checklist" className="text-primary hover:underline font-bold text-xl">
-          Early Signs Checklist <ArrowRight className="inline-block ml-2 h-5 w-5" />
-        </Link>
+         <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg">
+          <Link href="/blog/early-signs-checklist">
+            Early Signs Checklist <ArrowRight className="inline-block ml-2 h-5 w-5" />
+          </Link>
+        </Button>
       </div>
     </div>
 );
@@ -1063,7 +1065,7 @@ const HowToApplyForFSCDContent = () => (
             <CardHeader className="p-0 mb-4">
                 <CardTitle className="font-headline text-2xl text-primary flex items-center gap-3">
                     <ShieldQuestion className="w-6 h-6 text-primary" />
-                    What If Things Don’t Go as Expected & Final Message
+                    What If Things Don’t Go as Expected?
                 </CardTitle>
             </CardHeader>
             <CardContent className="p-0 space-y-4">
